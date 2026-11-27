@@ -1,0 +1,1082 @@
+{
+ "labels": [
+  "DIAGNOSTIC_ONLY",
+  "NO_GOLD",
+  "LIVE_LLM_OUTPUT_UNVERIFIED_EXCEPT_BY_CLAIM_VERIFIER"
+ ],
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "question": "My rice turned out mushy and gluey. What should I change next time?",
+ "mode": "ADVICE",
+ "parsed": {
+  "target": null,
+  "question_kind": "PROCESS_EFFECT",
+  "food": "rice",
+  "foods": [
+   "rice"
+  ]
+ },
+ "states": [
+  {
+   "index": 0,
+   "food": "rice",
+   "step": 1,
+   "action": "Rinse"
+  },
+  {
+   "index": 1,
+   "food": "rice",
+   "step": 2,
+   "action": "Simmer"
+  }
+ ],
+ "trace": [
+  {
+   "step": 1,
+   "action": "Rinse",
+   "food": "rice",
+   "known": {
+    "process": "PROC-000084 rinse",
+    "family": "SEPARATION",
+    "lot_members": [
+     "rice"
+    ],
+    "cell_integrity": "NO_CUT_RECORDED",
+    "is_heat_step": false,
+    "heat_steps_so_far": 0,
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "hot_aqueous_minutes": 0,
+    "hot_fat_minutes": 0
+   },
+   "unknown": {
+    "salt_present": "NO_RECOGNIZED_MARKER",
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lipid_present": "NO_RECOGNIZED_MARKER",
+    "aqueous_present": "NO_RECOGNIZED_MARKER",
+    "contact_phase": "MEDIUM_UNKNOWN",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "medium": "UNKNOWN",
+    "temperature_C": "UNKNOWN",
+    "duration_min": "UNKNOWN",
+    "lid_state": "UNKNOWN",
+    "piece_size_class": "UNKNOWN",
+    "matrix_class": "UNKNOWN",
+    "start_mode": "UNKNOWN",
+    "thermal_state": "NOT_A_HEAT_EVENT",
+    "food_T_typical_C": "NOT_A_HEAT_EVENT",
+    "moisture_cap_C": "NOT_A_HEAT_EVENT",
+    "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+    "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  },
+  {
+   "step": 2,
+   "action": "Simmer",
+   "food": "rice",
+   "known": {
+    "process": "PROC-000020 simmer",
+    "family": "WET_HEAT",
+    "lot_members": [
+     "rice",
+     "water"
+    ],
+    "cell_integrity": "NO_CUT_RECORDED",
+    "is_heat_step": true,
+    "heat_steps_so_far": 1,
+    "aqueous_present": true,
+    "contact_phase": "AQUEOUS",
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "medium": "WATER",
+    "duration_min": "25",
+    "lid_state": "COVERED",
+    "matrix_class": "CEREAL",
+    "hot_aqueous_minutes": 25,
+    "hot_fat_minutes": 0,
+    "thermal_state": "SCENARIO_COMPUTED",
+    "food_T_typical_C": 90,
+    "moisture_cap_C": 100,
+    "oxygen_exposure_proxy": "LIMITED_LID"
+   },
+   "unknown": {
+    "salt_present": "NO_RECOGNIZED_MARKER",
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lipid_present": "NO_RECOGNIZED_MARKER",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "temperature_C": "NO_TEMPERATURE_STATED",
+    "piece_size_class": "NO_CUT_HISTORY",
+    "start_mode": "NO_START_CUE",
+    "thermal_dose_typical_min": "DOSE_NOT_COMPUTED",
+    "cumulative_thermal_dose_min": "DOSE_NOT_COMPUTED"
+   }
+  }
+ ],
+ "coverage": [
+  {
+   "step": 1,
+   "action": "Rinse",
+   "food": "rice",
+   "counts": {
+    "FILLED": 10,
+    "NOT_APPLICABLE": 5,
+    "UNKNOWN": 14
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000084 rinse",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "SEPARATION",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "rice"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "NO_CUT_RECORDED",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": false,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 0,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "MEDIUM_UNKNOWN"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_HEATED_YET"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "action": "Simmer",
+   "food": "rice",
+   "counts": {
+    "FILLED": 20,
+    "NOT_APPLICABLE": 0,
+    "UNKNOWN": 9
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000020 simmer",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "WET_HEAT",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "rice",
+      "water"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "NO_CUT_RECORDED",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": true,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 1,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "MARKER_TABLE_V2:ING-000109; USDA_SR_LEGACY_2018_04:fdc:173647:water_g_per_100g=99.9; PHYSICS_V06_L1:WATER"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "FILLED",
+     "value": "AQUEOUS",
+     "source": "CONTEXT_AXES_V12"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "WATER",
+     "source": "PROCESS_DEFINITION"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_TEMPERATURE_STATED"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "25",
+     "source": "TEXT_STATED"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "COVERED",
+     "source": "CUE"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_CUT_HISTORY"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "CEREAL",
+     "source": "FOOD_GROUP"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_START_CUE"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 25,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": "SCENARIO_COMPUTED",
+     "source": "PHYSICS_V06_L2"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 90,
+     "source": "SCENARIO_DEFAULT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 100,
+     "source": "SCENARIO_DEFAULT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "DOSE_NOT_COMPUTED"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "DOSE_NOT_COMPUTED"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": "LIMITED_LID",
+     "source": "LID_STATE_PROXY"
+    }
+   ]
+  }
+ ],
+ "context": {
+  "where_you_are": {
+   "food": "rice",
+   "current_step": 2,
+   "action": "Simmer",
+   "total_steps": 2,
+   "hot_aqueous_minutes_so_far": 25,
+   "hot_fat_minutes_so_far": 0
+  },
+  "state_trace": [
+   {
+    "step": 1,
+    "action": "Rinse",
+    "food": "rice",
+    "known": {
+     "process": "PROC-000084 rinse",
+     "family": "SEPARATION",
+     "lot_members": [
+      "rice"
+     ],
+     "cell_integrity": "NO_CUT_RECORDED",
+     "is_heat_step": false,
+     "heat_steps_so_far": 0,
+     "salt_exposure_before": false,
+     "acid_exposure_before": false,
+     "hot_aqueous_minutes": 0,
+     "hot_fat_minutes": 0
+    },
+    "unknown": {
+     "salt_present": "NO_RECOGNIZED_MARKER",
+     "acid_present": "NO_RECOGNIZED_MARKER",
+     "lipid_present": "NO_RECOGNIZED_MARKER",
+     "aqueous_present": "NO_RECOGNIZED_MARKER",
+     "contact_phase": "MEDIUM_UNKNOWN",
+     "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+     "medium": "UNKNOWN",
+     "temperature_C": "UNKNOWN",
+     "duration_min": "UNKNOWN",
+     "lid_state": "UNKNOWN",
+     "piece_size_class": "UNKNOWN",
+     "matrix_class": "UNKNOWN",
+     "start_mode": "UNKNOWN",
+     "thermal_state": "NOT_A_HEAT_EVENT",
+     "food_T_typical_C": "NOT_A_HEAT_EVENT",
+     "moisture_cap_C": "NOT_A_HEAT_EVENT",
+     "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+     "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+     "oxygen_exposure_proxy": "NO_LID_CUE"
+    }
+   },
+   {
+    "step": 2,
+    "action": "Simmer",
+    "food": "rice",
+    "known": {
+     "process": "PROC-000020 simmer",
+     "family": "WET_HEAT",
+     "lot_members": [
+      "rice",
+      "water"
+     ],
+     "cell_integrity": "NO_CUT_RECORDED",
+     "is_heat_step": true,
+     "heat_steps_so_far": 1,
+     "aqueous_present": true,
+     "contact_phase": "AQUEOUS",
+     "salt_exposure_before": false,
+     "acid_exposure_before": false,
+     "medium": "WATER",
+     "duration_min": "25",
+     "lid_state": "COVERED",
+     "matrix_class": "CEREAL",
+     "hot_aqueous_minutes": 25,
+     "hot_fat_minutes": 0,
+     "thermal_state": "SCENARIO_COMPUTED",
+     "food_T_typical_C": 90,
+     "moisture_cap_C": 100,
+     "oxygen_exposure_proxy": "LIMITED_LID"
+    },
+    "unknown": {
+     "salt_present": "NO_RECOGNIZED_MARKER",
+     "acid_present": "NO_RECOGNIZED_MARKER",
+     "lipid_present": "NO_RECOGNIZED_MARKER",
+     "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+     "temperature_C": "NO_TEMPERATURE_STATED",
+     "piece_size_class": "NO_CUT_HISTORY",
+     "start_mode": "NO_START_CUE",
+     "thermal_dose_typical_min": "DOSE_NOT_COMPUTED",
+     "cumulative_thermal_dose_min": "DOSE_NOT_COMPUTED"
+    }
+   }
+  ],
+  "changes": [
+   {
+    "from_step": 1,
+    "to_step": 2,
+    "changes": [
+     {
+      "field": "family",
+      "kind": "CHANGED",
+      "before": "SEPARATION",
+      "after": "WET_HEAT"
+     },
+     {
+      "field": "heat_steps_so_far",
+      "kind": "CHANGED",
+      "before": 0,
+      "after": 1
+     },
+     {
+      "field": "is_heat_step",
+      "kind": "CHANGED",
+      "before": false,
+      "after": true
+     },
+     {
+      "field": "lot_members",
+      "kind": "CHANGED",
+      "before": [
+       "rice"
+      ],
+      "after": [
+       "rice",
+       "water"
+      ]
+     },
+     {
+      "field": "process",
+      "kind": "CHANGED",
+      "before": "PROC-000084 rinse",
+      "after": "PROC-000020 simmer"
+     },
+     {
+      "field": "aqueous_present",
+      "kind": "CHANGED",
+      "before": "NO_RECOGNIZED_MARKER",
+      "after": true
+     },
+     {
+      "field": "contact_phase",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": "AQUEOUS"
+     },
+     {
+      "field": "cumulative_thermal_dose_min",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "duration_min",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": "25"
+     },
+     {
+      "field": "food_T_typical_C",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": 90
+     },
+     {
+      "field": "hot_aqueous_minutes",
+      "kind": "CHANGED",
+      "before": 0,
+      "after": 25
+     },
+     {
+      "field": "lid_state",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": "COVERED"
+     },
+     {
+      "field": "matrix_class",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": "CEREAL"
+     },
+     {
+      "field": "medium",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": "WATER"
+     },
+     {
+      "field": "moisture_cap_C",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": 100
+     },
+     {
+      "field": "oxygen_exposure_proxy",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": "LIMITED_LID"
+     },
+     {
+      "field": "piece_size_class",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "start_mode",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "temperature_C",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "thermal_dose_typical_min",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "thermal_state",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": "SCENARIO_COMPUTED"
+     }
+    ]
+   }
+  ],
+  "evidence_match_current_step": {
+   "vitc": {
+    "route": "UNKNOWN",
+    "route_basis": "COMPOSITION_NO_STATED_DIFFERENCE",
+    "axis_match": {
+     "salt": "NO_STATED_DIFFERENCE",
+     "acid": "NO_STATED_DIFFERENCE",
+     "lipid": "NO_STATED_DIFFERENCE"
+    },
+    "evidence_found": []
+   },
+   "lycopene": {
+    "route": "UNKNOWN",
+    "route_basis": "COMPOSITION_NO_STATED_DIFFERENCE",
+    "axis_match": {
+     "salt": "NO_STATED_DIFFERENCE",
+     "acid": "NO_STATED_DIFFERENCE",
+     "lipid": "NO_STATED_DIFFERENCE"
+    },
+    "evidence_found": []
+   }
+  },
+  "similar_public_recipe_reference": {
+   "note": "A DIFFERENT recipe (public, Wikibooks) found by similarity search; its conditions are typical values for comparison, not facts about this kitchen.",
+   "title": "Steamed Sweet Rice",
+   "licence": "CC BY-SA (Wikibooks Cookbook)",
+   "heat_steps": [
+    {
+     "step": 15,
+     "action": "Steam",
+     "food": "rice",
+     "process": "PROC-000022 steam",
+     "family": "WET_HEAT",
+     "medium": "STEAM",
+     "duration_min": "30",
+     "temperature_C": "100",
+     "lid_state": null,
+     "food_T_typical_C": 100,
+     "thermal_dose_typical_min": null
+    },
+    {
+     "step": 17,
+     "action": "steam",
+     "food": "rice",
+     "process": "PROC-000022 steam",
+     "family": "WET_HEAT",
+     "medium": "STEAM",
+     "duration_min": "5",
+     "temperature_C": "100",
+     "lid_state": null,
+     "food_T_typical_C": 100,
+     "thermal_dose_typical_min": null
+    }
+   ]
+  },
+  "similar_recipes_found_in_corpus": 8461
+ },
+ "evidence": [],
+ "similar": {
+  "search": {
+   "query_foods": [
+    "rice"
+   ],
+   "query_processes": [
+    "simmer"
+   ],
+   "counts": {
+    "A1_BBC_GOOD_FOOD": 131,
+    "FOODCOM": 7274,
+    "GUTENBERG_SEGMENT": 1041,
+    "WIKIBOOKS": 15
+   },
+   "shown": [
+    {
+     "id": "WIKIBOOKS:302143",
+     "family": "WIKIBOOKS",
+     "title": "Rice Milk",
+     "score": 0.385,
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Rice_Milk",
+     "licence": "CC BY-SA (Wikibooks Cookbook)",
+     "steps_available": true
+    },
+    {
+     "id": "WIKIBOOKS:97954",
+     "family": "WIKIBOOKS",
+     "title": "Steamed Sweet Rice",
+     "score": 0.326,
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Steamed_Sweet_Rice",
+     "licence": "CC BY-SA (Wikibooks Cookbook)",
+     "steps_available": true
+    },
+    {
+     "id": "REC-039345",
+     "family": "GUTENBERG_SEGMENT",
+     "title": "Rice",
+     "score": 0.673,
+     "url": null,
+     "licence": "Public domain (Project Gutenberg)",
+     "steps_available": false
+    },
+    {
+     "id": "REC-026829",
+     "family": "GUTENBERG_SEGMENT",
+     "title": "Rice Woffles",
+     "score": 0.673,
+     "url": null,
+     "licence": "Public domain (Project Gutenberg)",
+     "steps_available": false
+    }
+   ],
+   "searched": 612903,
+   "min_score": 0.25,
+   "reference_id": "WIKIBOOKS:302143",
+   "reference_candidates": [
+    "WIKIBOOKS:302143",
+    "WIKIBOOKS:97954",
+    "WIKIBOOKS:149410",
+    "WIKIBOOKS:463520",
+    "WIKIBOOKS:5710"
+   ]
+  },
+  "reference": {
+   "id": "WIKIBOOKS:97954",
+   "title": "Steamed Sweet Rice",
+   "url": "https://en.wikibooks.org/wiki/Cookbook:Steamed_Sweet_Rice",
+   "licence": "CC BY-SA (Wikibooks Cookbook)",
+   "heat_steps": [
+    {
+     "step": 15,
+     "action": "Steam",
+     "food": "rice",
+     "process": "PROC-000022 steam",
+     "family": "WET_HEAT",
+     "medium": "STEAM",
+     "duration_min": "30",
+     "temperature_C": "100",
+     "lid_state": null,
+     "food_T_typical_C": 100,
+     "thermal_dose_typical_min": null
+    },
+    {
+     "step": 17,
+     "action": "steam",
+     "food": "rice",
+     "process": "PROC-000022 steam",
+     "family": "WET_HEAT",
+     "medium": "STEAM",
+     "duration_min": "5",
+     "temperature_C": "100",
+     "lid_state": null,
+     "food_T_typical_C": 100,
+     "thermal_dose_typical_min": null
+    }
+   ],
+   "same_process": true
+  }
+ },
+ "pipeline": [
+  {
+   "id": "parse",
+   "label": "Read recipe",
+   "status": "done",
+   "detail": "2 steps recognised",
+   "ms": 7
+  },
+  {
+   "id": "state",
+   "label": "Build state",
+   "status": "done",
+   "detail": "2 food states · foods: rice",
+   "ms": null
+  },
+  {
+   "id": "simulate",
+   "label": "Physics simulation",
+   "status": "done",
+   "detail": "Simmer (step 2, rice): food 90 °C simulated, 25 min stated, lid COVERED",
+   "ms": null
+  },
+  {
+   "id": "evidence",
+   "label": "Evidence lookup",
+   "status": "done",
+   "detail": "0 evidence rows found for the current step (axis match checked)",
+   "ms": null
+  },
+  {
+   "id": "similar",
+   "label": "Similar recipes",
+   "status": "done",
+   "detail": "8461 similar of 612,903 recipes · reference: “Steamed Sweet Rice” (Wikibooks, same process)",
+   "ms": 238
+  },
+  {
+   "id": "model",
+   "label": "Ask model",
+   "status": "done",
+   "detail": "answered",
+   "ms": 16124
+  },
+  {
+   "id": "verify",
+   "label": "Verify",
+   "status": "done",
+   "detail": "7/8 cited state facts match the engine",
+   "ms": null
+  }
+ ],
+ "system": {
+  "status": "STATE_AWARE_ADVICE",
+  "route": null,
+  "packet": null,
+  "draft": "- Reduce simmer time by 5–8 minutes (step 2: duration_min = 25, thermal_state = SCENARIO_COMPUTED, food_T_typical_C = 90°C simulated). Long covered simmer at near-boil over-gelatinizes starch.  \n- Use less water next time — the trace shows only “water” in lot_members with no ratio recorded (step 2: lot_members includes water, aqueous_present = true). A lower water-to-rice ratio limits excess starch release.  \n- Rinse rice until water runs clear before cooking (step 1: process = PROC-000084 rinse, unknown duration_min and temperature_C). Incomplete rinsing leaves surface starch that makes grains gluey.  \n- Keep the lid on but lower heat to a bare simmer (step 2: lid_state = COVERED, oxygen_exposure_proxy = LIMITED_LID). A vigorous boil agitates grains and breaks them down.  \n- Let rice rest off heat, covered, 5–10 minutes after simmering (step 2: hot_aqueous_minutes_so_far = 25, no rest step recorded). Residual steam finishes cooking evenly without over-softening.  \n\nUnknowns that would change advice: exact water-to-rice ratio, rice variety (short vs long grain), whether heat was a true gentle simmer or a rolling boil. Check those next time.",
+  "draft_check": null,
+  "final": "- Reduce simmer time by 5–8 minutes (step 2: duration_min = 25, thermal_state = SCENARIO_COMPUTED, food_T_typical_C = 90°C simulated). Long covered simmer at near-boil over-gelatinizes starch.  \n- Use less water next time — the trace shows only “water” in lot_members with no ratio recorded (step 2: lot_members includes water, aqueous_present = true). A lower water-to-rice ratio limits excess starch release.  \n- Rinse rice until water runs clear before cooking (step 1: process = PROC-000084 rinse, unknown duration_min and temperature_C). Incomplete rinsing leaves surface starch that makes grains gluey.  \n- Keep the lid on but lower heat to a bare simmer (step 2: lid_state = COVERED, oxygen_exposure_proxy = LIMITED_LID). A vigorous boil agitates grains and breaks them down.  \n- Let rice rest off heat, covered, 5–10 minutes after simmering (step 2: hot_aqueous_minutes_so_far = 25, no rest step recorded). Residual steam finishes cooking evenly without over-softening.  \n\nUnknowns that would change advice: exact water-to-rice ratio, rice variety (short vs long grain), whether heat was a true gentle simmer or a rolling boil. Check those next time.",
+  "used_template": false,
+  "draft_call": {
+   "status": "OK",
+   "ms": 16124
+  },
+  "label": "AI_SUGGESTED_STATE_GROUNDED",
+  "warnings": [],
+  "citations": [
+   {
+    "step": 2,
+    "field": "duration_min",
+    "claimed": "25",
+    "actual": "25",
+    "ok": true
+   },
+   {
+    "step": 2,
+    "field": "thermal_state",
+    "claimed": "SCENARIO_COMPUTED",
+    "actual": "SCENARIO_COMPUTED",
+    "ok": true
+   },
+   {
+    "step": 2,
+    "field": "food_T_typical_C",
+    "claimed": "90°C simulated",
+    "actual": "90.0",
+    "ok": true
+   },
+   {
+    "step": 2,
+    "field": "aqueous_present",
+    "claimed": "true",
+    "actual": "true",
+    "ok": true
+   },
+   {
+    "step": 1,
+    "field": "process",
+    "claimed": "PROC-000084 rinse",
+    "actual": "PROC-000084 rinse",
+    "ok": true
+   },
+   {
+    "step": 2,
+    "field": "lid_state",
+    "claimed": "COVERED",
+    "actual": "COVERED",
+    "ok": true
+   },
+   {
+    "step": 2,
+    "field": "oxygen_exposure_proxy",
+    "claimed": "LIMITED_LID",
+    "actual": "LIMITED_LID",
+    "ok": true
+   },
+   {
+    "step": 2,
+    "field": "hot_aqueous_minutes_so_far",
+    "claimed": "25",
+    "actual": "NOT_IN_TRACE",
+    "ok": false
+   }
+  ]
+ },
+ "plain": {
+  "status": "OK",
+  "text": "Use less water (typically a 1:1.5 or 1:2 rice-to-water ratio depending on the variety) and reduce the simmering time to 15–18 minutes, then let it rest covered off-heat for 10 minutes. Ensure you rinse the rice thoroughly until the water runs clear to remove excess surface starch.",
+  "ms": 4174,
+  "warnings": []
+ },
+ "licence_hits": [],
+ "timing_ms": {
+  "pipeline": 7,
+  "similar": 238,
+  "total": 16375
+ },
+ "_run": {
+  "slug": "ui-rice-mushy-run1",
+  "note": "saved from the first of two full UI sequences (capture.mjs live via tools/live_demo.sh), 23 Nov 2026",
+  "recipe_text": "Rinse the rice. Simmer the rice in water with the lid on for 25 minutes.",
+  "question": "My rice turned out mushy and gluey. What should I change next time?"
+ }
+}
