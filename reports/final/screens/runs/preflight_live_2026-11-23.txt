@@ -1,0 +1,62 @@
+CulinaryState preflight · 2026-11-23 15:06 · 9b06202
+1 · Snapshot
+  ✓ signature and file hashes verify (bf0f80611429…)
+  ✓ in-memory rebuild matches disk (--check FRESH)
+2 · Secrets and licence markers
+  ✓ no NVIDIA key in tracked files
+  ✓ no private key in tracked files
+  ✓ public key committed
+3 · Public build (no CS_LIVE_ENABLED)
+  ✓ next build
+  ✓ no BBC marker in shipped files (public/ and the whole .next build)
+  ✓ GET / → 200
+  ✓ GET /lab → 200
+  ✓ GET /compare → 200
+  ✓ GET /method → 200
+  ✓ GET /snapshot/manifest.json → 200
+  ✓ GET /snapshot/manifest.sig → 200
+  ✓ GET /snapshot/public_key.pem → 200
+  ✓ GET /live → 404 (live hidden)
+  ✓ GET /api/live → 404 (live hidden)
+  ✓ POST /api/live/analyse → 404
+  ✓ /: badge says signature verified
+  ✓ /: no link to /live
+  ✓ /lab: badge says signature verified
+  ✓ /lab: no link to /live
+  ✓ /compare: badge says signature verified
+  ✓ /compare: no link to /live
+  ✓ /method: badge says signature verified
+  ✓ /method: no link to /live
+4 · Engine-down path (CS_LIVE_ENABLED=1, engine unreachable)
+  ✓ GET /live → 200
+  ✓ GET /api/live reports offline
+  ✓ /live shows the engine-offline chip
+5 · Live presets through the running engine (127.0.0.1:8770)
+  ✓ ★ Tomatoes + potatoes · boiled together: mode NUTRIENT, verify done, 10587 ms
+  ✓ Tomatoes fried · would boiling keep more?: mode NUTRIENT, verify done, 10450 ms
+  ✓ Pasta · vinegar by mistake: mode ADVICE, verify done, 24954 ms
+  ✓ Potatoes · boiled, then fried: mode NUTRIENT, verify done, 7770 ms
+  4/4 presets reached Verify without error
+
+PREFLIGHT PASS
+
+UI runs through tools/live_demo.sh (engine with CS_LLM_TIMEOUT_S=240, web app on :3000), driven by tools/screens/capture.mjs live (Playwright, Chrome headless, light 1600x1000):
+-- full 4-preset sequence (pasta is the third preset)
+  {"preset":"★ Tomatoes + potatoes · boiled together","mode":"NUTRIENT","route":"DIRECT","stages_done_of_7":7,"verify_detail":"claim verifier passed: LLM answer shown","system_rendered":true,"plain_rendered":true,"llm_error_chip":false,"template_fallback":false,"draft_call":"OK","citations_ok":0,"citations_total":0,"citations_failed":[],"red_chips_on_page":0,"total_ms":12197}
+  {"preset":"Tomatoes fried · would boiling keep more?","mode":"NUTRIENT","route":"DIRECT","stages_done_of_7":7,"verify_detail":"claim verifier passed: LLM answer shown","system_rendered":true,"plain_rendered":true,"llm_error_chip":false,"template_fallback":false,"draft_call":"OK","citations_ok":0,"citations_total":0,"citations_failed":[],"red_chips_on_page":0,"total_ms":18504}
+  {"preset":"Pasta · vinegar by mistake","mode":"ADVICE","route":null,"stages_done_of_7":7,"verify_detail":"6/6 cited state facts match the engine","system_rendered":true,"plain_rendered":true,"llm_error_chip":false,"template_fallback":false,"draft_call":"OK","citations_ok":6,"citations_total":6,"citations_failed":[],"red_chips_on_page":0,"total_ms":11648}
+  {"preset":"Potatoes · boiled, then fried","mode":"NUTRIENT","route":"UNKNOWN","stages_done_of_7":7,"verify_detail":"claim verifier passed: LLM answer shown","system_rendered":true,"plain_rendered":true,"llm_error_chip":false,"template_fallback":false,"draft_call":"OK","citations_ok":0,"citations_total":0,"citations_failed":[],"red_chips_on_page":0,"total_ms":26037}
+-- second pasta run alone (CS_CAPTURE_ONLY=pasta_vinegar)
+  {"preset":"Pasta · vinegar by mistake","mode":"ADVICE","route":null,"stages_done_of_7":7,"verify_detail":"5/5 cited state facts match the engine","system_rendered":true,"plain_rendered":true,"llm_error_chip":false,"template_fallback":false,"draft_call":"OK","citations_ok":5,"citations_total":5,"citations_failed":[],"red_chips_on_page":0,"total_ms":13667}
+
+Pasta · vinegar by mistake, per run (verifier N/N, red chip)
+- scratch-launcher candidate run (runs_v2/cand-t3f-pasta-vinegar.json): 8/9, one red chip. Checker artifact: the model wrote lot_members = [pasta], the trace holds pasta. Fact correct.
+- UI run 1 (inside the full sequence): 6/6, no red chip, no LLM error chip, no template fallback.
+- UI run 2 (alone): 5/5, no red chip, no LLM error chip, no template fallback.
+
+Notes (added by hand, not script output)
+- Both UI sequences' checks: all 7 pipeline stage icons done, system and plain answers both rendered, no LLM error chip, no template fallback (draft_call OK), for all four presets in the full sequence.
+- Preflight section 5 passed 4/4 on the first attempt.
+- The earlier T3 preset (rice) is the documented runner-up: its UI runs read 7/8 twice, both checker artifacts. It was replaced because plain's rice advice was about as good as the system's.
+- Doubtful food-science lines flagged in SHOWCASE_V2.md for pasta: 'acid can soften starch' (candidate run; acid generally slows starch swelling), 'a quick finish will soften it' (UI run 1), 'the vinegar mostly drained away' (UI run 2; concentration is unknown in the trace).
+- live_demo.sh worked with no timeout or other error. It runs `next dev` (a Next dev badge shows in the screenshots) and opens a browser tab. The preflight build shares web/.next with `next dev`, so the web app was stopped before the preflight and the engine was left running.
