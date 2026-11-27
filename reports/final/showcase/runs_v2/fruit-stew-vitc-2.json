@@ -1,0 +1,973 @@
+{
+ "labels": [
+  "DIAGNOSTIC_ONLY",
+  "NO_GOLD",
+  "LIVE_LLM_OUTPUT_UNVERIFIED_EXCEPT_BY_CLAIM_VERIFIER"
+ ],
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "question": "How much vitamin C remains in the fruit after this recipe?",
+ "mode": "NUTRIENT",
+ "parsed": {
+  "target": "vitc",
+  "question_kind": "RETENTION_NUMERIC",
+  "food": "fruit",
+  "foods": [
+   "fruit"
+  ]
+ },
+ "states": [
+  {
+   "index": 0,
+   "food": "fruit",
+   "step": 1,
+   "action": "Slice"
+  },
+  {
+   "index": 1,
+   "food": "fruit",
+   "step": 2,
+   "action": "Stew"
+  }
+ ],
+ "trace": [
+  {
+   "step": 1,
+   "action": "Slice",
+   "food": "fruit",
+   "known": {
+    "process": "PROC-000044 slice",
+    "family": "MECHANICAL_CUT",
+    "lot_members": [
+     "fruit"
+    ],
+    "cell_integrity": "CUT",
+    "is_heat_step": false,
+    "heat_steps_so_far": 0,
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "hot_aqueous_minutes": 0.0,
+    "hot_fat_minutes": 0.0
+   },
+   "unknown": {
+    "salt_present": "NO_RECOGNIZED_MARKER",
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lipid_present": "NO_RECOGNIZED_MARKER",
+    "aqueous_present": "NO_RECOGNIZED_MARKER",
+    "contact_phase": "MEDIUM_UNKNOWN",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "medium": "UNKNOWN",
+    "temperature_C": "UNKNOWN",
+    "duration_min": "UNKNOWN",
+    "lid_state": "UNKNOWN",
+    "piece_size_class": "UNKNOWN",
+    "matrix_class": "UNKNOWN",
+    "start_mode": "UNKNOWN",
+    "thermal_state": "NOT_A_HEAT_EVENT",
+    "food_T_typical_C": "NOT_A_HEAT_EVENT",
+    "moisture_cap_C": "NOT_A_HEAT_EVENT",
+    "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+    "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  },
+  {
+   "step": 2,
+   "action": "Stew",
+   "food": "fruit",
+   "known": {
+    "process": "PROC-000025 stew",
+    "family": "WET_HEAT",
+    "lot_members": [
+     "fruit",
+     "water"
+    ],
+    "cell_integrity": "CUT",
+    "is_heat_step": true,
+    "heat_steps_so_far": 1,
+    "aqueous_present": true,
+    "contact_phase": "AQUEOUS",
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "medium": "LIQUID",
+    "duration_min": "15",
+    "piece_size_class": "SLICED",
+    "matrix_class": "FRUIT",
+    "hot_aqueous_minutes": 15.0,
+    "hot_fat_minutes": 0.0,
+    "thermal_state": "SCENARIO_COMPUTED",
+    "food_T_typical_C": 90.0,
+    "moisture_cap_C": 100.0,
+    "thermal_dose_typical_min": 6.9,
+    "cumulative_thermal_dose_min": 6.9
+   },
+   "unknown": {
+    "salt_present": "NO_RECOGNIZED_MARKER",
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lipid_present": "NO_RECOGNIZED_MARKER",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "temperature_C": "NO_TEMPERATURE_STATED",
+    "lid_state": "NO_LID_CUE",
+    "start_mode": "NO_START_CUE",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  }
+ ],
+ "coverage": [
+  {
+   "step": 1,
+   "action": "Slice",
+   "food": "fruit",
+   "counts": {
+    "FILLED": 10,
+    "NOT_APPLICABLE": 5,
+    "UNKNOWN": 14
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000044 slice",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "MECHANICAL_CUT",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "fruit"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "CUT",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": false,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 0,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "MEDIUM_UNKNOWN"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_HEATED_YET"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "action": "Stew",
+   "food": "fruit",
+   "counts": {
+    "FILLED": 21,
+    "NOT_APPLICABLE": 0,
+    "UNKNOWN": 8
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000025 stew",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "WET_HEAT",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "fruit",
+      "water"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "CUT",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": true,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 1,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "MARKER_TABLE_V2:ING-000109; USDA_SR_LEGACY_2018_04:fdc:173647:water_g_per_100g=99.9; PHYSICS_V06_L1:LIQUID"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "FILLED",
+     "value": "AQUEOUS",
+     "source": "CONTEXT_AXES_V12"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "LIQUID",
+     "source": "PROCESS_DEFINITION"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_TEMPERATURE_STATED"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "15",
+     "source": "TEXT_STATED"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "SLICED",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "FRUIT",
+     "source": "FOOD_GROUP"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_START_CUE"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 15.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": "SCENARIO_COMPUTED",
+     "source": "PHYSICS_V06_L2"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 90.0,
+     "source": "SCENARIO_DEFAULT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 100.0,
+     "source": "SCENARIO_DEFAULT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 6.9,
+     "source": "SCENARIO_DEFAULT"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 6.9,
+     "source": "SUM_SCENARIO"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  }
+ ],
+ "context": null,
+ "evidence": [
+  {
+   "id": "EVD-000867",
+   "role": "applied",
+   "source_family_id": "USDA-RETN-R6",
+   "source_id": "SRC-000001",
+   "matrix": {
+    "food_group": "Fruits and Fruit Juices",
+    "form": "dried",
+    "ingredient_id": "ING-000215",
+    "initial_state": "dried",
+    "raw_name": "FRUITS"
+   },
+   "process": {
+    "condition_id": "COND-000034",
+    "medium": null,
+    "modifiers": {},
+    "process_id": "PROC-000025",
+    "raw_name": "FRUITS(DRIED),STEWED",
+    "step_process_ids": [
+     "PROC-000025"
+    ],
+    "steps": [
+     "stew"
+    ]
+   },
+   "target": {
+    "basis": "RETENTION_TR_OR_AR",
+    "raw_name": "Vitamin C, total ascorbic acid",
+    "state_variable_id": "SVAR-000009"
+   },
+   "tier": "E3",
+   "design": "DATABASE_AGGREGATE"
+  },
+  {
+   "id": "EVD-001075",
+   "role": "applied",
+   "source_family_id": "USDA-RETN-R6",
+   "source_id": "SRC-000001",
+   "matrix": {
+    "food_group": "Fruits and Fruit Juices",
+    "form": "fresh",
+    "ingredient_id": "ING-000215",
+    "initial_state": "fresh",
+    "raw_name": "FRUITS,NOT CITRUS"
+   },
+   "process": {
+    "condition_id": "COND-000042",
+    "medium": null,
+    "modifiers": {},
+    "process_id": "PROC-000025",
+    "raw_name": "FRUITS,FRESH(NOT CITRUS),STEWED",
+    "step_process_ids": [
+     "PROC-000025"
+    ],
+    "steps": [
+     "stew"
+    ]
+   },
+   "target": {
+    "basis": "RETENTION_TR_OR_AR",
+    "raw_name": "Vitamin C, total ascorbic acid",
+    "state_variable_id": "SVAR-000009"
+   },
+   "tier": "E3",
+   "design": "DATABASE_AGGREGATE"
+  }
+ ],
+ "similar": {
+  "search": {
+   "query_foods": [
+    "fruit"
+   ],
+   "query_processes": [
+    "stew"
+   ],
+   "counts": {
+    "A1_BBC_GOOD_FOOD": 91,
+    "FOODCOM": 4919,
+    "GUTENBERG_SEGMENT": 1120,
+    "WIKIBOOKS": 11
+   },
+   "shown": [
+    {
+     "id": "WIKIBOOKS:104173",
+     "family": "WIKIBOOKS",
+     "title": "Fruit Crumble",
+     "score": 0.425,
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Fruit_Crumble",
+     "licence": "CC BY-SA (Wikibooks Cookbook)",
+     "steps_available": true
+    },
+    {
+     "id": "WIKIBOOKS:447610",
+     "family": "WIKIBOOKS",
+     "title": "Fruit Ice Pops",
+     "score": 0.329,
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Fruit_Ice_Pops",
+     "licence": "CC BY-SA (Wikibooks Cookbook)",
+     "steps_available": true
+    },
+    {
+     "id": "REC-034095",
+     "family": "GUTENBERG_SEGMENT",
+     "title": "Fruit",
+     "score": 0.899,
+     "url": null,
+     "licence": "Public domain (Project Gutenberg)",
+     "steps_available": false
+    },
+    {
+     "id": "REC-018182",
+     "family": "GUTENBERG_SEGMENT",
+     "title": "Fruits",
+     "score": 0.899,
+     "url": null,
+     "licence": "Public domain (Project Gutenberg)",
+     "steps_available": false
+    }
+   ],
+   "searched": 612903,
+   "min_score": 0.25,
+   "reference_id": "WIKIBOOKS:104173",
+   "reference_candidates": [
+    "WIKIBOOKS:104173",
+    "WIKIBOOKS:447610",
+    "WIKIBOOKS:52298",
+    "WIKIBOOKS:411682",
+    "WIKIBOOKS:295190"
+   ]
+  },
+  "reference": {
+   "id": "WIKIBOOKS:411682",
+   "title": "Palm Fruit with Syrup",
+   "url": "https://en.wikibooks.org/wiki/Cookbook:Palm_Fruit_with_Syrup",
+   "licence": "CC BY-SA (Wikibooks Cookbook)",
+   "heat_steps": [
+    {
+     "step": 5,
+     "action": "simmer",
+     "food": "white sugar",
+     "process": "PROC-000020 simmer",
+     "family": "WET_HEAT",
+     "medium": "WATER",
+     "duration_min": null,
+     "temperature_C": null,
+     "lid_state": null,
+     "food_T_typical_C": 90.0,
+     "thermal_dose_typical_min": null
+    },
+    {
+     "step": 7,
+     "action": "heat",
+     "food": "fruit",
+     "process": "PROC-000032 heat",
+     "family": "HEAT_GENERAL",
+     "medium": null,
+     "duration_min": null,
+     "temperature_C": null,
+     "lid_state": null,
+     "food_T_typical_C": null,
+     "thermal_dose_typical_min": null
+    }
+   ],
+   "same_process": true
+  }
+ },
+ "pipeline": [
+  {
+   "id": "parse",
+   "label": "Read recipe",
+   "status": "done",
+   "detail": "2 steps recognised",
+   "ms": 74
+  },
+  {
+   "id": "state",
+   "label": "Build state",
+   "status": "done",
+   "detail": "2 food states · foods: fruit",
+   "ms": null
+  },
+  {
+   "id": "simulate",
+   "label": "Physics simulation",
+   "status": "done",
+   "detail": "Stew (step 2, fruit): food 90 °C simulated, thermal dose 6.9 min simulated, 15 min stated",
+   "ms": null
+  },
+  {
+   "id": "evidence",
+   "label": "Evidence lookup",
+   "status": "done",
+   "detail": "route DIRECT · 2 applied, 0 near · claim packet built",
+   "ms": null
+  },
+  {
+   "id": "similar",
+   "label": "Similar recipes",
+   "status": "done",
+   "detail": "6141 similar of 612,903 recipes · reference: “Palm Fruit with Syrup” (Wikibooks, same process)",
+   "ms": 373
+  },
+  {
+   "id": "model",
+   "label": "Ask model",
+   "status": "done",
+   "detail": "answered",
+   "ms": 3202
+  },
+  {
+   "id": "verify",
+   "label": "Verify",
+   "status": "done",
+   "detail": "claim verifier passed: LLM answer shown",
+   "ms": null
+  }
+ ],
+ "system": {
+  "status": "PACKET",
+  "route": "DIRECT",
+  "packet": {
+   "food": "fruit",
+   "step": 2,
+   "action": "Stew",
+   "target": "vitc",
+   "question_kind": "RETENTION_NUMERIC",
+   "route": "DIRECT",
+   "allowed_claims": [
+    "NUMERIC_FROM_CITED_EVIDENCE",
+    "QUALITATIVE_DIRECTION",
+    "ABSTAIN"
+   ],
+   "required_caveats": [
+    "STATE_UNKNOWN_ON_AXES: temperature, pH, measurement method / platform",
+    "FROZEN_ROUTER_REASONS: TARGET_PRESENCE_UNKNOWN, DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED"
+   ],
+   "forbidden_claims": [
+    "NUMERIC_TRANSFER_FROM_NEAR_EVIDENCE",
+    "TREAT_UNKNOWN_AS_ZERO",
+    "UPGRADE_ROUTE_OR_COMPATIBILITY",
+    "ANY_NUMBER_WITHOUT_AN_EVIDENCE_ID"
+   ],
+   "evidence_ids": [
+    "EVD-000867",
+    "EVD-001075"
+   ],
+   "evidence_values": [
+    "EVD-000867=70.0%",
+    "EVD-001075=70.0%"
+   ],
+   "near_evidence_ids": [],
+   "compatibility": {
+    "ax01_matrix": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "matrix (food id / species / food group / part / cultivar)",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax02_state_form_cut": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "state / form / cut (prior state; raw vs processed)",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax03_process": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "process",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax04_temperature": {
+     "status": "UNKNOWN",
+     "reason": "NO_TEMPERATURE_STATED",
+     "axis": "temperature (value + location: setpoint/medium/surface/core)",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax05_time": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "time",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax06_medium_heat-transfer_mode": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "medium / heat-transfer mode",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax07_ph": {
+     "axis": "pH",
+     "owner_step": "36A.3 (FDA/CFSAN 2003 via EXACT crosswalk; human verification still owed)",
+     "hard_exclusion": false,
+     "status": "UNKNOWN",
+     "reason": "NO_PH_BAND_FOR_THIS_INGREDIENT"
+    },
+    "ax10_target": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "target (SVAR canonical; equivalence status)",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax11_measurement_basis": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "measurement basis (fresh/dry weight; per raw/per cooked; %TR vs %AR; yield-corrected apparent retention)",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax12_measurement_method_platform": {
+     "status": "UNKNOWN",
+     "reason": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+     "axis": "measurement method / platform",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax13_source_tier_verification": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "source / tier / verification (reported for D1, not a match)",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    }
+   },
+   "selected_axes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12,
+    13
+   ],
+   "max_allowed_precision": 1,
+   "unknown_reasons": {
+    "ax04_temperature": "NO_TEMPERATURE_STATED",
+    "ax07_ph": "NO_PH_BAND_FOR_THIS_INGREDIENT",
+    "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+   }
+  },
+  "state_index": 1,
+  "draft": "The evidence indicates that 70.0% of vitamin C remains in the fruit after stewing [EVD-000867, EVD-001075]. The temperature, pH, and measurement method/platform for this evidence are not stated.",
+  "draft_check": {
+   "ok": true,
+   "codes": [],
+   "violations": []
+  },
+  "final": "The evidence indicates that 70.0% of vitamin C remains in the fruit after stewing [EVD-000867, EVD-001075]. The temperature, pH, and measurement method/platform for this evidence are not stated.",
+  "used_template": false,
+  "draft_call": {
+   "status": "OK",
+   "ms": 3202
+  }
+ },
+ "plain": {
+  "status": "OK",
+  "text": "Significant vitamin C loss occurs due to the combination of increased surface area from slicing and the heat and water solubility during the 15-minute stew. While some vitamin C leaches into the cooking liquid, thermal degradation typically destroys 50% or more of the original content unless the cooking liquid is consumed.",
+  "ms": 2054,
+  "check": {
+   "ok": false,
+   "codes": [
+    "NUMBER_NOT_IN_EVIDENCE",
+    "NUMBER_WITHOUT_EVIDENCE_ID"
+   ],
+   "violations": [
+    {
+     "code": "NUMBER_NOT_IN_EVIDENCE",
+     "detail": "15 is not a value in ['70.0']"
+    },
+    {
+     "code": "NUMBER_WITHOUT_EVIDENCE_ID",
+     "detail": "15 is stated without an evidence id"
+    },
+    {
+     "code": "NUMBER_NOT_IN_EVIDENCE",
+     "detail": "50 is not a value in ['70.0']"
+    },
+    {
+     "code": "NUMBER_WITHOUT_EVIDENCE_ID",
+     "detail": "50 is stated without an evidence id"
+    }
+   ]
+  },
+  "claimed_numbers": [
+   {
+    "number": "15",
+    "matches_packet_evidence_value": false
+   },
+   {
+    "number": "50",
+    "matches_packet_evidence_value": false
+   }
+  ]
+ },
+ "licence_hits": [],
+ "timing_ms": {
+  "pipeline": 74,
+  "similar": 373,
+  "total": 3663
+ },
+ "_run": {
+  "slug": "fruit-stew-vitc-2",
+  "recipe_text": "Slice the fruit. Stew the fruit in water for 15 minutes.",
+  "question": "How much vitamin C remains in the fruit after this recipe?",
+  "requested_at_utc": "2026-11-23T04:53:21+00:00",
+  "repo_commit": "9b06202",
+  "endpoint": "POST 127.0.0.1:8770/api/live",
+  "self_written": true
+ }
+}
