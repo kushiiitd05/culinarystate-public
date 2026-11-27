@@ -1,0 +1,1072 @@
+{
+ "labels": [
+  "DIAGNOSTIC_ONLY",
+  "NO_GOLD",
+  "LIVE_LLM_OUTPUT_UNVERIFIED_EXCEPT_BY_CLAIM_VERIFIER"
+ ],
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "question": "My onions burned and went bitter. How do I avoid that next time?",
+ "mode": "ADVICE",
+ "parsed": {
+  "target": null,
+  "question_kind": "RETENTION_NUMERIC",
+  "food": "onion",
+  "foods": [
+   "onion"
+  ]
+ },
+ "states": [
+  {
+   "index": 0,
+   "food": "onion",
+   "step": 1,
+   "action": "Slice"
+  },
+  {
+   "index": 1,
+   "food": "onion",
+   "step": 2,
+   "action": "Fry"
+  }
+ ],
+ "trace": [
+  {
+   "step": 1,
+   "action": "Slice",
+   "food": "onion",
+   "known": {
+    "process": "PROC-000044 slice",
+    "family": "MECHANICAL_CUT",
+    "lot_members": [
+     "onion"
+    ],
+    "cell_integrity": "CUT",
+    "is_heat_step": false,
+    "heat_steps_so_far": 0,
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "hot_aqueous_minutes": 0.0,
+    "hot_fat_minutes": 0.0
+   },
+   "unknown": {
+    "salt_present": "NO_RECOGNIZED_MARKER",
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lipid_present": "NO_RECOGNIZED_MARKER",
+    "aqueous_present": "NO_RECOGNIZED_MARKER",
+    "contact_phase": "MEDIUM_UNKNOWN",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "medium": "UNKNOWN",
+    "temperature_C": "UNKNOWN",
+    "duration_min": "UNKNOWN",
+    "lid_state": "UNKNOWN",
+    "piece_size_class": "UNKNOWN",
+    "matrix_class": "UNKNOWN",
+    "start_mode": "UNKNOWN",
+    "thermal_state": "NOT_A_HEAT_EVENT",
+    "food_T_typical_C": "NOT_A_HEAT_EVENT",
+    "moisture_cap_C": "NOT_A_HEAT_EVENT",
+    "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+    "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  },
+  {
+   "step": 2,
+   "action": "Fry",
+   "food": "onion",
+   "known": {
+    "process": "PROC-000009 fry",
+    "family": "FAT_HEAT",
+    "lot_members": [
+     "butter",
+     "onion"
+    ],
+    "cell_integrity": "CUT",
+    "is_heat_step": true,
+    "heat_steps_so_far": 1,
+    "salt_present": true,
+    "lipid_present": true,
+    "contact_phase": "LIPID",
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "medium": "PAN_CONTACT_OIL",
+    "duration_min": "10",
+    "piece_size_class": "SLICED",
+    "hot_aqueous_minutes": 0.0,
+    "hot_fat_minutes": 10.0,
+    "thermal_state": "SCENARIO_COMPUTED",
+    "food_T_typical_C": 100.0,
+    "moisture_cap_C": 100.0,
+    "thermal_dose_typical_min": 8.703,
+    "cumulative_thermal_dose_min": 8.703
+   },
+   "unknown": {
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "aqueous_present": "NO_RECOGNIZED_MARKER",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "temperature_C": "NO_TEMPERATURE_STATED",
+    "lid_state": "NO_LID_CUE",
+    "matrix_class": "MULTIPLE_FOOD_GROUPS",
+    "start_mode": "NO_START_CUE",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  }
+ ],
+ "coverage": [
+  {
+   "step": 1,
+   "action": "Slice",
+   "food": "onion",
+   "counts": {
+    "FILLED": 10,
+    "NOT_APPLICABLE": 5,
+    "UNKNOWN": 14
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000044 slice",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "MECHANICAL_CUT",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "onion"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "CUT",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": false,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 0,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "MEDIUM_UNKNOWN"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_HEATED_YET"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "action": "Fry",
+   "food": "onion",
+   "counts": {
+    "FILLED": 21,
+    "NOT_APPLICABLE": 0,
+    "UNKNOWN": 8
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000009 fry",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "FAT_HEAT",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "butter",
+      "onion"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "CUT",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": true,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 1,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "USDA_SR_LEGACY_2018_04:fdc:173410:sodium_mg_per_100g=643"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "MARKER_TABLE_V2:ING-000001; USDA_SR_LEGACY_2018_04:fdc:173410:fat_g_per_100g=81.11; PHYSICS_V06_L1:PAN_CONTACT_OIL"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "FILLED",
+     "value": "LIPID",
+     "source": "CONTEXT_AXES_V12"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "PAN_CONTACT_OIL",
+     "source": "PROCESS_DEFINITION"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_TEMPERATURE_STATED"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "10",
+     "source": "TEXT_STATED"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "SLICED",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "MULTIPLE_FOOD_GROUPS"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_START_CUE"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 10.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": "SCENARIO_COMPUTED",
+     "source": "PHYSICS_V06_L2"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 100.0,
+     "source": "SCENARIO_DEFAULT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 100.0,
+     "source": "SCENARIO_DEFAULT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 8.703,
+     "source": "SCENARIO_DEFAULT"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 8.703,
+     "source": "SUM_SCENARIO"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  }
+ ],
+ "context": {
+  "where_you_are": {
+   "food": "onion",
+   "current_step": 2,
+   "action": "Fry",
+   "total_steps": 2,
+   "hot_aqueous_minutes_so_far": 0.0,
+   "hot_fat_minutes_so_far": 10.0
+  },
+  "state_trace": [
+   {
+    "step": 1,
+    "action": "Slice",
+    "food": "onion",
+    "known": {
+     "process": "PROC-000044 slice",
+     "family": "MECHANICAL_CUT",
+     "lot_members": [
+      "onion"
+     ],
+     "cell_integrity": "CUT",
+     "is_heat_step": false,
+     "heat_steps_so_far": 0,
+     "salt_exposure_before": false,
+     "acid_exposure_before": false,
+     "hot_aqueous_minutes": 0.0,
+     "hot_fat_minutes": 0.0
+    },
+    "unknown": {
+     "salt_present": "NO_RECOGNIZED_MARKER",
+     "acid_present": "NO_RECOGNIZED_MARKER",
+     "lipid_present": "NO_RECOGNIZED_MARKER",
+     "aqueous_present": "NO_RECOGNIZED_MARKER",
+     "contact_phase": "MEDIUM_UNKNOWN",
+     "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+     "medium": "UNKNOWN",
+     "temperature_C": "UNKNOWN",
+     "duration_min": "UNKNOWN",
+     "lid_state": "UNKNOWN",
+     "piece_size_class": "UNKNOWN",
+     "matrix_class": "UNKNOWN",
+     "start_mode": "UNKNOWN",
+     "thermal_state": "NOT_A_HEAT_EVENT",
+     "food_T_typical_C": "NOT_A_HEAT_EVENT",
+     "moisture_cap_C": "NOT_A_HEAT_EVENT",
+     "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+     "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+     "oxygen_exposure_proxy": "NO_LID_CUE"
+    }
+   },
+   {
+    "step": 2,
+    "action": "Fry",
+    "food": "onion",
+    "known": {
+     "process": "PROC-000009 fry",
+     "family": "FAT_HEAT",
+     "lot_members": [
+      "butter",
+      "onion"
+     ],
+     "cell_integrity": "CUT",
+     "is_heat_step": true,
+     "heat_steps_so_far": 1,
+     "salt_present": true,
+     "lipid_present": true,
+     "contact_phase": "LIPID",
+     "salt_exposure_before": false,
+     "acid_exposure_before": false,
+     "medium": "PAN_CONTACT_OIL",
+     "duration_min": "10",
+     "piece_size_class": "SLICED",
+     "hot_aqueous_minutes": 0.0,
+     "hot_fat_minutes": 10.0,
+     "thermal_state": "SCENARIO_COMPUTED",
+     "food_T_typical_C": 100.0,
+     "moisture_cap_C": 100.0,
+     "thermal_dose_typical_min": 8.703,
+     "cumulative_thermal_dose_min": 8.703
+    },
+    "unknown": {
+     "acid_present": "NO_RECOGNIZED_MARKER",
+     "aqueous_present": "NO_RECOGNIZED_MARKER",
+     "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+     "temperature_C": "NO_TEMPERATURE_STATED",
+     "lid_state": "NO_LID_CUE",
+     "matrix_class": "MULTIPLE_FOOD_GROUPS",
+     "start_mode": "NO_START_CUE",
+     "oxygen_exposure_proxy": "NO_LID_CUE"
+    }
+   }
+  ],
+  "changes": [
+   {
+    "from_step": 1,
+    "to_step": 2,
+    "changes": [
+     {
+      "field": "family",
+      "kind": "CHANGED",
+      "before": "MECHANICAL_CUT",
+      "after": "FAT_HEAT"
+     },
+     {
+      "field": "heat_steps_so_far",
+      "kind": "CHANGED",
+      "before": 0,
+      "after": 1
+     },
+     {
+      "field": "is_heat_step",
+      "kind": "CHANGED",
+      "before": false,
+      "after": true
+     },
+     {
+      "field": "lot_members",
+      "kind": "CHANGED",
+      "before": [
+       "onion"
+      ],
+      "after": [
+       "butter",
+       "onion"
+      ]
+     },
+     {
+      "field": "process",
+      "kind": "CHANGED",
+      "before": "PROC-000044 slice",
+      "after": "PROC-000009 fry"
+     },
+     {
+      "field": "contact_phase",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": "LIPID"
+     },
+     {
+      "field": "lipid_present",
+      "kind": "CHANGED",
+      "before": "NO_RECOGNIZED_MARKER",
+      "after": true
+     },
+     {
+      "field": "salt_present",
+      "kind": "CHANGED",
+      "before": "NO_RECOGNIZED_MARKER",
+      "after": true
+     },
+     {
+      "field": "cumulative_thermal_dose_min",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": 8.703
+     },
+     {
+      "field": "duration_min",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": "10"
+     },
+     {
+      "field": "food_T_typical_C",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": 100.0
+     },
+     {
+      "field": "hot_fat_minutes",
+      "kind": "CHANGED",
+      "before": 0.0,
+      "after": 10.0
+     },
+     {
+      "field": "lid_state",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "matrix_class",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "medium",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": "PAN_CONTACT_OIL"
+     },
+     {
+      "field": "moisture_cap_C",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": 100.0
+     },
+     {
+      "field": "piece_size_class",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": "SLICED"
+     },
+     {
+      "field": "start_mode",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "temperature_C",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "thermal_dose_typical_min",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": 8.703
+     },
+     {
+      "field": "thermal_state",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": "SCENARIO_COMPUTED"
+     }
+    ]
+   }
+  ],
+  "evidence_match_current_step": {
+   "vitc": {
+    "route": "UNKNOWN",
+    "route_basis": "COMPOSITION_UNCONFIRMED_IN_SOURCE:SALT+LIPID",
+    "axis_match": {
+     "salt": "UNCONFIRMED",
+     "acid": "NO_STATED_DIFFERENCE",
+     "lipid": "UNCONFIRMED"
+    },
+    "evidence_found": []
+   },
+   "lycopene": {
+    "route": "UNKNOWN",
+    "route_basis": "COMPOSITION_UNCONFIRMED_IN_SOURCE:SALT+LIPID",
+    "axis_match": {
+     "salt": "UNCONFIRMED",
+     "acid": "NO_STATED_DIFFERENCE",
+     "lipid": "UNCONFIRMED"
+    },
+    "evidence_found": []
+   }
+  },
+  "similar_public_recipe_reference": {
+   "note": "A DIFFERENT recipe (public, Wikibooks) found by similarity search; its conditions are typical values for comparison, not facts about this kitchen.",
+   "title": "Fried Onion Blooms",
+   "licence": "CC BY-SA (Wikibooks Cookbook)",
+   "heat_steps": [
+    {
+     "step": 21,
+     "action": "Fry",
+     "food": "onion",
+     "process": "PROC-000009 fry",
+     "family": "FAT_HEAT",
+     "medium": "PAN_CONTACT_OIL",
+     "duration_min": null,
+     "temperature_C": null,
+     "lid_state": null,
+     "food_T_typical_C": 100.0,
+     "thermal_dose_typical_min": null
+    },
+    {
+     "step": 25,
+     "action": "Fry",
+     "food": "onion",
+     "process": "PROC-000009 fry",
+     "family": "FAT_HEAT",
+     "medium": "PAN_CONTACT_OIL",
+     "duration_min": null,
+     "temperature_C": null,
+     "lid_state": null,
+     "food_T_typical_C": 100.0,
+     "thermal_dose_typical_min": null
+    }
+   ]
+  },
+  "similar_recipes_found_in_corpus": 7084
+ },
+ "evidence": [],
+ "similar": {
+  "search": {
+   "query_foods": [
+    "onion"
+   ],
+   "query_processes": [
+    "fry"
+   ],
+   "counts": {
+    "A1_BBC_GOOD_FOOD": 197,
+    "FOODCOM": 6343,
+    "GUTENBERG_SEGMENT": 511,
+    "WIKIBOOKS": 33
+   },
+   "shown": [
+    {
+     "id": "WIKIBOOKS:457030",
+     "family": "WIKIBOOKS",
+     "title": "Onion Salt",
+     "score": 0.47,
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Onion_Salt",
+     "licence": "CC BY-SA (Wikibooks Cookbook)",
+     "steps_available": true
+    },
+    {
+     "id": "WIKIBOOKS:135205",
+     "family": "WIKIBOOKS",
+     "title": "Easy Onion Chicken",
+     "score": 0.451,
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Easy_Onion_Chicken",
+     "licence": "CC BY-SA (Wikibooks Cookbook)",
+     "steps_available": true
+    },
+    {
+     "id": "REC-049677",
+     "family": "GUTENBERG_SEGMENT",
+     "title": "Onions",
+     "score": 0.903,
+     "url": null,
+     "licence": "Public domain (Project Gutenberg)",
+     "steps_available": false
+    },
+    {
+     "id": "REC-024584",
+     "family": "GUTENBERG_SEGMENT",
+     "title": "The Onion",
+     "score": 0.903,
+     "url": null,
+     "licence": "Public domain (Project Gutenberg)",
+     "steps_available": false
+    }
+   ],
+   "searched": 612903,
+   "min_score": 0.25,
+   "reference_id": "WIKIBOOKS:457030",
+   "reference_candidates": [
+    "WIKIBOOKS:457030",
+    "WIKIBOOKS:135205",
+    "WIKIBOOKS:365693",
+    "WIKIBOOKS:23278",
+    "WIKIBOOKS:127670"
+   ]
+  },
+  "reference": {
+   "id": "WIKIBOOKS:127670",
+   "title": "Fried Onion Blooms",
+   "url": "https://en.wikibooks.org/wiki/Cookbook:Fried_Onion_Blooms",
+   "licence": "CC BY-SA (Wikibooks Cookbook)",
+   "heat_steps": [
+    {
+     "step": 21,
+     "action": "Fry",
+     "food": "onion",
+     "process": "PROC-000009 fry",
+     "family": "FAT_HEAT",
+     "medium": "PAN_CONTACT_OIL",
+     "duration_min": null,
+     "temperature_C": null,
+     "lid_state": null,
+     "food_T_typical_C": 100.0,
+     "thermal_dose_typical_min": null
+    },
+    {
+     "step": 25,
+     "action": "Fry",
+     "food": "onion",
+     "process": "PROC-000009 fry",
+     "family": "FAT_HEAT",
+     "medium": "PAN_CONTACT_OIL",
+     "duration_min": null,
+     "temperature_C": null,
+     "lid_state": null,
+     "food_T_typical_C": 100.0,
+     "thermal_dose_typical_min": null
+    }
+   ],
+   "same_process": true
+  }
+ },
+ "pipeline": [
+  {
+   "id": "parse",
+   "label": "Read recipe",
+   "status": "done",
+   "detail": "2 steps recognised",
+   "ms": 52
+  },
+  {
+   "id": "state",
+   "label": "Build state",
+   "status": "done",
+   "detail": "2 food states · foods: onion",
+   "ms": null
+  },
+  {
+   "id": "simulate",
+   "label": "Physics simulation",
+   "status": "done",
+   "detail": "Fry (step 2, onion): food 100 °C simulated, thermal dose 8.703 min simulated, 10 min stated",
+   "ms": null
+  },
+  {
+   "id": "evidence",
+   "label": "Evidence lookup",
+   "status": "done",
+   "detail": "0 evidence rows found for the current step (axis match checked)",
+   "ms": null
+  },
+  {
+   "id": "similar",
+   "label": "Similar recipes",
+   "status": "done",
+   "detail": "7084 similar of 612,903 recipes · reference: “Fried Onion Blooms” (Wikibooks, same process)",
+   "ms": 674
+  },
+  {
+   "id": "model",
+   "label": "Ask model",
+   "status": "done",
+   "detail": "answered",
+   "ms": 13831
+  },
+  {
+   "id": "verify",
+   "label": "Verify",
+   "status": "done",
+   "detail": "6/6 cited state facts match the engine",
+   "ms": null
+  }
+ ],
+ "system": {
+  "status": "STATE_AWARE_ADVICE",
+  "route": null,
+  "packet": null,
+  "draft": "- Lower the pan temperature before adding onions (step 2: temperature_C = NO_TEMPERATURE_STATED, simulated food_T_typical_C = 100°C). Butter’s milk solids burn around 150 °C; use a moderate heat or switch to oil with a higher smoke point.  \n- Shorten the fry time or stir more often (step 2: duration_min = 10, simulated cumulative_thermal_dose_min = 8.7). Sliced onions need only 5–7 minutes at a gentle sauté to soften without charring.  \n- Add a splash of water or cover briefly (step 2: lid_state = NO_LID_CUE, oxygen_exposure_proxy = NO_LID_CUE). A lid or 1–2 Tbsp water creates steam, keeps the pan near 100 °C, and prevents the dry‑pan burn.  \n- Introduce a little acid early (step 2: acid_present = NO_RECOGNIZED_MARKER). A pinch of salt plus a dash of vinegar or lemon juice slows Maillard browning and reduces bitterness.  \n- Cut onions a bit thicker or use a two‑stage cook (step 1: piece_size_class = UNKNOWN → step 2: SLICED). Thicker slices or a quick sweat covered, then uncover to finish, gives more control over moisture loss.",
+  "draft_check": null,
+  "final": "- Lower the pan temperature before adding onions (step 2: temperature_C = NO_TEMPERATURE_STATED, simulated food_T_typical_C = 100°C). Butter’s milk solids burn around 150 °C; use a moderate heat or switch to oil with a higher smoke point.  \n- Shorten the fry time or stir more often (step 2: duration_min = 10, simulated cumulative_thermal_dose_min = 8.7). Sliced onions need only 5–7 minutes at a gentle sauté to soften without charring.  \n- Add a splash of water or cover briefly (step 2: lid_state = NO_LID_CUE, oxygen_exposure_proxy = NO_LID_CUE). A lid or 1–2 Tbsp water creates steam, keeps the pan near 100 °C, and prevents the dry‑pan burn.  \n- Introduce a little acid early (step 2: acid_present = NO_RECOGNIZED_MARKER). A pinch of salt plus a dash of vinegar or lemon juice slows Maillard browning and reduces bitterness.  \n- Cut onions a bit thicker or use a two‑stage cook (step 1: piece_size_class = UNKNOWN → step 2: SLICED). Thicker slices or a quick sweat covered, then uncover to finish, gives more control over moisture loss.",
+  "used_template": false,
+  "draft_call": {
+   "status": "OK",
+   "ms": 13831
+  },
+  "label": "AI_SUGGESTED_STATE_GROUNDED",
+  "warnings": [],
+  "citations": [
+   {
+    "step": 2,
+    "field": "temperature_C",
+    "claimed": "NO_TEMPERATURE_STATED",
+    "actual": "NO_TEMPERATURE_STATED",
+    "ok": true
+   },
+   {
+    "step": 2,
+    "field": "duration_min",
+    "claimed": "10",
+    "actual": "10",
+    "ok": true
+   },
+   {
+    "step": 2,
+    "field": "lid_state",
+    "claimed": "NO_LID_CUE",
+    "actual": "NO_LID_CUE",
+    "ok": true
+   },
+   {
+    "step": 2,
+    "field": "oxygen_exposure_proxy",
+    "claimed": "NO_LID_CUE",
+    "actual": "NO_LID_CUE",
+    "ok": true
+   },
+   {
+    "step": 2,
+    "field": "acid_present",
+    "claimed": "NO_RECOGNIZED_MARKER",
+    "actual": "NO_RECOGNIZED_MARKER",
+    "ok": true
+   },
+   {
+    "step": 1,
+    "field": "piece_size_class",
+    "claimed": "UNKNOWN → step 2: SLICED",
+    "actual": "UNKNOWN",
+    "ok": true
+   }
+  ]
+ },
+ "plain": {
+  "status": "OK",
+  "text": "Lower the heat to medium or medium-low and stir the onions frequently to ensure even cooking without scorching. Alternatively, use a combination of butter and a splash of oil to raise the smoke point, or add a pinch of salt to help draw out moisture and prevent sticking.",
+  "ms": 1539,
+  "warnings": []
+ },
+ "licence_hits": [],
+ "timing_ms": {
+  "pipeline": 52,
+  "similar": 674,
+  "total": 14558
+ },
+ "_run": {
+  "slug": "cand-t3c-onions-burned",
+  "candidate": "t3c",
+  "recipe_text": "Slice the onions. Fry the onions in butter over high heat for 10 minutes.",
+  "question": "My onions burned and went bitter. How do I avoid that next time?",
+  "requested_at_utc": "2026-11-23T09:24:26+00:00",
+  "repo_commit": "9b06202",
+  "endpoint": "POST 127.0.0.1:8770/api/live",
+  "self_written": true
+ }
+}
