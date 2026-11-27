@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.vercel/
+.env*
+__pycache__/
+*.pyc
+.DS_Store
+brag-output*/
