@@ -1,0 +1,739 @@
+{
+ "labels": [
+  "DIAGNOSTIC_ONLY",
+  "NO_GOLD",
+  "LIVE_LLM_OUTPUT_UNVERIFIED_EXCEPT_BY_CLAIM_VERIFIER"
+ ],
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "question": "How much vitamin C remains in the potatoes after baking?",
+ "mode": "NUTRIENT",
+ "parsed": {
+  "target": "vitc",
+  "question_kind": "RETENTION_NUMERIC",
+  "food": "potato",
+  "foods": [
+   "potato"
+  ]
+ },
+ "states": [
+  {
+   "index": 0,
+   "food": "potato",
+   "step": 1,
+   "action": "Bake"
+  }
+ ],
+ "trace": [
+  {
+   "step": 1,
+   "action": "Bake",
+   "food": "potato",
+   "known": {
+    "process": "PROC-000001 bake",
+    "family": "DRY_HEAT",
+    "lot_members": [
+     "potato"
+    ],
+    "cell_integrity": "NO_CUT_RECORDED",
+    "is_heat_step": true,
+    "heat_steps_so_far": 1,
+    "contact_phase": "AIR",
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "medium": "OVEN_AIR",
+    "temperature_C": "200",
+    "duration_min": "60",
+    "matrix_class": "VEGETABLE",
+    "hot_aqueous_minutes": 0.0,
+    "hot_fat_minutes": 0.0,
+    "thermal_state": "SCENARIO_COMPUTED",
+    "food_T_typical_C": 100.0,
+    "moisture_cap_C": 100.0
+   },
+   "unknown": {
+    "salt_present": "NO_RECOGNIZED_MARKER",
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lipid_present": "NO_RECOGNIZED_MARKER",
+    "aqueous_present": "NO_RECOGNIZED_MARKER",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "lid_state": "NO_LID_CUE",
+    "piece_size_class": "NO_CUT_HISTORY",
+    "start_mode": "NO_START_CUE",
+    "thermal_dose_typical_min": "DOSE_NOT_COMPUTED",
+    "cumulative_thermal_dose_min": "DOSE_NOT_COMPUTED",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  }
+ ],
+ "coverage": [
+  {
+   "step": 1,
+   "action": "Bake",
+   "food": "potato",
+   "counts": {
+    "FILLED": 18,
+    "NOT_APPLICABLE": 0,
+    "UNKNOWN": 11
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000001 bake",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "DRY_HEAT",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "potato"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "NO_CUT_RECORDED",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": true,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 1,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "FILLED",
+     "value": "AIR",
+     "source": "CONTEXT_AXES_V12"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "OVEN_AIR",
+     "source": "PROCESS_DEFINITION"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "200",
+     "source": "TEXT_STATED"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "60",
+     "source": "TEXT_STATED"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_CUT_HISTORY"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "VEGETABLE",
+     "source": "FOOD_GROUP"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_START_CUE"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": "SCENARIO_COMPUTED",
+     "source": "PHYSICS_V06_L2"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 100.0,
+     "source": "SCENARIO_DEFAULT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 100.0,
+     "source": "SCENARIO_DEFAULT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "DOSE_NOT_COMPUTED"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "DOSE_NOT_COMPUTED"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  }
+ ],
+ "context": null,
+ "evidence": [
+  {
+   "id": "EVD-002115",
+   "role": "applied",
+   "source_family_id": "USDA-RETN-R6",
+   "source_id": "SRC-000001",
+   "matrix": {
+    "food_group": "Vegetables and Vegetable Products",
+    "form": null,
+    "ingredient_id": "ING-000027",
+    "initial_state": null,
+    "raw_name": "POTATOES"
+   },
+   "process": {
+    "condition_id": "COND-000082",
+    "medium": null,
+    "modifiers": {
+     "vessel": "casserole"
+    },
+    "process_id": "PROC-000001",
+    "raw_name": "POTATOES,BAKED IN CASSEROLE",
+    "step_process_ids": [
+     "PROC-000001"
+    ],
+    "steps": [
+     "bake"
+    ]
+   },
+   "target": {
+    "basis": "RETENTION_TR_OR_AR",
+    "raw_name": "Vitamin C, total ascorbic acid",
+    "state_variable_id": "SVAR-000009"
+   },
+   "tier": "E3",
+   "design": "DATABASE_AGGREGATE"
+  },
+  {
+   "id": "EVD-002141",
+   "role": "applied",
+   "source_family_id": "USDA-RETN-R6",
+   "source_id": "SRC-000001",
+   "matrix": {
+    "food_group": "Vegetables and Vegetable Products",
+    "form": null,
+    "ingredient_id": "ING-000027",
+    "initial_state": null,
+    "raw_name": "POTATOES"
+   },
+   "process": {
+    "condition_id": "COND-000083",
+    "medium": null,
+    "modifiers": {
+     "skin": "ON"
+    },
+    "process_id": "PROC-000001",
+    "raw_name": "POTATOES,BAKED IN SKIN",
+    "step_process_ids": [
+     "PROC-000001"
+    ],
+    "steps": [
+     "bake"
+    ]
+   },
+   "target": {
+    "basis": "RETENTION_TR_OR_AR",
+    "raw_name": "Vitamin C, total ascorbic acid",
+    "state_variable_id": "SVAR-000009"
+   },
+   "tier": "E3",
+   "design": "DATABASE_AGGREGATE"
+  },
+  {
+   "id": "EVD-002375",
+   "role": "applied",
+   "source_family_id": "USDA-RETN-R6",
+   "source_id": "SRC-000001",
+   "matrix": {
+    "food_group": "Vegetables and Vegetable Products",
+    "form": "frozen",
+    "ingredient_id": "ING-000027",
+    "initial_state": "frozen",
+    "raw_name": "POTATOES"
+   },
+   "process": {
+    "condition_id": "COND-000092",
+    "medium": null,
+    "modifiers": {
+     "start_state": "frozen"
+    },
+    "process_id": "PROC-000001",
+    "raw_name": "POTATOES,CKD FROM FRZN,BAKED STUFFD",
+    "step_process_ids": [
+     "PROC-000001"
+    ],
+    "steps": [
+     "bake"
+    ]
+   },
+   "target": {
+    "basis": "RETENTION_TR_OR_AR",
+    "raw_name": "Vitamin C, total ascorbic acid",
+    "state_variable_id": "SVAR-000009"
+   },
+   "tier": "E3",
+   "design": "DATABASE_AGGREGATE"
+  }
+ ],
+ "similar": {
+  "search": {
+   "query_foods": [
+    "potato"
+   ],
+   "query_processes": [
+    "bake"
+   ],
+   "counts": {
+    "A1_BBC_GOOD_FOOD": 427,
+    "FOODCOM": 17023,
+    "GUTENBERG_SEGMENT": 1812,
+    "WIKIBOOKS": 65
+   },
+   "shown": [
+    {
+     "id": "WIKIBOOKS:451653",
+     "family": "WIKIBOOKS",
+     "title": "Roasted Potatoes",
+     "score": 0.634,
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Roasted_Potatoes",
+     "licence": "CC BY-SA (Wikibooks Cookbook)",
+     "steps_available": true
+    },
+    {
+     "id": "WIKIBOOKS:451976",
+     "family": "WIKIBOOKS",
+     "title": "Potatoes Excaloped",
+     "score": 0.598,
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Potatoes_Excaloped",
+     "licence": "CC BY-SA (Wikibooks Cookbook)",
+     "steps_available": true
+    },
+    {
+     "id": "REC-072224",
+     "family": "GUTENBERG_SEGMENT",
+     "title": "Chambery Potatoes",
+     "score": 0.903,
+     "url": null,
+     "licence": "Public domain (Project Gutenberg)",
+     "steps_available": false
+    },
+    {
+     "id": "REC-033943",
+     "family": "GUTENBERG_SEGMENT",
+     "title": "Potatoes",
+     "score": 0.903,
+     "url": null,
+     "licence": "Public domain (Project Gutenberg)",
+     "steps_available": false
+    }
+   ],
+   "searched": 612903,
+   "min_score": 0.25,
+   "reference_id": "WIKIBOOKS:451653",
+   "reference_candidates": [
+    "WIKIBOOKS:451653",
+    "WIKIBOOKS:451976",
+    "WIKIBOOKS:451654",
+    "WIKIBOOKS:451651",
+    "WIKIBOOKS:33699"
+   ]
+  },
+  "reference": {
+   "id": "WIKIBOOKS:451653",
+   "title": "Roasted Potatoes",
+   "url": "https://en.wikibooks.org/wiki/Cookbook:Roasted_Potatoes",
+   "licence": "CC BY-SA (Wikibooks Cookbook)",
+   "heat_steps": [
+    {
+     "step": 5,
+     "action": "Roast",
+     "food": "potato",
+     "process": "PROC-000002 roast",
+     "family": "DRY_HEAT",
+     "medium": "OVEN_AIR",
+     "duration_min": null,
+     "temperature_C": null,
+     "lid_state": null,
+     "food_T_typical_C": 100.0,
+     "thermal_dose_typical_min": null
+    }
+   ],
+   "same_process": true
+  }
+ },
+ "pipeline": [
+  {
+   "id": "parse",
+   "label": "Read recipe",
+   "status": "done",
+   "detail": "1 steps recognised",
+   "ms": 46
+  },
+  {
+   "id": "state",
+   "label": "Build state",
+   "status": "done",
+   "detail": "1 food states · foods: potato",
+   "ms": null
+  },
+  {
+   "id": "simulate",
+   "label": "Physics simulation",
+   "status": "done",
+   "detail": "Bake (step 1, potato): food 100 °C simulated, 60 min stated",
+   "ms": null
+  },
+  {
+   "id": "evidence",
+   "label": "Evidence lookup",
+   "status": "done",
+   "detail": "route DIRECT · 3 applied, 0 near · claim packet built",
+   "ms": null
+  },
+  {
+   "id": "similar",
+   "label": "Similar recipes",
+   "status": "done",
+   "detail": "19327 similar of 612,903 recipes · reference: “Roasted Potatoes” (Wikibooks, same process)",
+   "ms": 279
+  },
+  {
+   "id": "model",
+   "label": "Ask model",
+   "status": "done",
+   "detail": "answered",
+   "ms": 2194
+  },
+  {
+   "id": "verify",
+   "label": "Verify",
+   "status": "done",
+   "detail": "claim verifier passed: LLM answer shown",
+   "ms": null
+  }
+ ],
+ "system": {
+  "status": "PACKET",
+  "route": "DIRECT",
+  "packet": {
+   "food": "potato",
+   "step": 1,
+   "action": "Bake",
+   "target": "vitc",
+   "question_kind": "RETENTION_NUMERIC",
+   "route": "DIRECT",
+   "allowed_claims": [
+    "NUMERIC_FROM_CITED_EVIDENCE",
+    "QUALITATIVE_DIRECTION",
+    "ABSTAIN"
+   ],
+   "required_caveats": [
+    "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+    "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+   ],
+   "forbidden_claims": [
+    "NUMERIC_TRANSFER_FROM_NEAR_EVIDENCE",
+    "TREAT_UNKNOWN_AS_ZERO",
+    "UPGRADE_ROUTE_OR_COMPATIBILITY",
+    "ANY_NUMBER_WITHOUT_AN_EVIDENCE_ID"
+   ],
+   "evidence_ids": [
+    "EVD-002115",
+    "EVD-002141",
+    "EVD-002375"
+   ],
+   "evidence_values": [
+    "EVD-002115=80.0%",
+    "EVD-002141=80.0%",
+    "EVD-002375=80.0%"
+   ],
+   "near_evidence_ids": [],
+   "compatibility": {
+    "ax01_matrix": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "matrix (food id / species / food group / part / cultivar)",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax02_state_form_cut": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "state / form / cut (prior state; raw vs processed)",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax03_process": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "process",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax04_temperature": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "temperature (value + location: setpoint/medium/surface/core)",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax05_time": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "time",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax06_medium_heat-transfer_mode": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "medium / heat-transfer mode",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax07_ph": {
+     "axis": "pH",
+     "owner_step": "36A.3 (FDA/CFSAN 2003 via EXACT crosswalk; human verification still owed)",
+     "hard_exclusion": false,
+     "status": "EVALUABLE",
+     "reason": null,
+     "ph_low": 5.4,
+     "ph_high": 5.9,
+     "value_type": "INTERVAL",
+     "acidity": "LOW_ACID",
+     "item_as_printed": "Potatoes",
+     "basis": "FDA_PH_2003_VIA_AI_DRAFTED_CROSSWALK",
+     "source": "FDA/CFSAN Approximate pH of Foods and Food Products, Oct 2003 (webharvest.gov peth04, 2004-10-31)",
+     "source_sha256": "4580cc3d0188ec1c9e518e4b945d1bc8150fba9f9872b028d03d6b12599c7ac1",
+     "verify_status": "UNVERIFIED_CROSSWALK_AI_DRAFTED"
+    },
+    "ax10_target": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "target (SVAR canonical; equivalence status)",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax11_measurement_basis": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "measurement basis (fresh/dry weight; per raw/per cooked; %TR vs %AR; yield-corrected apparent retention)",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax12_measurement_method_platform": {
+     "status": "UNKNOWN",
+     "reason": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+     "axis": "measurement method / platform",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax13_source_tier_verification": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "source / tier / verification (reported for D1, not a match)",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    }
+   },
+   "selected_axes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12,
+    13
+   ],
+   "max_allowed_precision": 1,
+   "unknown_reasons": {
+    "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+   }
+  },
+  "state_index": 0,
+  "draft": "Vitamin C retention after baking potatoes is 80.0% [EVD-002115, EVD-002141, EVD-002375]. The measurement method/platform is unknown.",
+  "draft_check": {
+   "ok": true,
+   "codes": [],
+   "violations": []
+  },
+  "final": "Vitamin C retention after baking potatoes is 80.0% [EVD-002115, EVD-002141, EVD-002375]. The measurement method/platform is unknown.",
+  "used_template": false,
+  "draft_call": {
+   "status": "OK",
+   "ms": 2194
+  }
+ },
+ "plain": {
+  "status": "OK",
+  "text": "Baking potatoes at 200°C for 60 minutes typically retains approximately 60–80% of their original vitamin C content, as the heat degrades this heat-sensitive nutrient over time. Keeping the skin on during baking helps minimize losses by protecting the flesh from direct heat and oxidation.",
+  "ms": 909,
+  "check": {
+   "ok": false,
+   "codes": [
+    "NUMBER_NOT_IN_EVIDENCE",
+    "NUMBER_WITHOUT_EVIDENCE_ID"
+   ],
+   "violations": [
+    {
+     "code": "NUMBER_NOT_IN_EVIDENCE",
+     "detail": "60 is not a value in ['80.0']"
+    },
+    {
+     "code": "NUMBER_WITHOUT_EVIDENCE_ID",
+     "detail": "60 is stated without an evidence id"
+    },
+    {
+     "code": "NUMBER_WITHOUT_EVIDENCE_ID",
+     "detail": "80 is stated without an evidence id"
+    }
+   ]
+  },
+  "claimed_numbers": [
+   {
+    "number": "60",
+    "matches_packet_evidence_value": false
+   },
+   {
+    "number": "80",
+    "matches_packet_evidence_value": true
+   }
+  ]
+ },
+ "licence_hits": [],
+ "timing_ms": {
+  "pipeline": 46,
+  "similar": 279,
+  "total": 2553
+ },
+ "_run": {
+  "slug": "bake-potato-vitc-rerun-2",
+  "recipe_text": "Bake the potatoes in the oven at 200 C for 60 minutes.",
+  "question": "How much vitamin C remains in the potatoes after baking?",
+  "requested_at_utc": "2026-11-23T05:14:17+00:00",
+  "repo_commit": "9b06202",
+  "endpoint": "POST 127.0.0.1:8770/api/live",
+  "self_written": true
+ }
+}
