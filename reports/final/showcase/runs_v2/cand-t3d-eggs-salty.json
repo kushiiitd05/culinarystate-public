@@ -1,0 +1,2808 @@
+{
+ "labels": [
+  "DIAGNOSTIC_ONLY",
+  "NO_GOLD",
+  "LIVE_LLM_OUTPUT_UNVERIFIED_EXCEPT_BY_CLAIM_VERIFIER"
+ ],
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "question": "The scrambled eggs came out too salty. How can I save them?",
+ "mode": "ADVICE",
+ "parsed": {
+  "target": null,
+  "question_kind": "RETENTION_NUMERIC",
+  "food": "egg",
+  "foods": [
+   "egg",
+   "cheese"
+  ]
+ },
+ "states": [
+  {
+   "index": 0,
+   "food": "egg",
+   "step": 1,
+   "action": "Crack"
+  },
+  {
+   "index": 1,
+   "food": "egg",
+   "step": 4,
+   "action": "Pour"
+  },
+  {
+   "index": 2,
+   "food": "egg",
+   "step": 5,
+   "action": "stir"
+  },
+  {
+   "index": 3,
+   "food": "egg",
+   "step": 6,
+   "action": "Add"
+  },
+  {
+   "index": 4,
+   "food": "cheese",
+   "step": 6,
+   "action": "Add"
+  },
+  {
+   "index": 5,
+   "food": "egg",
+   "step": 7,
+   "action": "Cook"
+  },
+  {
+   "index": 6,
+   "food": "cheese",
+   "step": 7,
+   "action": "Cook"
+  }
+ ],
+ "trace": [
+  {
+   "step": 1,
+   "action": "Crack",
+   "food": "egg",
+   "known": {
+    "process": "PROC-000148 crack",
+    "family": "MECHANICAL_CUT",
+    "lot_members": [
+     "egg"
+    ],
+    "cell_integrity": "CUT",
+    "is_heat_step": false,
+    "heat_steps_so_far": 0,
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "hot_aqueous_minutes": 0.0,
+    "hot_fat_minutes": 0.0
+   },
+   "unknown": {
+    "salt_present": "NO_RECOGNIZED_MARKER",
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lipid_present": "NO_RECOGNIZED_MARKER",
+    "aqueous_present": "NO_RECOGNIZED_MARKER",
+    "contact_phase": "MEDIUM_UNKNOWN",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "medium": "UNKNOWN",
+    "temperature_C": "UNKNOWN",
+    "duration_min": "UNKNOWN",
+    "lid_state": "UNKNOWN",
+    "piece_size_class": "UNKNOWN",
+    "matrix_class": "UNKNOWN",
+    "start_mode": "UNKNOWN",
+    "thermal_state": "NOT_A_HEAT_EVENT",
+    "food_T_typical_C": "NOT_A_HEAT_EVENT",
+    "moisture_cap_C": "NOT_A_HEAT_EVENT",
+    "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+    "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  },
+  {
+   "step": 4,
+   "action": "Pour",
+   "food": "egg",
+   "known": {
+    "process": "PROC-000089 pour",
+    "family": "COMBINATION",
+    "lot_members": [
+     "egg",
+     "salt"
+    ],
+    "cell_integrity": "CUT",
+    "is_heat_step": false,
+    "heat_steps_so_far": 0,
+    "salt_present": true,
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "hot_aqueous_minutes": 0.0,
+    "hot_fat_minutes": 0.0
+   },
+   "unknown": {
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lipid_present": "NO_RECOGNIZED_MARKER",
+    "aqueous_present": "NO_RECOGNIZED_MARKER",
+    "contact_phase": "MEDIUM_UNKNOWN",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "medium": "UNKNOWN",
+    "temperature_C": "UNKNOWN",
+    "duration_min": "UNKNOWN",
+    "lid_state": "UNKNOWN",
+    "piece_size_class": "UNKNOWN",
+    "matrix_class": "UNKNOWN",
+    "start_mode": "UNKNOWN",
+    "thermal_state": "NOT_A_HEAT_EVENT",
+    "food_T_typical_C": "NOT_A_HEAT_EVENT",
+    "moisture_cap_C": "NOT_A_HEAT_EVENT",
+    "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+    "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  },
+  {
+   "step": 5,
+   "action": "stir",
+   "food": "egg",
+   "known": {
+    "process": "PROC-000064 stir",
+    "family": "MECHANICAL_MIX",
+    "lot_members": [
+     "egg",
+     "salt"
+    ],
+    "cell_integrity": "CUT",
+    "is_heat_step": false,
+    "heat_steps_so_far": 0,
+    "salt_present": true,
+    "salt_exposure_before": true,
+    "acid_exposure_before": false,
+    "hot_aqueous_minutes": 0.0,
+    "hot_fat_minutes": 0.0
+   },
+   "unknown": {
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lipid_present": "NO_RECOGNIZED_MARKER",
+    "aqueous_present": "NO_RECOGNIZED_MARKER",
+    "contact_phase": "MEDIUM_UNKNOWN",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "medium": "UNKNOWN",
+    "temperature_C": "UNKNOWN",
+    "duration_min": "UNKNOWN",
+    "lid_state": "UNKNOWN",
+    "piece_size_class": "UNKNOWN",
+    "matrix_class": "UNKNOWN",
+    "start_mode": "UNKNOWN",
+    "thermal_state": "NOT_A_HEAT_EVENT",
+    "food_T_typical_C": "NOT_A_HEAT_EVENT",
+    "moisture_cap_C": "NOT_A_HEAT_EVENT",
+    "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+    "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  },
+  {
+   "step": 6,
+   "action": "Add",
+   "food": "egg",
+   "known": {
+    "process": "PROC-000088 add",
+    "family": "COMBINATION",
+    "lot_members": [
+     "cheese",
+     "egg",
+     "salt"
+    ],
+    "cell_integrity": "CUT",
+    "is_heat_step": false,
+    "heat_steps_so_far": 0,
+    "salt_present": true,
+    "lipid_present": true,
+    "aqueous_present": true,
+    "contact_phase": "AQUEOUS+LIPID",
+    "salt_exposure_before": true,
+    "acid_exposure_before": false,
+    "hot_aqueous_minutes": 0.0,
+    "hot_fat_minutes": 0.0
+   },
+   "unknown": {
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "medium": "UNKNOWN",
+    "temperature_C": "UNKNOWN",
+    "duration_min": "UNKNOWN",
+    "lid_state": "UNKNOWN",
+    "piece_size_class": "UNKNOWN",
+    "matrix_class": "UNKNOWN",
+    "start_mode": "UNKNOWN",
+    "thermal_state": "NOT_A_HEAT_EVENT",
+    "food_T_typical_C": "NOT_A_HEAT_EVENT",
+    "moisture_cap_C": "NOT_A_HEAT_EVENT",
+    "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+    "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  },
+  {
+   "step": 6,
+   "action": "Add",
+   "food": "cheese",
+   "known": {
+    "process": "PROC-000088 add",
+    "family": "COMBINATION",
+    "lot_members": [
+     "cheese",
+     "egg",
+     "salt"
+    ],
+    "cell_integrity": "NO_CUT_RECORDED",
+    "is_heat_step": false,
+    "heat_steps_so_far": 0,
+    "salt_present": true,
+    "lipid_present": true,
+    "aqueous_present": true,
+    "contact_phase": "AQUEOUS+LIPID",
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "hot_aqueous_minutes": 0.0,
+    "hot_fat_minutes": 0.0
+   },
+   "unknown": {
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "medium": "UNKNOWN",
+    "temperature_C": "UNKNOWN",
+    "duration_min": "UNKNOWN",
+    "lid_state": "UNKNOWN",
+    "piece_size_class": "UNKNOWN",
+    "matrix_class": "UNKNOWN",
+    "start_mode": "UNKNOWN",
+    "thermal_state": "NOT_A_HEAT_EVENT",
+    "food_T_typical_C": "NOT_A_HEAT_EVENT",
+    "moisture_cap_C": "NOT_A_HEAT_EVENT",
+    "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+    "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  },
+  {
+   "step": 7,
+   "action": "Cook",
+   "food": "egg",
+   "known": {
+    "process": "PROC-000031 cook",
+    "family": "HEAT_GENERAL",
+    "lot_members": [
+     "cheese",
+     "egg",
+     "salt"
+    ],
+    "cell_integrity": "CUT",
+    "is_heat_step": true,
+    "heat_steps_so_far": 1,
+    "salt_present": true,
+    "lipid_present": true,
+    "aqueous_present": true,
+    "contact_phase": "AQUEOUS+LIPID",
+    "salt_exposure_before": true,
+    "acid_exposure_before": false,
+    "duration_min": "1",
+    "matrix_class": "DAIRY",
+    "hot_aqueous_minutes": 1.0,
+    "hot_fat_minutes": 1.0,
+    "thermal_state": "SCENARIO_UNKNOWN"
+   },
+   "unknown": {
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "medium": "NO_MEDIUM_IN_PROCESS_MAP",
+    "temperature_C": "NO_TEMPERATURE_STATED",
+    "lid_state": "NO_LID_CUE",
+    "piece_size_class": "NO_CUT_HISTORY",
+    "start_mode": "NO_START_CUE",
+    "food_T_typical_C": "SCENARIO_UNKNOWN",
+    "moisture_cap_C": "SCENARIO_UNKNOWN",
+    "thermal_dose_typical_min": "DOSE_NOT_COMPUTED",
+    "cumulative_thermal_dose_min": "DOSE_NOT_COMPUTED",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  },
+  {
+   "step": 7,
+   "action": "Cook",
+   "food": "cheese",
+   "known": {
+    "process": "PROC-000031 cook",
+    "family": "HEAT_GENERAL",
+    "lot_members": [
+     "cheese",
+     "egg",
+     "salt"
+    ],
+    "cell_integrity": "NO_CUT_RECORDED",
+    "is_heat_step": true,
+    "heat_steps_so_far": 1,
+    "salt_present": true,
+    "lipid_present": true,
+    "aqueous_present": true,
+    "contact_phase": "AQUEOUS+LIPID",
+    "salt_exposure_before": true,
+    "acid_exposure_before": false,
+    "duration_min": "1",
+    "matrix_class": "DAIRY",
+    "hot_aqueous_minutes": 1.0,
+    "hot_fat_minutes": 1.0,
+    "thermal_state": "SCENARIO_UNKNOWN"
+   },
+   "unknown": {
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "medium": "NO_MEDIUM_IN_PROCESS_MAP",
+    "temperature_C": "NO_TEMPERATURE_STATED",
+    "lid_state": "NO_LID_CUE",
+    "piece_size_class": "NO_CUT_HISTORY",
+    "start_mode": "NO_START_CUE",
+    "food_T_typical_C": "SCENARIO_UNKNOWN",
+    "moisture_cap_C": "SCENARIO_UNKNOWN",
+    "thermal_dose_typical_min": "DOSE_NOT_COMPUTED",
+    "cumulative_thermal_dose_min": "DOSE_NOT_COMPUTED",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  }
+ ],
+ "coverage": [
+  {
+   "step": 1,
+   "action": "Crack",
+   "food": "egg",
+   "counts": {
+    "FILLED": 10,
+    "NOT_APPLICABLE": 5,
+    "UNKNOWN": 14
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000148 crack",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "MECHANICAL_CUT",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "egg"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "CUT",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": false,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 0,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "MEDIUM_UNKNOWN"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_HEATED_YET"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  },
+  {
+   "step": 4,
+   "action": "Pour",
+   "food": "egg",
+   "counts": {
+    "FILLED": 11,
+    "NOT_APPLICABLE": 5,
+    "UNKNOWN": 13
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000089 pour",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "COMBINATION",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "egg",
+      "salt"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "CUT",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": false,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 0,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "MARKER_TABLE_V2:ING-000044; USDA_SR_LEGACY_2018_04:fdc:173468:sodium_mg_per_100g=38758"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "MEDIUM_UNKNOWN"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_HEATED_YET"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  },
+  {
+   "step": 5,
+   "action": "stir",
+   "food": "egg",
+   "counts": {
+    "FILLED": 11,
+    "NOT_APPLICABLE": 5,
+    "UNKNOWN": 13
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000064 stir",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "MECHANICAL_MIX",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "egg",
+      "salt"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "CUT",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": false,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 0,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "MARKER_TABLE_V2:ING-000044; USDA_SR_LEGACY_2018_04:fdc:173468:sodium_mg_per_100g=38758"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "MEDIUM_UNKNOWN"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_HEATED_YET"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  },
+  {
+   "step": 6,
+   "action": "Add",
+   "food": "egg",
+   "counts": {
+    "FILLED": 14,
+    "NOT_APPLICABLE": 5,
+    "UNKNOWN": 10
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000088 add",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "COMBINATION",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "cheese",
+      "egg",
+      "salt"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "CUT",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": false,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 0,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "MARKER_TABLE_V2:ING-000044; USDA_SR_LEGACY_2018_04:fdc:172223:sodium_mg_per_100g=751; USDA_SR_LEGACY_2018_04:fdc:173468:sodium_mg_per_100g=38758"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "USDA_SR_LEGACY_2018_04:fdc:172223:fat_g_per_100g=23.82"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "USDA_SR_LEGACY_2018_04:fdc:172223:water_g_per_100g=51.42"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "FILLED",
+     "value": "AQUEOUS+LIPID",
+     "source": "CONTEXT_AXES_V12"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_HEATED_YET"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  },
+  {
+   "step": 6,
+   "action": "Add",
+   "food": "cheese",
+   "counts": {
+    "FILLED": 14,
+    "NOT_APPLICABLE": 5,
+    "UNKNOWN": 10
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000088 add",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "COMBINATION",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "cheese",
+      "egg",
+      "salt"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "NO_CUT_RECORDED",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": false,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 0,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "MARKER_TABLE_V2:ING-000044; USDA_SR_LEGACY_2018_04:fdc:173468:sodium_mg_per_100g=38758"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "USDA_SR_LEGACY_2018_04:fdc:171287:fat_g_per_100g=9.51"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "USDA_SR_LEGACY_2018_04:fdc:171287:water_g_per_100g=76.15"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "FILLED",
+     "value": "AQUEOUS+LIPID",
+     "source": "CONTEXT_AXES_V12"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_HEATED_YET"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  },
+  {
+   "step": 7,
+   "action": "Cook",
+   "food": "egg",
+   "counts": {
+    "FILLED": 17,
+    "NOT_APPLICABLE": 0,
+    "UNKNOWN": 12
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000031 cook",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "HEAT_GENERAL",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "cheese",
+      "egg",
+      "salt"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "CUT",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": true,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 1,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "MARKER_TABLE_V2:ING-000044; USDA_SR_LEGACY_2018_04:fdc:172223:sodium_mg_per_100g=751; USDA_SR_LEGACY_2018_04:fdc:173468:sodium_mg_per_100g=38758"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "USDA_SR_LEGACY_2018_04:fdc:172223:fat_g_per_100g=23.82"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "USDA_SR_LEGACY_2018_04:fdc:172223:water_g_per_100g=51.42"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "FILLED",
+     "value": "AQUEOUS+LIPID",
+     "source": "CONTEXT_AXES_V12"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_MEDIUM_IN_PROCESS_MAP"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_TEMPERATURE_STATED"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "1",
+     "source": "TEXT_STATED"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_CUT_HISTORY"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "DAIRY",
+     "source": "FOOD_GROUP"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_START_CUE"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 1.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 1.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": "SCENARIO_UNKNOWN",
+     "source": "PHYSICS_V06_L2"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "SCENARIO_UNKNOWN"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "SCENARIO_UNKNOWN"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "DOSE_NOT_COMPUTED"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "DOSE_NOT_COMPUTED"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  },
+  {
+   "step": 7,
+   "action": "Cook",
+   "food": "cheese",
+   "counts": {
+    "FILLED": 17,
+    "NOT_APPLICABLE": 0,
+    "UNKNOWN": 12
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000031 cook",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "HEAT_GENERAL",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "cheese",
+      "egg",
+      "salt"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "NO_CUT_RECORDED",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": true,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 1,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "MARKER_TABLE_V2:ING-000044; USDA_SR_LEGACY_2018_04:fdc:173468:sodium_mg_per_100g=38758"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "USDA_SR_LEGACY_2018_04:fdc:171287:fat_g_per_100g=9.51"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "USDA_SR_LEGACY_2018_04:fdc:171287:water_g_per_100g=76.15"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "FILLED",
+     "value": "AQUEOUS+LIPID",
+     "source": "CONTEXT_AXES_V12"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_MEDIUM_IN_PROCESS_MAP"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_TEMPERATURE_STATED"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "1",
+     "source": "TEXT_STATED"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_CUT_HISTORY"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "DAIRY",
+     "source": "FOOD_GROUP"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_START_CUE"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 1.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 1.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": "SCENARIO_UNKNOWN",
+     "source": "PHYSICS_V06_L2"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "SCENARIO_UNKNOWN"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "SCENARIO_UNKNOWN"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "DOSE_NOT_COMPUTED"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "DOSE_NOT_COMPUTED"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  }
+ ],
+ "context": {
+  "where_you_are": {
+   "food": "egg",
+   "current_step": 7,
+   "action": "Cook",
+   "total_steps": 7,
+   "hot_aqueous_minutes_so_far": 1.0,
+   "hot_fat_minutes_so_far": 1.0
+  },
+  "state_trace": [
+   {
+    "step": 1,
+    "action": "Crack",
+    "food": "egg",
+    "known": {
+     "process": "PROC-000148 crack",
+     "family": "MECHANICAL_CUT",
+     "lot_members": [
+      "egg"
+     ],
+     "cell_integrity": "CUT",
+     "is_heat_step": false,
+     "heat_steps_so_far": 0,
+     "salt_exposure_before": false,
+     "acid_exposure_before": false,
+     "hot_aqueous_minutes": 0.0,
+     "hot_fat_minutes": 0.0
+    },
+    "unknown": {
+     "salt_present": "NO_RECOGNIZED_MARKER",
+     "acid_present": "NO_RECOGNIZED_MARKER",
+     "lipid_present": "NO_RECOGNIZED_MARKER",
+     "aqueous_present": "NO_RECOGNIZED_MARKER",
+     "contact_phase": "MEDIUM_UNKNOWN",
+     "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+     "medium": "UNKNOWN",
+     "temperature_C": "UNKNOWN",
+     "duration_min": "UNKNOWN",
+     "lid_state": "UNKNOWN",
+     "piece_size_class": "UNKNOWN",
+     "matrix_class": "UNKNOWN",
+     "start_mode": "UNKNOWN",
+     "thermal_state": "NOT_A_HEAT_EVENT",
+     "food_T_typical_C": "NOT_A_HEAT_EVENT",
+     "moisture_cap_C": "NOT_A_HEAT_EVENT",
+     "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+     "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+     "oxygen_exposure_proxy": "NO_LID_CUE"
+    }
+   },
+   {
+    "step": 4,
+    "action": "Pour",
+    "food": "egg",
+    "known": {
+     "process": "PROC-000089 pour",
+     "family": "COMBINATION",
+     "lot_members": [
+      "egg",
+      "salt"
+     ],
+     "cell_integrity": "CUT",
+     "is_heat_step": false,
+     "heat_steps_so_far": 0,
+     "salt_present": true,
+     "salt_exposure_before": false,
+     "acid_exposure_before": false,
+     "hot_aqueous_minutes": 0.0,
+     "hot_fat_minutes": 0.0
+    },
+    "unknown": {
+     "acid_present": "NO_RECOGNIZED_MARKER",
+     "lipid_present": "NO_RECOGNIZED_MARKER",
+     "aqueous_present": "NO_RECOGNIZED_MARKER",
+     "contact_phase": "MEDIUM_UNKNOWN",
+     "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+     "medium": "UNKNOWN",
+     "temperature_C": "UNKNOWN",
+     "duration_min": "UNKNOWN",
+     "lid_state": "UNKNOWN",
+     "piece_size_class": "UNKNOWN",
+     "matrix_class": "UNKNOWN",
+     "start_mode": "UNKNOWN",
+     "thermal_state": "NOT_A_HEAT_EVENT",
+     "food_T_typical_C": "NOT_A_HEAT_EVENT",
+     "moisture_cap_C": "NOT_A_HEAT_EVENT",
+     "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+     "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+     "oxygen_exposure_proxy": "NO_LID_CUE"
+    }
+   },
+   {
+    "step": 5,
+    "action": "stir",
+    "food": "egg",
+    "known": {
+     "process": "PROC-000064 stir",
+     "family": "MECHANICAL_MIX",
+     "lot_members": [
+      "egg",
+      "salt"
+     ],
+     "cell_integrity": "CUT",
+     "is_heat_step": false,
+     "heat_steps_so_far": 0,
+     "salt_present": true,
+     "salt_exposure_before": true,
+     "acid_exposure_before": false,
+     "hot_aqueous_minutes": 0.0,
+     "hot_fat_minutes": 0.0
+    },
+    "unknown": {
+     "acid_present": "NO_RECOGNIZED_MARKER",
+     "lipid_present": "NO_RECOGNIZED_MARKER",
+     "aqueous_present": "NO_RECOGNIZED_MARKER",
+     "contact_phase": "MEDIUM_UNKNOWN",
+     "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+     "medium": "UNKNOWN",
+     "temperature_C": "UNKNOWN",
+     "duration_min": "UNKNOWN",
+     "lid_state": "UNKNOWN",
+     "piece_size_class": "UNKNOWN",
+     "matrix_class": "UNKNOWN",
+     "start_mode": "UNKNOWN",
+     "thermal_state": "NOT_A_HEAT_EVENT",
+     "food_T_typical_C": "NOT_A_HEAT_EVENT",
+     "moisture_cap_C": "NOT_A_HEAT_EVENT",
+     "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+     "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+     "oxygen_exposure_proxy": "NO_LID_CUE"
+    }
+   },
+   {
+    "step": 6,
+    "action": "Add",
+    "food": "egg",
+    "known": {
+     "process": "PROC-000088 add",
+     "family": "COMBINATION",
+     "lot_members": [
+      "cheese",
+      "egg",
+      "salt"
+     ],
+     "cell_integrity": "CUT",
+     "is_heat_step": false,
+     "heat_steps_so_far": 0,
+     "salt_present": true,
+     "lipid_present": true,
+     "aqueous_present": true,
+     "contact_phase": "AQUEOUS+LIPID",
+     "salt_exposure_before": true,
+     "acid_exposure_before": false,
+     "hot_aqueous_minutes": 0.0,
+     "hot_fat_minutes": 0.0
+    },
+    "unknown": {
+     "acid_present": "NO_RECOGNIZED_MARKER",
+     "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+     "medium": "UNKNOWN",
+     "temperature_C": "UNKNOWN",
+     "duration_min": "UNKNOWN",
+     "lid_state": "UNKNOWN",
+     "piece_size_class": "UNKNOWN",
+     "matrix_class": "UNKNOWN",
+     "start_mode": "UNKNOWN",
+     "thermal_state": "NOT_A_HEAT_EVENT",
+     "food_T_typical_C": "NOT_A_HEAT_EVENT",
+     "moisture_cap_C": "NOT_A_HEAT_EVENT",
+     "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+     "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+     "oxygen_exposure_proxy": "NO_LID_CUE"
+    }
+   },
+   {
+    "step": 6,
+    "action": "Add",
+    "food": "cheese",
+    "known": {
+     "process": "PROC-000088 add",
+     "family": "COMBINATION",
+     "lot_members": [
+      "cheese",
+      "egg",
+      "salt"
+     ],
+     "cell_integrity": "NO_CUT_RECORDED",
+     "is_heat_step": false,
+     "heat_steps_so_far": 0,
+     "salt_present": true,
+     "lipid_present": true,
+     "aqueous_present": true,
+     "contact_phase": "AQUEOUS+LIPID",
+     "salt_exposure_before": false,
+     "acid_exposure_before": false,
+     "hot_aqueous_minutes": 0.0,
+     "hot_fat_minutes": 0.0
+    },
+    "unknown": {
+     "acid_present": "NO_RECOGNIZED_MARKER",
+     "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+     "medium": "UNKNOWN",
+     "temperature_C": "UNKNOWN",
+     "duration_min": "UNKNOWN",
+     "lid_state": "UNKNOWN",
+     "piece_size_class": "UNKNOWN",
+     "matrix_class": "UNKNOWN",
+     "start_mode": "UNKNOWN",
+     "thermal_state": "NOT_A_HEAT_EVENT",
+     "food_T_typical_C": "NOT_A_HEAT_EVENT",
+     "moisture_cap_C": "NOT_A_HEAT_EVENT",
+     "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+     "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+     "oxygen_exposure_proxy": "NO_LID_CUE"
+    }
+   },
+   {
+    "step": 7,
+    "action": "Cook",
+    "food": "egg",
+    "known": {
+     "process": "PROC-000031 cook",
+     "family": "HEAT_GENERAL",
+     "lot_members": [
+      "cheese",
+      "egg",
+      "salt"
+     ],
+     "cell_integrity": "CUT",
+     "is_heat_step": true,
+     "heat_steps_so_far": 1,
+     "salt_present": true,
+     "lipid_present": true,
+     "aqueous_present": true,
+     "contact_phase": "AQUEOUS+LIPID",
+     "salt_exposure_before": true,
+     "acid_exposure_before": false,
+     "duration_min": "1",
+     "matrix_class": "DAIRY",
+     "hot_aqueous_minutes": 1.0,
+     "hot_fat_minutes": 1.0,
+     "thermal_state": "SCENARIO_UNKNOWN"
+    },
+    "unknown": {
+     "acid_present": "NO_RECOGNIZED_MARKER",
+     "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+     "medium": "NO_MEDIUM_IN_PROCESS_MAP",
+     "temperature_C": "NO_TEMPERATURE_STATED",
+     "lid_state": "NO_LID_CUE",
+     "piece_size_class": "NO_CUT_HISTORY",
+     "start_mode": "NO_START_CUE",
+     "food_T_typical_C": "SCENARIO_UNKNOWN",
+     "moisture_cap_C": "SCENARIO_UNKNOWN",
+     "thermal_dose_typical_min": "DOSE_NOT_COMPUTED",
+     "cumulative_thermal_dose_min": "DOSE_NOT_COMPUTED",
+     "oxygen_exposure_proxy": "NO_LID_CUE"
+    }
+   },
+   {
+    "step": 7,
+    "action": "Cook",
+    "food": "cheese",
+    "known": {
+     "process": "PROC-000031 cook",
+     "family": "HEAT_GENERAL",
+     "lot_members": [
+      "cheese",
+      "egg",
+      "salt"
+     ],
+     "cell_integrity": "NO_CUT_RECORDED",
+     "is_heat_step": true,
+     "heat_steps_so_far": 1,
+     "salt_present": true,
+     "lipid_present": true,
+     "aqueous_present": true,
+     "contact_phase": "AQUEOUS+LIPID",
+     "salt_exposure_before": true,
+     "acid_exposure_before": false,
+     "duration_min": "1",
+     "matrix_class": "DAIRY",
+     "hot_aqueous_minutes": 1.0,
+     "hot_fat_minutes": 1.0,
+     "thermal_state": "SCENARIO_UNKNOWN"
+    },
+    "unknown": {
+     "acid_present": "NO_RECOGNIZED_MARKER",
+     "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+     "medium": "NO_MEDIUM_IN_PROCESS_MAP",
+     "temperature_C": "NO_TEMPERATURE_STATED",
+     "lid_state": "NO_LID_CUE",
+     "piece_size_class": "NO_CUT_HISTORY",
+     "start_mode": "NO_START_CUE",
+     "food_T_typical_C": "SCENARIO_UNKNOWN",
+     "moisture_cap_C": "SCENARIO_UNKNOWN",
+     "thermal_dose_typical_min": "DOSE_NOT_COMPUTED",
+     "cumulative_thermal_dose_min": "DOSE_NOT_COMPUTED",
+     "oxygen_exposure_proxy": "NO_LID_CUE"
+    }
+   }
+  ],
+  "changes": [
+   {
+    "from_step": 1,
+    "to_step": 4,
+    "changes": [
+     {
+      "field": "family",
+      "kind": "CHANGED",
+      "before": "MECHANICAL_CUT",
+      "after": "COMBINATION"
+     },
+     {
+      "field": "lot_members",
+      "kind": "CHANGED",
+      "before": [
+       "egg"
+      ],
+      "after": [
+       "egg",
+       "salt"
+      ]
+     },
+     {
+      "field": "process",
+      "kind": "CHANGED",
+      "before": "PROC-000148 crack",
+      "after": "PROC-000089 pour"
+     },
+     {
+      "field": "salt_present",
+      "kind": "CHANGED",
+      "before": "NO_RECOGNIZED_MARKER",
+      "after": true
+     }
+    ]
+   },
+   {
+    "from_step": 4,
+    "to_step": 5,
+    "changes": [
+     {
+      "field": "family",
+      "kind": "CHANGED",
+      "before": "COMBINATION",
+      "after": "MECHANICAL_MIX"
+     },
+     {
+      "field": "process",
+      "kind": "CHANGED",
+      "before": "PROC-000089 pour",
+      "after": "PROC-000064 stir"
+     },
+     {
+      "field": "salt_exposure_before",
+      "kind": "CHANGED",
+      "before": false,
+      "after": true
+     }
+    ]
+   },
+   {
+    "from_step": 5,
+    "to_step": 6,
+    "changes": [
+     {
+      "field": "family",
+      "kind": "CHANGED",
+      "before": "MECHANICAL_MIX",
+      "after": "COMBINATION"
+     },
+     {
+      "field": "lot_members",
+      "kind": "CHANGED",
+      "before": [
+       "egg",
+       "salt"
+      ],
+      "after": [
+       "cheese",
+       "egg",
+       "salt"
+      ]
+     },
+     {
+      "field": "process",
+      "kind": "CHANGED",
+      "before": "PROC-000064 stir",
+      "after": "PROC-000088 add"
+     },
+     {
+      "field": "aqueous_present",
+      "kind": "CHANGED",
+      "before": "NO_RECOGNIZED_MARKER",
+      "after": true
+     },
+     {
+      "field": "contact_phase",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": "AQUEOUS+LIPID"
+     },
+     {
+      "field": "lipid_present",
+      "kind": "CHANGED",
+      "before": "NO_RECOGNIZED_MARKER",
+      "after": true
+     },
+     {
+      "field": "salt_present",
+      "kind": "CHANGED",
+      "before": true,
+      "after": true
+     }
+    ]
+   },
+   {
+    "from_step": 6,
+    "to_step": 7,
+    "changes": [
+     {
+      "field": "family",
+      "kind": "CHANGED",
+      "before": "COMBINATION",
+      "after": "HEAT_GENERAL"
+     },
+     {
+      "field": "heat_steps_so_far",
+      "kind": "CHANGED",
+      "before": 0,
+      "after": 1
+     },
+     {
+      "field": "is_heat_step",
+      "kind": "CHANGED",
+      "before": false,
+      "after": true
+     },
+     {
+      "field": "process",
+      "kind": "CHANGED",
+      "before": "PROC-000088 add",
+      "after": "PROC-000031 cook"
+     },
+     {
+      "field": "cumulative_thermal_dose_min",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "duration_min",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": "1"
+     },
+     {
+      "field": "food_T_typical_C",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "hot_aqueous_minutes",
+      "kind": "CHANGED",
+      "before": 0.0,
+      "after": 1.0
+     },
+     {
+      "field": "hot_fat_minutes",
+      "kind": "CHANGED",
+      "before": 0.0,
+      "after": 1.0
+     },
+     {
+      "field": "lid_state",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "matrix_class",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": "DAIRY"
+     },
+     {
+      "field": "medium",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "moisture_cap_C",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "piece_size_class",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "start_mode",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "temperature_C",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "thermal_dose_typical_min",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "thermal_state",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": "SCENARIO_UNKNOWN"
+     }
+    ]
+   },
+   {
+    "from_step": 6,
+    "to_step": 7,
+    "changes": [
+     {
+      "field": "family",
+      "kind": "CHANGED",
+      "before": "COMBINATION",
+      "after": "HEAT_GENERAL"
+     },
+     {
+      "field": "heat_steps_so_far",
+      "kind": "CHANGED",
+      "before": 0,
+      "after": 1
+     },
+     {
+      "field": "is_heat_step",
+      "kind": "CHANGED",
+      "before": false,
+      "after": true
+     },
+     {
+      "field": "process",
+      "kind": "CHANGED",
+      "before": "PROC-000088 add",
+      "after": "PROC-000031 cook"
+     },
+     {
+      "field": "salt_exposure_before",
+      "kind": "CHANGED",
+      "before": false,
+      "after": true
+     },
+     {
+      "field": "cumulative_thermal_dose_min",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "duration_min",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": "1"
+     },
+     {
+      "field": "food_T_typical_C",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "hot_aqueous_minutes",
+      "kind": "CHANGED",
+      "before": 0.0,
+      "after": 1.0
+     },
+     {
+      "field": "hot_fat_minutes",
+      "kind": "CHANGED",
+      "before": 0.0,
+      "after": 1.0
+     },
+     {
+      "field": "lid_state",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "matrix_class",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": "DAIRY"
+     },
+     {
+      "field": "medium",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "moisture_cap_C",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "piece_size_class",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "start_mode",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "temperature_C",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "thermal_dose_typical_min",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "thermal_state",
+      "kind": "RESOLVED",
+      "before": null,
+      "after": "SCENARIO_UNKNOWN"
+     }
+    ]
+   }
+  ],
+  "evidence_match_current_step": {
+   "vitc": {
+    "route": "UNKNOWN",
+    "route_basis": "COMPOSITION_UNCONFIRMED_IN_SOURCE:SALT+LIPID",
+    "axis_match": {
+     "salt": "UNCONFIRMED",
+     "acid": "NO_STATED_DIFFERENCE",
+     "lipid": "UNCONFIRMED"
+    },
+    "evidence_found": []
+   },
+   "lycopene": {
+    "route": "UNKNOWN",
+    "route_basis": "COMPOSITION_UNCONFIRMED_IN_SOURCE:SALT+LIPID",
+    "axis_match": {
+     "salt": "UNCONFIRMED",
+     "acid": "NO_STATED_DIFFERENCE",
+     "lipid": "UNCONFIRMED"
+    },
+    "evidence_found": []
+   }
+  },
+  "similar_public_recipe_reference": {
+   "note": "A DIFFERENT recipe (public, Wikibooks) found by similarity search; its conditions are typical values for comparison, not facts about this kitchen.",
+   "title": "Cottage Cheese Eggs",
+   "licence": "CC BY-SA (Wikibooks Cookbook)",
+   "heat_steps": [
+    {
+     "step": 6,
+     "action": "cook",
+     "food": "egg",
+     "process": "PROC-000031 cook",
+     "family": "HEAT_GENERAL",
+     "medium": null,
+     "duration_min": null,
+     "temperature_C": null,
+     "lid_state": null,
+     "food_T_typical_C": null,
+     "thermal_dose_typical_min": null
+    }
+   ]
+  },
+  "similar_recipes_found_in_corpus": 14296
+ },
+ "evidence": [],
+ "similar": {
+  "search": {
+   "query_foods": [
+    "egg",
+    "cheese"
+   ],
+   "query_processes": [
+    "cook"
+   ],
+   "counts": {
+    "A1_BBC_GOOD_FOOD": 211,
+    "FOODCOM": 11469,
+    "GUTENBERG_SEGMENT": 2527,
+    "WIKIBOOKS": 89
+   },
+   "shown": [
+    {
+     "id": "WIKIBOOKS:283009",
+     "family": "WIKIBOOKS",
+     "title": "Cheese Egg Toast",
+     "score": 0.643,
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Cheese_Egg_Toast",
+     "licence": "CC BY-SA (Wikibooks Cookbook)",
+     "steps_available": true
+    },
+    {
+     "id": "WIKIBOOKS:3996",
+     "family": "WIKIBOOKS",
+     "title": "Cottage Cheese Eggs",
+     "score": 0.495,
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Cottage_Cheese_Eggs",
+     "licence": "CC BY-SA (Wikibooks Cookbook)",
+     "steps_available": true
+    },
+    {
+     "id": "REC-076522",
+     "family": "GUTENBERG_SEGMENT",
+     "title": "Eggs With Cheese",
+     "score": 0.944,
+     "url": null,
+     "licence": "Public domain (Project Gutenberg)",
+     "steps_available": false
+    },
+    {
+     "id": "REC-028878",
+     "family": "GUTENBERG_SEGMENT",
+     "title": "Egg And Cheese",
+     "score": 0.944,
+     "url": null,
+     "licence": "Public domain (Project Gutenberg)",
+     "steps_available": false
+    }
+   ],
+   "searched": 612903,
+   "min_score": 0.25,
+   "reference_id": "WIKIBOOKS:283009",
+   "reference_candidates": [
+    "WIKIBOOKS:283009",
+    "WIKIBOOKS:3996",
+    "WIKIBOOKS:236566",
+    "WIKIBOOKS:18904",
+    "WIKIBOOKS:227086"
+   ]
+  },
+  "reference": {
+   "id": "WIKIBOOKS:3996",
+   "title": "Cottage Cheese Eggs",
+   "url": "https://en.wikibooks.org/wiki/Cookbook:Cottage_Cheese_Eggs",
+   "licence": "CC BY-SA (Wikibooks Cookbook)",
+   "heat_steps": [
+    {
+     "step": 6,
+     "action": "cook",
+     "food": "egg",
+     "process": "PROC-000031 cook",
+     "family": "HEAT_GENERAL",
+     "medium": null,
+     "duration_min": null,
+     "temperature_C": null,
+     "lid_state": null,
+     "food_T_typical_C": null,
+     "thermal_dose_typical_min": null
+    }
+   ],
+   "same_process": true
+  }
+ },
+ "pipeline": [
+  {
+   "id": "parse",
+   "label": "Read recipe",
+   "status": "done",
+   "detail": "5 steps recognised",
+   "ms": 30
+  },
+  {
+   "id": "state",
+   "label": "Build state",
+   "status": "done",
+   "detail": "7 food states · foods: egg, cheese",
+   "ms": null
+  },
+  {
+   "id": "simulate",
+   "label": "Physics simulation",
+   "status": "done",
+   "detail": "Cook (step 7, egg): 1 min stated",
+   "ms": null
+  },
+  {
+   "id": "evidence",
+   "label": "Evidence lookup",
+   "status": "done",
+   "detail": "0 evidence rows found for the current step (axis match checked)",
+   "ms": null
+  },
+  {
+   "id": "similar",
+   "label": "Similar recipes",
+   "status": "done",
+   "detail": "14296 similar of 612,903 recipes · reference: “Cottage Cheese Eggs” (Wikibooks, same process)",
+   "ms": 470
+  },
+  {
+   "id": "model",
+   "label": "Ask model",
+   "status": "done",
+   "detail": "answered",
+   "ms": 15885
+  },
+  {
+   "id": "verify",
+   "label": "Verify",
+   "status": "done",
+   "detail": "7/7 cited state facts match the engine",
+   "ms": null
+  }
+ ],
+ "system": {
+  "status": "STATE_AWARE_ADVICE",
+  "route": null,
+  "packet": null,
+  "draft": "The salt was introduced at step 4 (Pour: salt_present = true, lot_members includes salt) and compounded at step 6 (Add cheese: salt_present = true, lipid_present = true, aqueous_present = true, lot_members includes cheese). The cook time was only 1 minute (step 7: hot_aqueous_minutes = 1.0, hot_fat_minutes = 1.0), so the curds are still moist and can absorb additions.\n\n1. Fold in 1–2 extra beaten eggs (no salt) while the pan is off heat — the additional protein and water dilute the salt concentration (responds to step 4: salt_present = true; step 7: hot_aqueous_minutes = 1.0, curds still soft).\n\n2. Stir in a splash of unsalted cream, milk, or a knob of unsalted butter — the extra lipid and aqueous phase spreads the salt over more volume (responds to step 6: lipid_present = true, aqueous_present = true; step 7: contact_phase = AQUEOUS+LIPID).\n\n3. Finish with a few drops of lemon juice or a mild vinegar — acid counters the perception of saltiness without adding sodium (responds to step 4: acid_exposure_before = false; step 7: acid_present = NO_RECOGNIZED_MARKER — unknown, so check you have acid on hand).\n\n4. Serve immediately over plain toast, steamed rice, or roasted potatoes — the bland starch absorbs some surface salt and balances each bite (responds to step 7: thermal_state = SCENARIO_UNKNOWN, short cook means eggs are still wet enough to transfer salt to starch).\n\n5. If the cheese was very salty (e.g., feta, parmesan), next time add it after cooking or use a milder cheese — the trace shows cheese joined the lot at step 6 (lot_members includes cheese, salt_present = true) before any heat, so its salt had full contact time.",
+  "draft_check": null,
+  "final": "The salt was introduced at step 4 (Pour: salt_present = true, lot_members includes salt) and compounded at step 6 (Add cheese: salt_present = true, lipid_present = true, aqueous_present = true, lot_members includes cheese). The cook time was only 1 minute (step 7: hot_aqueous_minutes = 1.0, hot_fat_minutes = 1.0), so the curds are still moist and can absorb additions.\n\n1. Fold in 1–2 extra beaten eggs (no salt) while the pan is off heat — the additional protein and water dilute the salt concentration (responds to step 4: salt_present = true; step 7: hot_aqueous_minutes = 1.0, curds still soft).\n\n2. Stir in a splash of unsalted cream, milk, or a knob of unsalted butter — the extra lipid and aqueous phase spreads the salt over more volume (responds to step 6: lipid_present = true, aqueous_present = true; step 7: contact_phase = AQUEOUS+LIPID).\n\n3. Finish with a few drops of lemon juice or a mild vinegar — acid counters the perception of saltiness without adding sodium (responds to step 4: acid_exposure_before = false; step 7: acid_present = NO_RECOGNIZED_MARKER — unknown, so check you have acid on hand).\n\n4. Serve immediately over plain toast, steamed rice, or roasted potatoes — the bland starch absorbs some surface salt and balances each bite (responds to step 7: thermal_state = SCENARIO_UNKNOWN, short cook means eggs are still wet enough to transfer salt to starch).\n\n5. If the cheese was very salty (e.g., feta, parmesan), next time add it after cooking or use a milder cheese — the trace shows cheese joined the lot at step 6 (lot_members includes cheese, salt_present = true) before any heat, so its salt had full contact time.",
+  "used_template": false,
+  "draft_call": {
+   "status": "OK",
+   "ms": 15885
+  },
+  "label": "AI_SUGGESTED_STATE_GROUNDED",
+  "warnings": [],
+  "citations": [
+   {
+    "step": 7,
+    "field": "hot_aqueous_minutes",
+    "claimed": "1.0",
+    "actual": "1.0",
+    "ok": true
+   },
+   {
+    "step": 7,
+    "field": "hot_fat_minutes",
+    "claimed": "1.0",
+    "actual": "1.0",
+    "ok": true
+   },
+   {
+    "step": 4,
+    "field": "salt_present",
+    "claimed": "true",
+    "actual": "true",
+    "ok": true
+   },
+   {
+    "step": 6,
+    "field": "lipid_present",
+    "claimed": "true",
+    "actual": "true",
+    "ok": true
+   },
+   {
+    "step": 6,
+    "field": "aqueous_present",
+    "claimed": "true",
+    "actual": "true",
+    "ok": true
+   },
+   {
+    "step": 4,
+    "field": "acid_exposure_before",
+    "claimed": "false",
+    "actual": "false",
+    "ok": true
+   },
+   {
+    "step": 7,
+    "field": "thermal_state",
+    "claimed": "SCENARIO_UNKNOWN",
+    "actual": "SCENARIO_UNKNOWN",
+    "ok": true
+   }
+  ]
+ },
+ "plain": {
+  "status": "OK",
+  "text": "Add a few more unsalted beaten eggs or a splash of cream to the pan and stir gently to distribute the salt. Pair the eggs with unsalted sides such as plain toast or sliced avocado to counteract the saltiness.",
+  "ms": 7267,
+  "warnings": []
+ },
+ "licence_hits": [],
+ "timing_ms": {
+  "pipeline": 30,
+  "similar": 470,
+  "total": 16449
+ },
+ "_run": {
+  "slug": "cand-t3d-eggs-salty",
+  "candidate": "t3d",
+  "recipe_text": "Crack the eggs into a bowl and whisk with salt. Melt the butter in a pan over medium heat. Pour in the eggs and stir for 3 minutes. Add the grated cheese. Cook for 1 minute.",
+  "question": "The scrambled eggs came out too salty. How can I save them?",
+  "requested_at_utc": "2026-11-23T09:24:28+00:00",
+  "repo_commit": "9b06202",
+  "endpoint": "POST 127.0.0.1:8770/api/live",
+  "self_written": true
+ }
+}
