@@ -1,0 +1,1126 @@
+{
+  "totals": {
+    "NO_ROW": 29,
+    "DIRECT": 9,
+    "REJECTED": 2
+  },
+  "cases": [
+    {
+      "id": "vitc-01",
+      "food": "broccoli",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax07_ph": "NO_PH_BAND_FOR_THIS_INGREDIENT",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, pH, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For broccoli at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; ph: NO_PH_BAND_FOR_THIS_INGREDIENT; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "d972a0baca72bc1b0d0c503267e7cf114125af94813b6698bfc32e9aba44f31a"
+    },
+    {
+      "id": "vitc-02",
+      "food": "broccoli",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax07_ph": "NO_PH_BAND_FOR_THIS_INGREDIENT",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, pH, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For broccoli at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; ph: NO_PH_BAND_FOR_THIS_INGREDIENT; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "25ce0d9f6fc03fb312c6eb77d27054091ae54fd368cce769a5d6120cfcb03ad8"
+    },
+    {
+      "id": "vitc-03",
+      "food": "spinach",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For spinach at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "cebfbaeb0ab9d5f6f24b535454d9a3503787f63bd426b97dd42ecfb3113a9a0f"
+    },
+    {
+      "id": "vitc-04",
+      "food": "cabbage",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For cabbage at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "7e76802585af23da63e227be29fc6d8367521acbecf9bd92fb7e2dfafe37621a"
+    },
+    {
+      "id": "vitc-05",
+      "food": "cauliflower",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For cauliflower at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "cd3cf44c83d448625ad6f82e87a184737e64c7f0f79cb0f9ed6e5ac75fa3ad1b"
+    },
+    {
+      "id": "vitc-06",
+      "food": "peas",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 1,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax07_ph": "NO_PH_BAND_FOR_THIS_INGREDIENT",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, pH, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For peas at step 1, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; ph: NO_PH_BAND_FOR_THIS_INGREDIENT; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "58f061d67e3958feab1d4f48136c8cc239964e18c6208a32c97714edd5b2e218"
+    },
+    {
+      "id": "vitc-07",
+      "food": "green beans",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For green beans at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "d13647149921a4ccd18401696b28583b10a05b417f3a2360f897574a146dadb6"
+    },
+    {
+      "id": "vitc-08",
+      "food": "carrot",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For carrot at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "69caec55a98a503fad884645c99080bc8b91218728bab751259893e7781886d7"
+    },
+    {
+      "id": "vitc-09",
+      "food": "kale",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax07_ph": "NO_PH_BAND_FOR_THIS_INGREDIENT",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, pH, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For kale at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; ph: NO_PH_BAND_FOR_THIS_INGREDIENT; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "ed6bb362045d46e48756d9162a069e36c8633a20fa7af074170973cfcb26b84f"
+    },
+    {
+      "id": "vitc-10",
+      "food": "pepper",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: TARGET_PRESENCE_UNKNOWN, DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For pepper at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "b440aab322f64e8de28da5de7a689b267a0de100fddaaf2068ade0670e706bc5"
+    },
+    {
+      "id": "vitc-11",
+      "food": "pepper",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, temperature, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: TARGET_PRESENCE_UNKNOWN, DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For pepper at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; temperature: NO_TEMPERATURE_STATED; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "699add0f97aa8fc4fb68dc4edd715f0b87be933eb0bc9024ae4dd38c1a6f70a7"
+    },
+    {
+      "id": "vitc-12",
+      "food": "potato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-002167",
+        "EVD-002193",
+        "EVD-002219",
+        "EVD-002245",
+        "EVD-002271",
+        "EVD-002297"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002167=75.0%",
+        "EVD-002193=80.0%",
+        "EVD-002219=75.0%",
+        "EVD-002245=60.0%",
+        "EVD-002271=25.0%",
+        "EVD-002297=85.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For potato at step 2, the measured vitc value is EVD-002167=75.0%; EVD-002193=80.0%; EVD-002219=75.0%; EVD-002245=60.0%; EVD-002271=25.0%; EVD-002297=85.0% [EVD-002167, EVD-002193, EVD-002219, EVD-002245, EVD-002271, EVD-002297]. This is taken from the cited evidence and nothing is inferred beyond it.",
+      "response_sha256_excluding_timing": "5219f0959998bb6c5f4b99f68a0ab96f171f61cca12e33e064328d62ff20c979"
+    },
+    {
+      "id": "vitc-13",
+      "food": "potato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 1,
+      "cited": [
+        "EVD-002167",
+        "EVD-002193",
+        "EVD-002219",
+        "EVD-002245",
+        "EVD-002271",
+        "EVD-002297"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002167=75.0%",
+        "EVD-002193=80.0%",
+        "EVD-002219=75.0%",
+        "EVD-002245=60.0%",
+        "EVD-002271=25.0%",
+        "EVD-002297=85.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For potato at step 1, the measured vitc value is EVD-002167=75.0%; EVD-002193=80.0%; EVD-002219=75.0%; EVD-002245=60.0%; EVD-002271=25.0%; EVD-002297=85.0% [EVD-002167, EVD-002193, EVD-002219, EVD-002245, EVD-002271, EVD-002297]. This is taken from the cited evidence and nothing is inferred beyond it.",
+      "response_sha256_excluding_timing": "d06784f359259b427c61957e48c911b8bfd6c9f1a0f8942c85e763b47bb96743"
+    },
+    {
+      "id": "vitc-14",
+      "food": "potato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 1,
+      "cited": [
+        "EVD-002115",
+        "EVD-002141",
+        "EVD-002375"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002115=80.0%",
+        "EVD-002141=80.0%",
+        "EVD-002375=80.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For potato at step 1, the measured vitc value is EVD-002115=80.0%; EVD-002141=80.0%; EVD-002375=80.0% [EVD-002115, EVD-002141, EVD-002375]. This is taken from the cited evidence and nothing is inferred beyond it.",
+      "response_sha256_excluding_timing": "1ab3eb5aa7cdb2aaa5846d9b50aedd41bcd1036b46cbb34d6f86ac1cca3005b4"
+    },
+    {
+      "id": "vitc-15",
+      "food": "potato",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax04_temperature": "UNKNOWN",
+        "ax05_time": "UNKNOWN",
+        "ax06_medium_heat-transfer_mode": "UNKNOWN",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, temperature, time, medium / heat-transfer mode, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For potato at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; temperature: UNKNOWN; time: UNKNOWN; medium heat-transfer mode: UNKNOWN; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "7d05fd7b945fb5d91ed0977ecd5ab6491383bc59b3997cabc307f7ed5bb98b4c"
+    },
+    {
+      "id": "vitc-16",
+      "food": "potato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 1,
+      "cited": [
+        "EVD-002349",
+        "EVD-002453"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002349=85.0%",
+        "EVD-002453=80.0%"
+      ],
+      "reasons": {
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: temperature, measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For potato at step 1, the measured vitc value is EVD-002349=85.0%; EVD-002453=80.0% [EVD-002349, EVD-002453]. This is taken from the cited evidence and nothing is inferred beyond it.",
+      "response_sha256_excluding_timing": "412e50814af42829b38a515c689b5198c2e3d3b7a1c7f972ae3d603330e97b4c"
+    },
+    {
+      "id": "vitc-17",
+      "food": "potato",
+      "route": "UNKNOWN",
+      "outcome": "REJECTED",
+      "step": 3,
+      "cited": [],
+      "near": [
+        "EVD-002349",
+        "EVD-002453"
+      ],
+      "values": [],
+      "reasons": {
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: temperature, measurement method / platform",
+        "NEAR_EVIDENCE_MAY_BE_NAMED_BUT_ITS_NUMBER_CANNOT_BE_TRANSFERRED",
+        "FROZEN_ROUTER_REASONS: PRIOR_PROCESS_CONTEXT, DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For potato at step 3, vitc is not known from the evidence available for this context. Reasons: temperature: NO_TEMPERATURE_STATED; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL. A nearby row exists (EVD-002349, EVD-002453) but its number cannot be transferred to this context.",
+      "response_sha256_excluding_timing": "e3f077906f13a2aa75b23f38d470a7fd52702c44bb77ae434386ecd5436114ba"
+    },
+    {
+      "id": "vitc-18",
+      "food": "sweet potato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-002583",
+        "EVD-002609",
+        "EVD-002635",
+        "EVD-002687"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002583=80.0%",
+        "EVD-002609=75.0%",
+        "EVD-002635=75.0%",
+        "EVD-002687=75.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For sweet potato at step 2, the measured vitc value is EVD-002583=80.0%; EVD-002609=75.0%; EVD-002635=75.0%; EVD-002687=75.0% [EVD-002583, EVD-002609, EVD-002635, EVD-002687]. This is taken from the cited evidence and nothing is inferred beyond it.",
+      "response_sha256_excluding_timing": "f147db9c56b583068c9f2b37e1941fb69010b90db2d5bfc4da45ffb6e84bcc56"
+    },
+    {
+      "id": "vitc-19",
+      "food": "sweet potato",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 3,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax04_temperature": "UNKNOWN",
+        "ax05_time": "UNKNOWN",
+        "ax06_medium_heat-transfer_mode": "UNKNOWN",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, temperature, time, medium / heat-transfer mode, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For sweet potato at step 3, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; temperature: UNKNOWN; time: UNKNOWN; medium heat-transfer mode: UNKNOWN; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "194d33c74222ccce88c55e443198af64112791864246384c5cbe7d455a329eb0"
+    },
+    {
+      "id": "vitc-20",
+      "food": "sweet potato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 1,
+      "cited": [
+        "EVD-002531",
+        "EVD-002557",
+        "EVD-002661"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002531=80.0%",
+        "EVD-002557=80.0%",
+        "EVD-002661=80.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For sweet potato at step 1, the measured vitc value is EVD-002531=80.0%; EVD-002557=80.0%; EVD-002661=80.0% [EVD-002531, EVD-002557, EVD-002661]. This is taken from the cited evidence and nothing is inferred beyond it.",
+      "response_sha256_excluding_timing": "01d76042c64adb65df68046dc2835b5ec366dd842c1637237f4c182f741110c6"
+    },
+    {
+      "id": "vitc-21",
+      "food": "tomato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-002765"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002765=95.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For tomato at step 2, the measured vitc value is EVD-002765=95.0% [EVD-002765]. This is taken from the cited evidence and nothing is inferred beyond it.",
+      "response_sha256_excluding_timing": "a87a6587e4f536fdbc76496e1275b5ce5115a0f98b683e440941a95575762395"
+    },
+    {
+      "id": "vitc-22",
+      "food": "tomato",
+      "route": "UNKNOWN",
+      "outcome": "REJECTED",
+      "step": 2,
+      "cited": [],
+      "near": [
+        "EVD-002765"
+      ],
+      "values": [],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "NEAR_EVIDENCE_MAY_BE_NAMED_BUT_ITS_NUMBER_CANNOT_BE_TRANSFERRED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For tomato at step 2, vitc is not known from the evidence available for this context. Reasons: measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL. A nearby row exists (EVD-002765) but its number cannot be transferred to this context.",
+      "response_sha256_excluding_timing": "d6bfc7e9af732688a6107bbd200570f2237245fc8b9e61963c0985174e12bc93"
+    },
+    {
+      "id": "vitc-23",
+      "food": "tomato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-002765"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002765=95.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For tomato at step 2, the measured vitc value is EVD-002765=95.0% [EVD-002765]. This is taken from the cited evidence and nothing is inferred beyond it.",
+      "response_sha256_excluding_timing": "15bbad6a76c48009f7c1bbce1e6b986773f6796d1da26d89021a4cd60e7b0863"
+    },
+    {
+      "id": "vitc-24",
+      "food": "tomato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-002791"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002791=95.0%"
+      ],
+      "reasons": {
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: temperature, measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For tomato at step 2, the measured vitc value is EVD-002791=95.0% [EVD-002791]. This is taken from the cited evidence and nothing is inferred beyond it.",
+      "response_sha256_excluding_timing": "1476deedfbad58fac5ecef37bde29206f751c6de8cf6194d9a7fd33c94f6ed88"
+    },
+    {
+      "id": "vitc-25",
+      "food": "tomato",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, temperature, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For tomato at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; temperature: NO_TEMPERATURE_STATED; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "e2784fe1496740de48cc9bc799c607238a442ee27474949f8917465b87a21689"
+    },
+    {
+      "id": "vitc-26",
+      "food": "tomato",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For tomato at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "0a4b7825677393f08ffb3c97ebf274c7056e91ac463074e5beb7bfc25478bb5b"
+    },
+    {
+      "id": "vitc-27",
+      "food": "tomato",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, temperature, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For tomato at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; temperature: NO_TEMPERATURE_STATED; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "f93b67a06f6a7b30d9c7dca7f310171f14f3c2d4ed14f4f6c0834e18676100cb"
+    },
+    {
+      "id": "vitc-28",
+      "food": "tomato",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, temperature, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For tomato at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; temperature: NO_TEMPERATURE_STATED; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "4ad5938634a0aeb0409c663246e102ce3f4e3dd396b68e8c4fd1ec95efe93014"
+    },
+    {
+      "id": "vitc-29",
+      "food": "onion",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, temperature, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For onion at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; temperature: NO_TEMPERATURE_STATED; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "04cd617799dba5aa3ea084d540d0271241743043842c7accccb76df697673a12"
+    },
+    {
+      "id": "vitc-30",
+      "food": "courgette",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax07_ph": "NO_PH_BAND_FOR_THIS_INGREDIENT",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, temperature, pH, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For courgette at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; temperature: NO_TEMPERATURE_STATED; ph: NO_PH_BAND_FOR_THIS_INGREDIENT; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "968f8391b8f60463c0b5ebcf57792de227f586adfd7ca3045716c5251ac19eba"
+    },
+    {
+      "id": "vitc-31",
+      "food": "mushroom",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, temperature, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For mushroom at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; temperature: NO_TEMPERATURE_STATED; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "fa179da013b24d1853852650f87cb385a7f352957055590b32f91ee30a95422a"
+    },
+    {
+      "id": "vitc-32",
+      "food": "asparagus",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For asparagus at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "3daf9b44f0ab05b567d7933b24cf3795dc8a2d2d343574f1c22d2e34b19ee1d0"
+    },
+    {
+      "id": "vitc-33",
+      "food": "brussels sprouts",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For brussels sprouts at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "705dbbd483577562a57b114603ddff7e9fe8ab4614f8db0198d06d01d5dc0359"
+    },
+    {
+      "id": "vitc-34",
+      "food": "corn",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 1,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For corn at step 1, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "f46adbadc694b296cc9fc011e194474ce92c1a987defa5cda397c2db1ba1a41a"
+    },
+    {
+      "id": "vitc-35",
+      "food": "okra",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax07_ph": "NO_PH_BAND_FOR_THIS_INGREDIENT",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, pH, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For okra at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; ph: NO_PH_BAND_FOR_THIS_INGREDIENT; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "b1199343241fdba1aeb7b990a8473bcdcd6ff6591efd19ee6d9a8041ec9a72db"
+    },
+    {
+      "id": "vitc-36",
+      "food": "turnip",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For turnip at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "9764c5c2d32482834d56e10e5dd1e85bd62d4f6018dc59401c719526c37a88d3"
+    },
+    {
+      "id": "vitc-37",
+      "food": "beet",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 1,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For beet at step 1, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "d576f9638042212a12bd5c77d049895e30255f90d4540f378ae7a0566b9fe97f"
+    },
+    {
+      "id": "vitc-38",
+      "food": "aubergine",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For aubergine at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "755dfe62b89c6a81c9c84fce726e7d5a1fcb07dfc0c4e7e94bf03c82a2ecef35"
+    },
+    {
+      "id": "vitc-39",
+      "food": "spinach",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, temperature, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For spinach at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; temperature: NO_TEMPERATURE_STATED; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "6f720c54401a270640695cf0061bbbce9b660e7132470b69b37b6802e5e2ab2e"
+    },
+    {
+      "id": "vitc-40",
+      "food": "cabbage",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, temperature, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For cabbage at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; temperature: NO_TEMPERATURE_STATED; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "614b76c0d03f87161379d8aca3ddb67cb00ad5eac0d9e0327a46f87e6f3b39c4"
+    }
+  ]
+}
