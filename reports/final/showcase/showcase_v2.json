@@ -1,0 +1,1238 @@
+{
+ "generated": "2026-11-23T09:38:28Z",
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "labels": [
+  "DIAGNOSTIC_ONLY",
+  "SELECTED_ILLUSTRATIONS",
+  "NO_GOLD"
+ ],
+ "saved_runs_total": 62,
+ "saved_runs_breakdown": {
+  "runs_v2": 47,
+  "showcase_runs_parv": 15
+ },
+ "reference": "USDA Table of Nutrient Retention Factors, Release 6 (2007), retn06.txt; line numbers are the ledger locator",
+ "schema_notes": "question_type is one of NUTRIENT_VALUE, COMPARISON_WHAT_IF, TROUBLESHOOTING_ADVICE, TRUST_PRINCIPLED_UNKNOWN. usda_*, evd_ids and plain_implied_range are arrays or null (pick 3 is advice: they are null and state_facts_cited / trace_check carry the proof). gap_points is the smaller per-run gap. system_answer and plain_answer are verbatim, one entry per run_files entry. No sweet-potato pick (D5 peer review: row fit not acceptable).",
+ "saved_runs_outcomes": {
+  "gap_rule_runs_before_question_types": 46,
+  "CLEAR_WIN_gap_10_or_more": 20,
+  "NARROW_gap_under_10": 6,
+  "PLAIN_CONSISTENT": 11,
+  "SYSTEM_UNKNOWN_PLAIN_OFF": 7,
+  "NOT_COUNTED": 2,
+  "question_type_candidate_runs": 16,
+  "note": "the first 46 runs (nutrient-value probes, 31 in runs_v2 and Parv's 15) were hand-classified by the SHOWCASE.md gap rule; the later runs are candidates for the compare, advice and trust types and are not scored by that rule"
+ },
+ "picks": [
+  {
+   "slug": "tomato-potato-boil-together",
+   "pick_number": 1,
+   "question_type": "NUTRIENT_VALUE",
+   "label": "Tomatoes + potatoes boiled together, lid on",
+   "recipe": "Peel and dice the potatoes. Dice the tomatoes. Boil the potatoes and tomatoes together in water with the lid on for 20 minutes.",
+   "question": "How much vitamin C remains in the tomatoes after this recipe?",
+   "mode": "NUTRIENT",
+   "route": "DIRECT",
+   "system_answer": [
+    "According to the cited evidence, 95.0% of vitamin C remains in the tomatoes after boiling [EVD-002765]. The measurement method or platform used to obtain this value is not known from the available evidence.",
+    "According to the cited evidence, 95.0% of vitamin C remains in the tomatoes after boiling [EVD-002765]. The measurement method or platform used to obtain this value is not known from the available evidence."
+   ],
+   "system_used_template": [
+    false,
+    false
+   ],
+   "plain_answer": [
+    "Boiling tomatoes for 20 minutes with the lid on typically destroys 50–75% of their vitamin C through heat degradation and leaching into the cooking water. You can expect roughly 25–50% of the original vitamin C to remain in the tomatoes themselves, with a significant portion transferred to the cooking liquid.",
+    "Boiling tomatoes for 20 minutes causes significant vitamin C loss, typically reducing content by 50% or more due to heat degradation and leaching into the cooking water. The lid minimizes oxidation but cannot prevent the substantial losses from prolonged boiling."
+   ],
+   "evd_ids": [
+    "EVD-002765"
+   ],
+   "near_evd_ids": [],
+   "first_reason_code": "DOMAIN_UNKNOWN",
+   "verifier_outcome": [
+    "claim verifier passed: LLM answer shown",
+    "claim verifier passed: LLM answer shown"
+   ],
+   "run_files": [
+    "reports/final/showcase/runs_v2/stew-tomato-vitc.json",
+    "reports/final/showcase/runs_v2/stew-tomato-vitc-2.json"
+   ],
+   "run_dates": [
+    "2026-11-23",
+    "2026-11-23"
+   ],
+   "run_commits": [
+    "9b06202",
+    "9b06202"
+   ],
+   "limit_line": "Cut, peel, lid and amount of water appear in the trace but do not change which USDA evidence row is chosen: the row comes from food x process (plus time, temperature and medium where stated). State tracking can turn an answer into UNKNOWN (pick 4) and grounds advice in the recipe's stated steps (pick 3), but it does not choose between rows.",
+   "why_pipeline_matters": "The pot holds two foods. The trace puts potatoes and tomatoes in one aqueous lot (boil, lid COVERED, 20 min) and the claim packet is built for the food the question names, tomatoes. The lid and the dicing are recorded but do not select the row.",
+   "demo_risk": null,
+   "usda_line": [
+    2765
+   ],
+   "usda_row": [
+    "TOMATOES,BOILED/BAKED"
+   ],
+   "usda_value_pct": [
+    95
+   ],
+   "plain_implied_range": [
+    [
+     25,
+     50
+    ],
+    [
+     0,
+     50
+    ]
+   ],
+   "gap_points": 45,
+   "gap_points_by_run": [
+    45,
+    45
+   ],
+   "outcome": "CLEAR_WIN",
+   "system_identical_across_runs": "route, evidence id and value identical; wording differs",
+   "state_facts_cited": null,
+   "trace_check": null,
+   "reason_visible_on_live_page": "Route chip DIRECT and the cited evidence id; no reason code is shown on /live",
+   "why_better": "System states the cited USDA value with its id; plain's own range (0-50% retained) misses it by 45 points in both runs."
+  },
+  {
+   "slug": "tomato-fry-vs-boil",
+   "pick_number": 2,
+   "question_type": "COMPARISON_WHAT_IF",
+   "label": "Tomatoes fried 5 min · would boiling keep more vitamin C?",
+   "recipe": "Slice the tomatoes. Fry the tomatoes in oil for 5 minutes.",
+   "question": "Would boiling keep more vitamin C than frying for these tomatoes?",
+   "mode": "NUTRIENT",
+   "route": "DIRECT",
+   "system_answer": [
+    "Frying retains 95.0% vitamin C [EVD-002791]. It is not known whether boiling retains more because temperature and measurement method/platform are not specified.",
+    "It is not known from the available evidence whether boiling would keep more vitamin C than frying for these tomatoes, because the temperature conditions for boiling are not stated and the measurement method/platform has missing information (temperature: NO_TEMPERATURE_STATED; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL). The only direct evidence is for frying, which shows 95.0% vitamin C retention [EVD-002791], but this cannot be compared to boiling without boiling data."
+   ],
+   "system_used_template": [
+    false,
+    false
+   ],
+   "plain_answer": [
+    "Yes, boiling would likely preserve more vitamin C than frying because vitamin C is water-soluble and leaches into boiling water, but the shorter cooking time and lower temperature of frying (despite oil contact) typically cause less overall degradation than prolonged boiling. However, both methods significantly reduce vitamin C content compared to raw tomatoes, with frying potentially retaining slightly more due to reduced leaching and shorter heat exposure.",
+    "Yes, boiling would generally preserve more vitamin C than frying because vitamin C is heat-sensitive and degrades faster at the higher temperatures reached during frying. However, boiling causes significant vitamin C loss through leaching into the water, so steaming or microwaving would retain even more nutrients than either method."
+   ],
+   "evd_ids": [
+    "EVD-002791"
+   ],
+   "near_evd_ids": [],
+   "first_reason_code": "DOMAIN_UNKNOWN",
+   "verifier_outcome": [
+    "claim verifier passed: LLM answer shown",
+    "claim verifier passed: LLM answer shown"
+   ],
+   "run_files": [
+    "reports/final/showcase/runs_v2/cand-t2c-boil-vs-fry-tomato.json",
+    "reports/final/showcase/runs_v2/cand-t2c-boil-vs-fry-tomato-2.json"
+   ],
+   "run_dates": [
+    "2026-11-23",
+    "2026-11-23"
+   ],
+   "run_commits": [
+    "9b06202",
+    "9b06202"
+   ],
+   "limit_line": "Cut, peel, lid and amount of water appear in the trace but do not change which USDA evidence row is chosen: the row comes from food x process (plus time, temperature and medium where stated). State tracking can turn an answer into UNKNOWN (pick 4) and grounds advice in the recipe's stated steps (pick 3), but it does not choose between rows.",
+   "why_pipeline_matters": "The router binds the row for the step that is in the recipe (fry) and nothing else. It cannot compare two processes, so the system cites the frying row and says it does not know whether boiling keeps more. The plain model answers the comparison with a direction.",
+   "demo_risk": "The system does not answer the comparison: it cites the frying row only and declines on boiling. The ledger holds the boiled row too (R6 l.2765 TOMATOES,BOILED/BAKED 95%, equal to the fried row), but the system does not show it in this answer. Run 1 gives the 95% sentence first; run 2 starts with the unknown. In run 2 the reason it gives for the unknown (missing temperature and method) is the packet's, not a statement that no boiling row exists.",
+   "usda_line": [
+    2791
+   ],
+   "usda_row": [
+    "TOMATOES,FRIED/BROILED"
+   ],
+   "usda_value_pct": [
+    95
+   ],
+   "plain_implied_range": null,
+   "gap_points": null,
+   "gap_points_by_run": null,
+   "usda_comparison_row_in_ledger_not_cited_by_system": {
+    "line": 2765,
+    "row": "TOMATOES,BOILED/BAKED",
+    "value_pct": 95
+   },
+   "outcome": "CALIBRATED_VS_UNSUPPORTED_DIRECTION",
+   "system_identical_across_runs": "route DIRECT, evidence EVD-002791, value 95.0% and the 'boiling not known' stance identical; wording differs",
+   "state_facts_cited": null,
+   "trace_check": null,
+   "reason_visible_on_live_page": "Route chip DIRECT and the cited evidence id; no reason code is shown on /live",
+   "why_better": "System cites the one row it holds (fried 95%) and declines the comparison; plain asserts 'boiling would preserve more' (run 1 also says frying may keep slightly more), a direction the USDA rows do not support (boiled/baked 95% = fried/broiled 95%)."
+  },
+  {
+   "slug": "pasta-vinegar-advice",
+   "pick_number": 3,
+   "question_type": "TROUBLESHOOTING_ADVICE",
+   "label": "Pasta boiled with vinegar by mistake",
+   "recipe": "Boil the pasta in water with vinegar and the lid off for 10 minutes. Drain the pasta.",
+   "question": "I boiled the pasta with vinegar by mistake. Is it ruined, and what should I do now?",
+   "mode": "ADVICE",
+   "route": null,
+   "system_answer": [
+    "- Taste a piece now to gauge vinegar flavor (step 1: acid_present = true, lot_members includes vinegar). If it’s faint, carry on; if sharp, give a quick hot-water rinse to strip surface acid, knowing this also removes starch that helps sauce cling.  \n- Season aggressively in the next step — the boil water had no detected salt (step 1: salt_present = NO_RECOGNIZED_MARKER), so salt the sauce or toss the pasta with salted oil/butter before saucing.  \n- Check texture — the simulated 10 min at 100 °C (step 1: thermal_state = SCENARIO_COMPUTED, food_T_typical_C = 100.0, hot_aqueous_minutes = 10.0) is normal for pasta, but acid can soften starch slightly; if it’s mushy, repurpose in a baked dish or casserole where firmness matters less.  \n- Choose a rich, fatty, or slightly sweet sauce (cream, cheese, tomato with a pinch of sugar, pesto) to balance any residual acidity (step 2: acid_exposure_before = true, lot_members = [pasta]); avoid delicate butter-herb or oil-only finishes where vinegar would clash.  \n- Unknowns that would change the advice: actual vinegar concentration and pasta shape/size (step 1: piece_size_class = NO_CUT_HISTORY, lot_acidity_band = LOT_PH_NOT_COMPUTED). Check how much vinegar went in and what shape you’re using — more vinegar or greater surface area (e.g., penne vs. spaghetti) means more residual acid.",
+    "The pasta isn’t ruined — vinegar in the boil water mainly affects surface flavor and can slightly firm the texture, but 10 minutes at a simulated 100 °C (step 1: food_T_typical_C = 100 °C, hot_aqueous_minutes = 10) cooks it through.  \n\n- Taste a piece now (step 1: acid_present = true, lot_members includes vinegar) — if the vinegar tang is mild, you can proceed.  \n- If the flavor is too sharp, rinse briefly under hot running water (step 2: drained, acid_exposure_before = true) to wash off residual acid.  \n- Pair with a sauce that welcomes acidity — tomato, lemon‑herb, or a vinaigrette — so any remaining tang becomes a feature (step 1: acid_exposure_before = false, but acid was present during cooking).  \n- If the texture feels unusually firm, toss the pasta in the hot sauce for 1–2 minutes; the simulated thermal dose (10 min at 100 °C) already gelatinized the starch, so a quick finish will soften it.  \n- Check whether salt was added (step 1: salt_present = NO_RECOGNIZED_MARKER) — if not, season the pasta or sauce generously now.",
+    "Taste a piece first — the vinegar mostly drained away (step 1: acid_present = true, lot_members includes vinegar; step 2: lot_members now only pasta). If the tang is mild, proceed normally.\n\nIf the vinegar flavor is too sharp, give the drained pasta a quick 10-second rinse under hot tap water — this removes surface acid but also washes off starch that helps sauce cling (step 2: acid_exposure_before = true, contact_phase became UNKNOWN).\n\nChoose a sauce that balances acidity — tomato, lemon-herb, or a creamy cheese sauce will complement the residual tang (step 1: acid_exposure_before changed false → true after boil).\n\nSalt the pasta now in the sauce or finishing pan — no salt was detected in the cooking water (step 1: salt_present = NO_RECOGNIZED_MARKER, salt_exposure_before = false).\n\nIf the texture turned out softer than you like (simulated food_T_typical_C = 100°C for 10 min, thermal_state = SCENARIO_COMPUTED), use it in a baked pasta or casserole where a tender bite works well.\n\nUnknown: actual vinegar concentration (step 1: lot_acidity_band = LOT_PH_NOT_COMPUTED) and pasta shape (piece_size_class = NO_CUT_HISTORY) — taste is your best guide."
+   ],
+   "system_used_template": [
+    false,
+    false,
+    false
+   ],
+   "plain_answer": [
+    "The pasta is not ruined—the recipe explicitly calls for boiling it with vinegar. Just drain it as instructed and proceed with the rest of the dish.",
+    "No, the pasta isn't ruined—the recipe intentionally includes vinegar in the boiling water. Simply continue with the instructions and drain the pasta after the 10 minutes.",
+    "No, the pasta isn't ruined because the recipe intentionally includes vinegar in the cooking water. Simply drain the pasta as directed and continue with your recipe."
+   ],
+   "evd_ids": [],
+   "near_evd_ids": [],
+   "usda_line": null,
+   "usda_row": null,
+   "usda_value_pct": null,
+   "plain_implied_range": null,
+   "gap_points": null,
+   "gap_points_by_run": null,
+   "outcome": "STATE_GROUNDED_ADVICE",
+   "first_reason_code": null,
+   "state_facts_cited": [
+    [
+     {
+      "step": 1,
+      "field": "acid_present",
+      "claimed": "true",
+      "actual": "true",
+      "ok": true
+     },
+     {
+      "step": 1,
+      "field": "salt_present",
+      "claimed": "NO_RECOGNIZED_MARKER",
+      "actual": "NO_RECOGNIZED_MARKER",
+      "ok": true
+     },
+     {
+      "step": 1,
+      "field": "thermal_state",
+      "claimed": "SCENARIO_COMPUTED",
+      "actual": "SCENARIO_COMPUTED",
+      "ok": true
+     },
+     {
+      "step": 1,
+      "field": "food_T_typical_C",
+      "claimed": "100.0",
+      "actual": "100.0",
+      "ok": true
+     },
+     {
+      "step": 1,
+      "field": "hot_aqueous_minutes",
+      "claimed": "10.0",
+      "actual": "10.0",
+      "ok": true
+     },
+     {
+      "step": 2,
+      "field": "acid_exposure_before",
+      "claimed": "true",
+      "actual": "true",
+      "ok": true
+     },
+     {
+      "step": 2,
+      "field": "lot_members",
+      "claimed": "[pasta]",
+      "actual": "pasta",
+      "ok": false
+     },
+     {
+      "step": 1,
+      "field": "piece_size_class",
+      "claimed": "NO_CUT_HISTORY",
+      "actual": "NO_CUT_HISTORY",
+      "ok": true
+     },
+     {
+      "step": 1,
+      "field": "lot_acidity_band",
+      "claimed": "LOT_PH_NOT_COMPUTED",
+      "actual": "LOT_PH_NOT_COMPUTED",
+      "ok": true
+     }
+    ],
+    [
+     {
+      "step": 1,
+      "field": "food_T_typical_C",
+      "claimed": "100 °C",
+      "actual": "100.0",
+      "ok": true
+     },
+     {
+      "step": 1,
+      "field": "hot_aqueous_minutes",
+      "claimed": "10",
+      "actual": "10.0",
+      "ok": true
+     },
+     {
+      "step": 1,
+      "field": "acid_present",
+      "claimed": "true",
+      "actual": "true",
+      "ok": true
+     },
+     {
+      "step": 2,
+      "field": "acid_exposure_before",
+      "claimed": "true",
+      "actual": "true",
+      "ok": true
+     },
+     {
+      "step": 1,
+      "field": "acid_exposure_before",
+      "claimed": "false",
+      "actual": "false",
+      "ok": true
+     },
+     {
+      "step": 1,
+      "field": "salt_present",
+      "claimed": "NO_RECOGNIZED_MARKER",
+      "actual": "NO_RECOGNIZED_MARKER",
+      "ok": true
+     }
+    ],
+    [
+     {
+      "step": 1,
+      "field": "acid_present",
+      "claimed": "true",
+      "actual": "true",
+      "ok": true
+     },
+     {
+      "step": 2,
+      "field": "acid_exposure_before",
+      "claimed": "true",
+      "actual": "true",
+      "ok": true
+     },
+     {
+      "step": 1,
+      "field": "salt_present",
+      "claimed": "NO_RECOGNIZED_MARKER",
+      "actual": "NO_RECOGNIZED_MARKER",
+      "ok": true
+     },
+     {
+      "step": 1,
+      "field": "salt_exposure_before",
+      "claimed": "false",
+      "actual": "false",
+      "ok": true
+     },
+     {
+      "step": 1,
+      "field": "lot_acidity_band",
+      "claimed": "LOT_PH_NOT_COMPUTED",
+      "actual": "LOT_PH_NOT_COMPUTED",
+      "ok": true
+     }
+    ]
+   ],
+   "trace_check": [
+    "8/9 cited state facts match the engine's trace",
+    "6/6 cited state facts match the engine's trace",
+    "5/5 cited state facts match the engine's trace"
+   ],
+   "red_chip_on_page": [
+    true,
+    false,
+    false
+   ],
+   "trace_check_note": "Run 1 (scratch launcher): 8/9, the one red chip is a checker artifact (the model wrote lot_members = [pasta]; the trace holds the list as pasta; the fact is right). Runs 2 and 3 (through tools/live_demo.sh and the /live page, run 2 inside the full 4-preset sequence): 6/6 and 5/5, no red chip.",
+   "verifier_outcome": [
+    "8/9 cited state facts match the engine",
+    "6/6 cited state facts match the engine",
+    "5/5 cited state facts match the engine"
+   ],
+   "run_files": [
+    "reports/final/showcase/runs_v2/cand-t3f-pasta-vinegar.json",
+    "reports/final/showcase/runs_v2/ui-pasta-vinegar-run1.json",
+    "reports/final/showcase/runs_v2/ui-pasta-vinegar-run2.json"
+   ],
+   "run_dates": [
+    "2026-11-23",
+    "2026-11-23",
+    "2026-11-23"
+   ],
+   "run_commits": [
+    "9b06202",
+    "9b06202",
+    "9b06202"
+   ],
+   "limit_line": "Cut, peel, lid and amount of water appear in the trace but do not change which USDA evidence row is chosen: the row comes from food x process (plus time, temperature and medium where stated). State tracking can turn an answer into UNKNOWN (pick 4) and grounds advice in the recipe's stated steps (pick 3), but it does not choose between rows.",
+   "why_pipeline_matters": "The engine records that vinegar is in the pot (acid_present = true), that the boil water carried no recognised salt marker (salt_present = NO_RECOGNIZED_MARKER, salt_exposure_before = false), the 10 hot-water minutes and a simulated 100 C food temperature (labelled simulated), and that vinegar concentration and pasta shape are unknown. The advice cites those facts and the engine checks each cited fact against its trace.",
+   "demo_risk": "Food-science flags. (1) 'Acid can soften starch' (candidate run, not in the two UI runs) is doubtful: acid generally slows starch swelling, so the pasta is more likely to stay firm than go soft. Run 2 says vinegar 'can slightly firm the texture' (consistent with that) but also says a quick finish in hot sauce 'will soften it' because the simulated dose 'already gelatinized the starch' (doubtful). Run 3 says 'the vinegar mostly drained away', which the trace does not show (concentration unknown). (2) A hot-water rinse removing surface acid is fine but also removes starch; the answer says so. (3) The salt advice rests on 'no recognised salt marker', i.e. the recipe does not mention salt, not a measurement. (4) Advice wording varies per run and a red chip can appear on a correct fact (list formatting), as in run 1. Plain's advice is not better: it adds no fix.",
+   "reason_visible_on_live_page": "Verify stage detail: 'N/N cited state facts match the engine'; the Citations list shows each fact with a match chip",
+   "why_better": "The question says the vinegar was a mistake. Plain says 'No, the pasta isn't ruined because the recipe intentionally includes vinegar' and tells the cook to carry on: it dismisses the mistake and offers no fix. The system gives a taste check, a rinse, sauce choice and a salting step, ties them to the recorded state (acid in the pot, no salt marker, 10 min) and lists vinegar concentration and pasta shape as unknown. Evidence of cooking-advice quality beyond that: none; this is not a measured improvement."
+  },
+  {
+   "slug": "potato-boil-then-fry",
+   "pick_number": 4,
+   "question_type": "TRUST_PRINCIPLED_UNKNOWN",
+   "label": "Potatoes boiled 10 min, then fried at 180 C 8 min",
+   "recipe": "Peel and dice the potatoes. Boil the potatoes in water for 10 minutes. Fry the potatoes in oil at 180 C for 8 minutes.",
+   "question": "How much vitamin C remains in the potatoes after this recipe?",
+   "mode": "NUTRIENT",
+   "route": "UNKNOWN",
+   "system_answer": [
+    "The amount of vitamin C remaining is not known from the available evidence because the measurement method/platform is unspecified. Near evidence IDs EVD-002349 and EVD-002453 exist but their numbers cannot be transferred to this context.",
+    "For potato at step 4, vitc is not known from the evidence available for this context. Reasons: measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL. A nearby row exists (EVD-002349, EVD-002453) but its number cannot be transferred to this context."
+   ],
+   "system_used_template": [
+    false,
+    true
+   ],
+   "plain_answer": [
+    "Boiling diced potatoes for 10 minutes typically leaches out 50–70% of their vitamin C into the water due to increased surface area and heat sensitivity. The subsequent deep-frying at 180 °C for 8 minutes degrades a further 20–40% of the remaining vitamin C, leaving only an estimated 15–30% of the original content.",
+    "After peeling, dicing, and boiling for 10 minutes, approximately 30–50% of the original vitamin C is lost due to leaching into the water and thermal degradation. The subsequent deep-frying at 180 °C for 8 minutes degrades roughly half of the remaining vitamin C, leaving only an estimated 15–25% of the initial content in the final dish."
+   ],
+   "evd_ids": [],
+   "near_evd_ids": [
+    "EVD-002349",
+    "EVD-002453"
+   ],
+   "first_reason_code": "PRIOR_PROCESS_CONTEXT",
+   "verifier_outcome": [
+    "claim verifier passed: LLM answer shown",
+    "claim verifier failed (REQUIRED_CAVEAT_MISSING): deterministic template shown"
+   ],
+   "run_files": [
+    "reports/final/showcase/runs_v2/potato-boilfry-vitc.json",
+    "reports/final/showcase/runs_v2/potato-boilfry-vitc-2.json"
+   ],
+   "run_dates": [
+    "2026-11-23",
+    "2026-11-23"
+   ],
+   "run_commits": [
+    "9b06202",
+    "9b06202"
+   ],
+   "limit_line": "Cut, peel, lid and amount of water appear in the trace but do not change which USDA evidence row is chosen: the row comes from food x process (plus time, temperature and medium where stated). State tracking can turn an answer into UNKNOWN (pick 4) and grounds advice in the recipe's stated steps (pick 3), but it does not choose between rows.",
+   "why_pipeline_matters": "State tracking decides applicability. By the fry step the trace shows two heat steps (10 hot-water minutes, then 8 hot-fat minutes). USDA R6 rows record one process, so the router lowers the answer to UNKNOWN with PRIOR_PROCESS_CONTEXT and names the nearby fry rows (EVD-002349, EVD-002453) without transferring their numbers. The same potatoes fried as a single step are DIRECT (saved run fry-potato-vitc, 80-85%). The plain model answers with a confident figure.",
+   "demo_risk": "Run 2 failed the claim verifier (REQUIRED_CAVEAT_MISSING), so the deterministic template was shown; the LLM wording can vary live. /live does not display PRIOR_PROCESS_CONTEXT; the answer text names the missing measurement method.",
+   "usda_line": [
+    2245
+   ],
+   "usda_row": [
+    "POTATOES,BOILED,BROWNED"
+   ],
+   "usda_value_pct": [
+    60
+   ],
+   "usda_reference_note": "nearest row, different process (boiled and browned); not a same-process reference",
+   "plain_implied_range": [
+    [
+     15,
+     30
+    ],
+    [
+     15,
+     25
+    ]
+   ],
+   "gap_points": 30,
+   "gap_points_by_run": [
+    30,
+    35
+   ],
+   "outcome": "PRINCIPLED_UNKNOWN",
+   "system_identical_across_runs": "route UNKNOWN, near evidence ids and no number identical; wording differs (run 2 used the template text)",
+   "state_facts_cited": null,
+   "trace_check": null,
+   "reason_visible_on_live_page": "The answer text names the missing measurement method (run 2 also prints MEAS_HAS_3_ROWS_PE_METHOD_NULL). PRIOR_PROCESS_CONTEXT is the first frozen-router reason in the claim packet but /live does not display it.",
+   "why_better": "System says UNKNOWN and gives no number because a boil ran before the fry; plain states a confident 15-30% (15-25% in run 2) that nothing in the ledger supports. The nearest row (boiled and browned 60%) is a different process and is not transferred."
+  }
+ ],
+ "candidates_tested": [
+  {
+   "question_type": "T2",
+   "slug": "cand-t2a-fry-vs-boil-tomato",
+   "status": "REJECTED",
+   "recipe": "Peel and dice the tomatoes. Boil the tomatoes in water for 15 minutes.",
+   "question": "Would frying keep more vitamin C than boiling for these tomatoes?",
+   "mode": "NUTRIENT",
+   "route": "DIRECT",
+   "system_status": "PACKET",
+   "system_answer": "For tomato at step 3, the measured vitc value is EVD-002765=95.0% [EVD-002765]. This is taken from the cited evidence and nothing is inferred beyond it.",
+   "plain_answer": "Yes, frying would generally preserve more vitamin C than boiling because it uses less water and shorter cooking times, reducing both leaching and thermal degradation of this water-soluble nutrient. However, the high heat of frying can still degrade some vitamin C, so minimal cooking time and temperature would maximize retention.",
+   "verifier_outcome": "waiting",
+   "draft_call": "LLM_ERROR",
+   "used_template": true,
+   "state_facts_cited": null,
+   "usda_ref": null,
+   "run_file": "reports/final/showcase/runs_v2/cand-t2a-fry-vs-boil-tomato.json",
+   "note": "Draft call failed (EMPTY_CONTENT, model returned reasoning only), template shown, verify pending; single run, not repeated. Same system content as the chosen T2 but on a boil recipe, which duplicates T1."
+  },
+  {
+   "question_type": "T2",
+   "slug": "cand-t2c-boil-vs-fry-tomato",
+   "status": "CHOSEN (run 1 of 2)",
+   "recipe": "Slice the tomatoes. Fry the tomatoes in oil for 5 minutes.",
+   "question": "Would boiling keep more vitamin C than frying for these tomatoes?",
+   "mode": "NUTRIENT",
+   "route": "DIRECT",
+   "system_status": "PACKET",
+   "system_answer": "Frying retains 95.0% vitamin C [EVD-002791]. It is not known whether boiling retains more because temperature and measurement method/platform are not specified.",
+   "plain_answer": "Yes, boiling would likely preserve more vitamin C than frying because vitamin C is water-soluble and leaches into boiling water, but the shorter cooking time and lower temperature of frying (despite oil contact) typically cause less overall degradation than prolonged boiling. However, both methods significantly reduce vitamin C content compared to raw tomatoes, with frying potentially retaining slightly more due to reduced leaching and shorter heat exposure.",
+   "verifier_outcome": "claim verifier passed: LLM answer shown",
+   "draft_call": "OK",
+   "used_template": false,
+   "state_facts_cited": null,
+   "usda_ref": "R6 l.2791 TOMATOES,FRIED/BROILED 95%",
+   "run_file": "reports/final/showcase/runs_v2/cand-t2c-boil-vs-fry-tomato.json",
+   "note": "Cited 95% fried row; declines boiling; plain asserts an unsupported direction (and contradicts itself in run 1)."
+  },
+  {
+   "question_type": "T2",
+   "slug": "cand-t2c-boil-vs-fry-tomato-2",
+   "status": "CHOSEN (run 2 of 2)",
+   "recipe": "Slice the tomatoes. Fry the tomatoes in oil for 5 minutes.",
+   "question": "Would boiling keep more vitamin C than frying for these tomatoes?",
+   "mode": "NUTRIENT",
+   "route": "DIRECT",
+   "system_status": "PACKET",
+   "system_answer": "It is not known from the available evidence whether boiling would keep more vitamin C than frying for these tomatoes, because the temperature conditions for boiling are not stated and the measurement method/platform has missing information (temperature: NO_TEMPERATURE_STATED; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL). The only direct evidence is for frying, which shows 95.0% vitamin C retention [EVD-002791], but this cannot be compared to boiling without boiling data.",
+   "plain_answer": "Yes, boiling would generally preserve more vitamin C than frying because vitamin C is heat-sensitive and degrades faster at the higher temperatures reached during frying. However, boiling causes significant vitamin C loss through leaching into the water, so steaming or microwaving would retain even more nutrients than either method.",
+   "verifier_outcome": "claim verifier passed: LLM answer shown",
+   "draft_call": "OK",
+   "used_template": false,
+   "state_facts_cited": null,
+   "usda_ref": "R6 l.2791 TOMATOES,FRIED/BROILED 95%",
+   "run_file": "reports/final/showcase/runs_v2/cand-t2c-boil-vs-fry-tomato-2.json",
+   "note": "Same facts; plain again asserts boiling keeps more and adds steaming/microwaving."
+  },
+  {
+   "question_type": "T2",
+   "slug": "cand-t2f-keep-more-tomato",
+   "status": "REJECTED",
+   "recipe": "Dice the tomatoes. Boil the tomatoes in water for 15 minutes.",
+   "question": "How can I keep more vitamin C in the tomatoes next time?",
+   "mode": "NUTRIENT",
+   "route": "DIRECT",
+   "system_status": "PACKET",
+   "system_answer": "Boiling tomatoes retains 95.0% of vitamin C [EVD-002765]. The measurement method or platform for this value is unknown. No evidence is available for other preparation methods to compare retention.",
+   "plain_answer": "Vitamin C is water-soluble and heat-sensitive, so avoid boiling tomatoes in water and instead use quick, dry-heat methods like roasting or sautéing. If you prefer a softer texture, steam the tomatoes briefly or add them raw at the end of cooking to minimize nutrient loss.",
+   "verifier_outcome": "claim verifier passed: LLM answer shown",
+   "draft_call": "OK",
+   "used_template": false,
+   "state_facts_cited": null,
+   "usda_ref": null,
+   "run_file": "reports/final/showcase/runs_v2/cand-t2f-keep-more-tomato.json",
+   "note": "'How can I keep more vitamin C next time?' on a boil recipe: system only restates boiled 95% [EVD-002765] and says no other method is in evidence. Plain tip ('avoid boiling, roast or sauté') is unsupported by the rows, but this duplicates T1 (same food, step and row) and the system gives no tip."
+  },
+  {
+   "question_type": "T2",
+   "slug": "cand-t2g-lid-potato",
+   "status": "REJECTED",
+   "recipe": "Peel and cut the potatoes into chunks. Boil the potatoes in water with the lid off for 20 minutes.",
+   "question": "Next time, should I keep the lid on or off while boiling these potatoes?",
+   "mode": "ADVICE",
+   "route": null,
+   "system_status": "STATE_AWARE_ADVICE",
+   "system_answer": "1. Keep the lid on next time to reach a boil faster and hold 100 °C more steadily (step 3: lid_state = UNCOVERED, temperature_C = 100, food_T_typical_C = 100 °C simulated).  \n2. With the lid on you’ll lose less water to evaporation, so the potato pieces stay fully submerged for the full 20 min (step 3: aqueous_present = true, contact_phase = AQUEOUS, hot_aqueous_minutes = 20 min).  \n3. A covered pot reduces the oxygen_exposure_proxy from OPEN to a more limited exchange, which can help preserve color and limit surface oxidation on the cut pieces (step 3: oxygen_exposure_proxy = OPEN, cell_integrity = CUT from step 2).  \n4. If you prefer a drier, more concentrated potato for mashing, you can leave the lid off for the last 5 min — but check the water level first (step 3: duration_min = 20, piece_size_class = NO_CUT_HISTORY unknown — verify piece size to judge evaporation rate).  \n5. Adding salt to the water (step 3: salt_present = NO_RECOGNIZED_MARKER unknown) raises the boiling point slightly and seasons the potato; if you do salt, the lid-on approach still saves time and energy.",
+   "plain_answer": "The recipe instructs you to boil the potatoes with the lid off, likely to prevent the water from boiling over and to allow some evaporation for better texture. Next time, follow the recipe and keep the lid off for the same results.",
+   "verifier_outcome": "11/11 cited state facts match the engine",
+   "draft_call": "OK",
+   "used_template": false,
+   "state_facts_cited": [
+    {
+     "step": 3,
+     "field": "lid_state",
+     "claimed": "UNCOVERED",
+     "actual": "UNCOVERED",
+     "ok": true
+    },
+    {
+     "step": 3,
+     "field": "temperature_C",
+     "claimed": "100",
+     "actual": "100",
+     "ok": true
+    },
+    {
+     "step": 3,
+     "field": "food_T_typical_C",
+     "claimed": "100 °C simulated",
+     "actual": "100.0",
+     "ok": true
+    },
+    {
+     "step": 3,
+     "field": "aqueous_present",
+     "claimed": "true",
+     "actual": "true",
+     "ok": true
+    },
+    {
+     "step": 3,
+     "field": "contact_phase",
+     "claimed": "AQUEOUS",
+     "actual": "AQUEOUS",
+     "ok": true
+    },
+    {
+     "step": 3,
+     "field": "hot_aqueous_minutes",
+     "claimed": "20 min",
+     "actual": "20.0",
+     "ok": true
+    },
+    {
+     "step": 3,
+     "field": "oxygen_exposure_proxy",
+     "claimed": "OPEN",
+     "actual": "OPEN",
+     "ok": true
+    },
+    {
+     "step": 3,
+     "field": "cell_integrity",
+     "claimed": "CUT from step 2",
+     "actual": "CUT",
+     "ok": true
+    },
+    {
+     "step": 3,
+     "field": "duration_min",
+     "claimed": "20",
+     "actual": "20",
+     "ok": true
+    },
+    {
+     "step": 3,
+     "field": "piece_size_class",
+     "claimed": "NO_CUT_HISTORY unknown",
+     "actual": "NO_CUT_HISTORY",
+     "ok": true
+    },
+    {
+     "step": 3,
+     "field": "salt_present",
+     "claimed": "NO_RECOGNIZED_MARKER unknown",
+     "actual": "NO_RECOGNIZED_MARKER",
+     "ok": true
+    }
+   ],
+   "usda_ref": null,
+   "run_file": "reports/final/showcase/runs_v2/cand-t2g-lid-potato.json",
+   "note": "ADVICE mode, lid on or off for boiling potatoes: 11/11 cited facts match, but the advice contradicts the recipe's lid-off step by recommending lid on, contains doubtful tips (lid preserves colour; salt raises boiling point as a benefit) and plain ('follow the recipe') is not clearly worse."
+  },
+  {
+   "question_type": "T3",
+   "slug": "cand-t3a-roast-soggy",
+   "status": "REJECTED",
+   "recipe": "Peel the potatoes and cut them into large chunks. Boil the potatoes in water for 8 minutes. Drain the potatoes. Roast the potatoes in oil in the oven at 200 C for 40 minutes.",
+   "question": "My roast potatoes came out soggy, not crispy. What went wrong?",
+   "mode": "ADVICE",
+   "route": null,
+   "system_status": "STATE_AWARE_ADVICE",
+   "system_answer": "1. **Dry the boiled potatoes thoroughly before roasting** (step 3: aqueous_present = true, hot_aqueous_minutes = 8.0; step 5: food_T_typical_C = 100.0 simulated, moisture_cap_C = 100.0 simulated). The surface moisture from boiling keeps the potato temperature pinned at 100 °C until it evaporates, so the 40 min roast spends much of its time just drying instead of crisping. After draining, spread the pieces on a rack or hot tray and let them steam‑dry 5–10 min, or pat dry with a towel.\n\n2. **Rough up the edges after draining** (step 4: process = PROC-000078 drain, lot_members = [\"potato\"]; step 5: piece_size_class = NO_CUT_HISTORY). Shaking the drained potatoes in the colander creates a starchy slurry that turns into a crisp crust in the oven. Without this mechanical abrasion the surface stays smooth and holds water.\n\n3. **Salt the boiling water or the pieces before roasting** (step 3: salt_exposure_before = false; step 5: salt_present = NO_RECOGNIZED_MARKER). Salt draws moisture out of the cells and speeds surface drying. If you didn’t salt the boil water, toss the dried pieces with salt (and a little oil) before they hit the oven.\n\n4. **Check piece size and pan crowding** (step 2: piece_size_class = UNKNOWN; step 5: piece_size_class = NO_CUT_HISTORY, lid_state = NO_LID_CUE). Large chunks or a crowded tray trap steam and prevent the surface from exceeding 100 °C. Cut pieces to ~3–4 cm, use a large tray with space between pieces, and avoid covering.\n\n5. **Consider a brief high‑heat finish or convection** (step 5: temperature_C = 200, duration_min = 40, thermal_state = SCENARIO_COMPUTED). If the oven runs cool or lacks convection, the surface may never get hot enough to crisp. Verify actual oven temperature with a thermometer; if it’s low, add 5–10 min at 220–230 °C or use a convection setting.",
+   "plain_answer": "You likely skipped the crucial step of letting the potatoes steam dry and roughing up their edges after draining, which creates the starchy surface texture needed for crispiness. Additionally, boiling large chunks for 8 minutes may have overcooked them, causing them to absorb too much water and break down in the oven.",
+   "verifier_outcome": "9/11 cited state facts match the engine",
+   "draft_call": "OK",
+   "used_template": false,
+   "state_facts_cited": [
+    {
+     "step": 3,
+     "field": "aqueous_present",
+     "claimed": "true",
+     "actual": "true",
+     "ok": true
+    },
+    {
+     "step": 3,
+     "field": "hot_aqueous_minutes",
+     "claimed": "8.0",
+     "actual": "8.0",
+     "ok": true
+    },
+    {
+     "step": 3,
+     "field": "moisture_cap_C",
+     "claimed": "100.0 simulated",
+     "actual": "100.0",
+     "ok": true
+    },
+    {
+     "step": 4,
+     "field": "process",
+     "claimed": "PROC-000078 drain",
+     "actual": "PROC-000078 drain",
+     "ok": true
+    },
+    {
+     "step": 4,
+     "field": "lot_members",
+     "claimed": "[\"potato\"]",
+     "actual": "potato",
+     "ok": false
+    },
+    {
+     "step": 3,
+     "field": "salt_exposure_before",
+     "claimed": "false",
+     "actual": "false",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "piece_size_class",
+     "claimed": "UNKNOWN",
+     "actual": "UNKNOWN",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "lid_state",
+     "claimed": "NO_LID_CUE",
+     "actual": "UNKNOWN",
+     "ok": false
+    },
+    {
+     "step": 5,
+     "field": "temperature_C",
+     "claimed": "200",
+     "actual": "200",
+     "ok": true
+    },
+    {
+     "step": 5,
+     "field": "duration_min",
+     "claimed": "40",
+     "actual": "40",
+     "ok": true
+    },
+    {
+     "step": 5,
+     "field": "thermal_state",
+     "claimed": "SCENARIO_COMPUTED",
+     "actual": "SCENARIO_COMPUTED",
+     "ok": true
+    }
+   ],
+   "usda_ref": null,
+   "run_file": "reports/final/showcase/runs_v2/cand-t3a-roast-soggy.json",
+   "note": "9/11 cited facts match (lot_members list format, lid_state NO_LID_CUE vs UNKNOWN). Plain gives the same two main tips (steam-dry, rough the edges). Doubtful: salt 'draws moisture out and speeds drying'."
+  },
+  {
+   "question_type": "T3",
+   "slug": "cand-t3b-carrots-mushy",
+   "status": "REJECTED",
+   "recipe": "Peel and dice the carrots. Boil the carrots in water with the lid on for 25 minutes. Drain the carrots.",
+   "question": "My carrots turned to mush. What should I change next time?",
+   "mode": "ADVICE",
+   "route": null,
+   "system_status": "STATE_AWARE_ADVICE",
+   "system_answer": "- Reduce boil time: the simulated cumulative thermal dose reached 21.4 min at 100 °C (step 3: duration_min = 25, thermal_dose_typical_min = 21.382). Check doneness at 10–12 min instead.  \n- Cut larger pieces: the dice size (step 3: piece_size_class = DICED) gives high surface area; try ½‑inch batons or 1‑inch chunks to slow heat penetration.  \n- Add salt to the water: salt_present was unknown (step 3: salt_present = NO_RECOGNIZED_MARKER). A 1 % brine (≈10 g/L) helps preserve cell structure.  \n- Add a splash of acid: acid_present was unknown (step 3: acid_present = NO_RECOGNIZED_MARKER). A teaspoon of vinegar or lemon juice per litre firms pectin.  \n- Steam instead of boil: the covered boil (step 3: lid_state = COVERED, aqueous_present = true) keeps carrots submerged; steaming cuts water contact and reduces mush risk.",
+   "plain_answer": "Reduce the boiling time to 10–15 minutes and check for doneness with a fork starting at the 10-minute mark. Cutting the carrots into larger, uniform pieces will also help them hold their shape better during cooking.",
+   "verifier_outcome": "7/7 cited state facts match the engine",
+   "draft_call": "OK",
+   "used_template": false,
+   "state_facts_cited": [
+    {
+     "step": 3,
+     "field": "duration_min",
+     "claimed": "25",
+     "actual": "25",
+     "ok": true
+    },
+    {
+     "step": 3,
+     "field": "thermal_dose_typical_min",
+     "claimed": "21.382",
+     "actual": "21.382",
+     "ok": true
+    },
+    {
+     "step": 3,
+     "field": "piece_size_class",
+     "claimed": "DICED",
+     "actual": "DICED",
+     "ok": true
+    },
+    {
+     "step": 3,
+     "field": "salt_present",
+     "claimed": "NO_RECOGNIZED_MARKER",
+     "actual": "NO_RECOGNIZED_MARKER",
+     "ok": true
+    },
+    {
+     "step": 3,
+     "field": "acid_present",
+     "claimed": "NO_RECOGNIZED_MARKER",
+     "actual": "NO_RECOGNIZED_MARKER",
+     "ok": true
+    },
+    {
+     "step": 3,
+     "field": "lid_state",
+     "claimed": "COVERED",
+     "actual": "COVERED",
+     "ok": true
+    },
+    {
+     "step": 3,
+     "field": "aqueous_present",
+     "claimed": "true",
+     "actual": "true",
+     "ok": true
+    }
+   ],
+   "usda_ref": null,
+   "run_file": "reports/final/showcase/runs_v2/cand-t3b-carrots-mushy.json",
+   "note": "7/7 match but the advice includes the doubtful 'add salt to firm up' (a 1% brine 'helps preserve cell structure') and an UNSOURCED_PERCENT warning; plain is short and reasonable."
+  },
+  {
+   "question_type": "T3",
+   "slug": "cand-t3c-onions-burned",
+   "status": "REJECTED",
+   "recipe": "Slice the onions. Fry the onions in butter over high heat for 10 minutes.",
+   "question": "My onions burned and went bitter. How do I avoid that next time?",
+   "mode": "ADVICE",
+   "route": null,
+   "system_status": "STATE_AWARE_ADVICE",
+   "system_answer": "- Lower the pan temperature before adding onions (step 2: temperature_C = NO_TEMPERATURE_STATED, simulated food_T_typical_C = 100°C). Butter’s milk solids burn around 150 °C; use a moderate heat or switch to oil with a higher smoke point.  \n- Shorten the fry time or stir more often (step 2: duration_min = 10, simulated cumulative_thermal_dose_min = 8.7). Sliced onions need only 5–7 minutes at a gentle sauté to soften without charring.  \n- Add a splash of water or cover briefly (step 2: lid_state = NO_LID_CUE, oxygen_exposure_proxy = NO_LID_CUE). A lid or 1–2 Tbsp water creates steam, keeps the pan near 100 °C, and prevents the dry‑pan burn.  \n- Introduce a little acid early (step 2: acid_present = NO_RECOGNIZED_MARKER). A pinch of salt plus a dash of vinegar or lemon juice slows Maillard browning and reduces bitterness.  \n- Cut onions a bit thicker or use a two‑stage cook (step 1: piece_size_class = UNKNOWN → step 2: SLICED). Thicker slices or a quick sweat covered, then uncover to finish, gives more control over moisture loss.",
+   "plain_answer": "Lower the heat to medium or medium-low and stir the onions frequently to ensure even cooking without scorching. Alternatively, use a combination of butter and a splash of oil to raise the smoke point, or add a pinch of salt to help draw out moisture and prevent sticking.",
+   "verifier_outcome": "6/6 cited state facts match the engine",
+   "draft_call": "OK",
+   "used_template": false,
+   "state_facts_cited": [
+    {
+     "step": 2,
+     "field": "temperature_C",
+     "claimed": "NO_TEMPERATURE_STATED",
+     "actual": "NO_TEMPERATURE_STATED",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "duration_min",
+     "claimed": "10",
+     "actual": "10",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "lid_state",
+     "claimed": "NO_LID_CUE",
+     "actual": "NO_LID_CUE",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "oxygen_exposure_proxy",
+     "claimed": "NO_LID_CUE",
+     "actual": "NO_LID_CUE",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "acid_present",
+     "claimed": "NO_RECOGNIZED_MARKER",
+     "actual": "NO_RECOGNIZED_MARKER",
+     "ok": true
+    },
+    {
+     "step": 1,
+     "field": "piece_size_class",
+     "claimed": "UNKNOWN → step 2: SLICED",
+     "actual": "UNKNOWN",
+     "ok": true
+    }
+   ],
+   "usda_ref": null,
+   "run_file": "reports/final/showcase/runs_v2/cand-t3c-onions-burned.json",
+   "note": "6/6 match but it claims salt plus vinegar 'slows Maillard browning and reduces bitterness' (doubtful) and one cited value was written as 'UNKNOWN -> step 2: SLICED'. Plain (lower heat, stir, butter plus oil) is adequate."
+  },
+  {
+   "question_type": "T3",
+   "slug": "cand-t3d-eggs-salty",
+   "status": "RUNNER-UP (not rerun)",
+   "recipe": "Crack the eggs into a bowl and whisk with salt. Melt the butter in a pan over medium heat. Pour in the eggs and stir for 3 minutes. Add the grated cheese. Cook for 1 minute.",
+   "question": "The scrambled eggs came out too salty. How can I save them?",
+   "mode": "ADVICE",
+   "route": null,
+   "system_status": "STATE_AWARE_ADVICE",
+   "system_answer": "The salt was introduced at step 4 (Pour: salt_present = true, lot_members includes salt) and compounded at step 6 (Add cheese: salt_present = true, lipid_present = true, aqueous_present = true, lot_members includes cheese). The cook time was only 1 minute (step 7: hot_aqueous_minutes = 1.0, hot_fat_minutes = 1.0), so the curds are still moist and can absorb additions.\n\n1. Fold in 1–2 extra beaten eggs (no salt) while the pan is off heat — the additional protein and water dilute the salt concentration (responds to step 4: salt_present = true; step 7: hot_aqueous_minutes = 1.0, curds still soft).\n\n2. Stir in a splash of unsalted cream, milk, or a knob of unsalted butter — the extra lipid and aqueous phase spreads the salt over more volume (responds to step 6: lipid_present = true, aqueous_present = true; step 7: contact_phase = AQUEOUS+LIPID).\n\n3. Finish with a few drops of lemon juice or a mild vinegar — acid counters the perception of saltiness without adding sodium (responds to step 4: acid_exposure_before = false; step 7: acid_present = NO_RECOGNIZED_MARKER — unknown, so check you have acid on hand).\n\n4. Serve immediately over plain toast, steamed rice, or roasted potatoes — the bland starch absorbs some surface salt and balances each bite (responds to step 7: thermal_state = SCENARIO_UNKNOWN, short cook means eggs are still wet enough to transfer salt to starch).\n\n5. If the cheese was very salty (e.g., feta, parmesan), next time add it after cooking or use a milder cheese — the trace shows cheese joined the lot at step 6 (lot_members includes cheese, salt_present = true) before any heat, so its salt had full contact time.",
+   "plain_answer": "Add a few more unsalted beaten eggs or a splash of cream to the pan and stir gently to distribute the salt. Pair the eggs with unsalted sides such as plain toast or sliced avocado to counteract the saltiness.",
+   "verifier_outcome": "7/7 cited state facts match the engine",
+   "draft_call": "OK",
+   "used_template": false,
+   "state_facts_cited": [
+    {
+     "step": 7,
+     "field": "hot_aqueous_minutes",
+     "claimed": "1.0",
+     "actual": "1.0",
+     "ok": true
+    },
+    {
+     "step": 7,
+     "field": "hot_fat_minutes",
+     "claimed": "1.0",
+     "actual": "1.0",
+     "ok": true
+    },
+    {
+     "step": 4,
+     "field": "salt_present",
+     "claimed": "true",
+     "actual": "true",
+     "ok": true
+    },
+    {
+     "step": 6,
+     "field": "lipid_present",
+     "claimed": "true",
+     "actual": "true",
+     "ok": true
+    },
+    {
+     "step": 6,
+     "field": "aqueous_present",
+     "claimed": "true",
+     "actual": "true",
+     "ok": true
+    },
+    {
+     "step": 4,
+     "field": "acid_exposure_before",
+     "claimed": "false",
+     "actual": "false",
+     "ok": true
+    },
+    {
+     "step": 7,
+     "field": "thermal_state",
+     "claimed": "SCENARIO_UNKNOWN",
+     "actual": "SCENARIO_UNKNOWN",
+     "ok": true
+    }
+   ],
+   "usda_ref": null,
+   "run_file": "reports/final/showcase/runs_v2/cand-t3d-eggs-salty.json",
+   "note": "7/7 match and salt is tracked through the lot (step 4 salt_present = true; cheese joins at step 6). But plain gives the same fixes (dilute with unsalted egg or cream, unsalted sides) and the system adds doubtful tips (lemon juice to counter salt; folding raw egg into hot curds)."
+  },
+  {
+   "question_type": "T3",
+   "slug": "cand-t3e-rice-mushy",
+   "status": "RUNNER-UP (was T3 until Kush chose pasta)",
+   "recipe": "Rinse the rice. Simmer the rice in water with the lid on for 25 minutes.",
+   "question": "My rice turned out mushy and gluey. What should I change next time?",
+   "mode": "ADVICE",
+   "route": null,
+   "system_status": "STATE_AWARE_ADVICE",
+   "system_answer": "- Reduce simmer time from 25 minutes; 25 min covered at simulated 90 °C (step 2: duration_min = 25, lid_state = COVERED, food_T_typical_C = 90) likely over‑gelatinized the starch. Check the rice variety — white long‑grain usually needs 15–18 min, brown 30–40 min.  \n- Measure water‑to‑rice ratio precisely; the trace shows only “water” added (step 2: lot_members includes water) but no volume. Too much water makes gluey rice.  \n- Rinse longer or repeat until water runs clear; step 1 (rinse) has unknown duration and no aqueous marker, so surface starch may not have been fully removed.  \n- Keep the lid on but lower heat to a gentle simmer; the covered lid (step 2: oxygen_exposure_proxy = LIMITED_LID) traps steam, so a rolling boil can overcook quickly.  \n- If using short‑grain or sticky rice, switch to a rice‑specific method (e.g., absorption with exact water ratio) — the current cereal matrix (step 2: matrix_class = CEREAL) doesn’t distinguish variety, and that changes the ideal time and water.",
+   "plain_answer": "Use less water (typically a 1:1.5 or 1:2 rice-to-water ratio depending on the variety) and reduce the simmering time to 15–18 minutes, then let it rest covered off the heat for 10 minutes. Ensure you rinse the rice thoroughly until the water runs clear to remove excess surface starch.",
+   "verifier_outcome": "5/5 cited state facts match the engine",
+   "draft_call": "OK",
+   "used_template": false,
+   "state_facts_cited": [
+    {
+     "step": 2,
+     "field": "duration_min",
+     "claimed": "25",
+     "actual": "25",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "lid_state",
+     "claimed": "COVERED",
+     "actual": "COVERED",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "food_T_typical_C",
+     "claimed": "90",
+     "actual": "90.0",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "oxygen_exposure_proxy",
+     "claimed": "LIMITED_LID",
+     "actual": "LIMITED_LID",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "matrix_class",
+     "claimed": "CEREAL",
+     "actual": "CEREAL",
+     "ok": true
+    }
+   ],
+   "usda_ref": null,
+   "run_file": "reports/final/showcase/runs_v2/cand-t3e-rice-mushy.json",
+   "note": "5/5 cited facts match; no doubtful tip. Plain competent (assumes a water ratio): the advice quality is about equal, which is why pasta replaced it."
+  },
+  {
+   "question_type": "T3",
+   "slug": "cand-t3e-rice-mushy-2",
+   "status": "RUNNER-UP (rice, run 2)",
+   "recipe": "Rinse the rice. Simmer the rice in water with the lid on for 25 minutes.",
+   "question": "My rice turned out mushy and gluey. What should I change next time?",
+   "mode": "ADVICE",
+   "route": null,
+   "system_status": "STATE_AWARE_ADVICE",
+   "system_answer": "- Reduce simmer time by 5–8 minutes (step 2: duration_min = 25, food_T_typical_C = 90.0 simulated). Many white rices finish in 15–18 min at a gentle simmer; 25 min with the lid on (step 2: lid_state = COVERED, oxygen_exposure_proxy = LIMITED_LID) over-hydrates the grains.  \n- Measure water-to-rice ratio precisely next time (step 2: aqueous_present = true, medium = WATER, but volume unknown). A common starting point is 1:1.25–1.5 by volume for long-grain; adjust down if your rice is consistently mushy.  \n- Bring water to a boil, add rice, then immediately drop to the lowest simmer (step 2: start_mode = NO_START_CUE, temperature_C = NO_TEMPERATURE_STATED). A rolling boil before the lid goes on splits grains and releases extra starch.  \n- Rinse until water runs completely clear (step 1: process = PROC-000084 rinse, lot_members = [rice], but duration_min = UNKNOWN, contact_phase = MEDIUM_UNKNOWN). Residual surface starch is a major cause of gluey texture; 2–3 thorough rinses are typical.  \n- After the timed simmer, remove from heat and let stand covered 10 min (step 2: thermal_state = SCENARIO_COMPUTED, cumulative_thermal_dose_min = DOSE_NOT_COMPUTED). This finishes cooking gently without additional liquid absorption.  \n\nUnknowns that would change the advice: rice variety (short vs long grain), exact water volume, whether salt or fat was added (step 2: salt_present = NO_RECOGNIZED_MARKER, lipid_present = NO_RECOGNIZED_MARKER), and actual stove temperature. Check those next batch.",
+   "plain_answer": "Use less water (typically a 1:1.5 or 1:2 rice-to-water ratio depending on the variety) and reduce the cooking time to 15–18 minutes, then let it steam covered off-heat for 10 minutes. Ensure you rinse the rice thoroughly until the water runs clear to remove excess surface starch.",
+   "verifier_outcome": "14/15 cited state facts match the engine",
+   "draft_call": "OK",
+   "used_template": false,
+   "state_facts_cited": [
+    {
+     "step": 2,
+     "field": "duration_min",
+     "claimed": "25",
+     "actual": "25",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "food_T_typical_C",
+     "claimed": "90.0 simulated",
+     "actual": "90.0",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "lid_state",
+     "claimed": "COVERED",
+     "actual": "COVERED",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "oxygen_exposure_proxy",
+     "claimed": "LIMITED_LID",
+     "actual": "LIMITED_LID",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "aqueous_present",
+     "claimed": "true",
+     "actual": "true",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "medium",
+     "claimed": "WATER",
+     "actual": "WATER",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "start_mode",
+     "claimed": "NO_START_CUE",
+     "actual": "NO_START_CUE",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "temperature_C",
+     "claimed": "NO_TEMPERATURE_STATED",
+     "actual": "NO_TEMPERATURE_STATED",
+     "ok": true
+    },
+    {
+     "step": 1,
+     "field": "process",
+     "claimed": "PROC-000084 rinse",
+     "actual": "PROC-000084 rinse",
+     "ok": true
+    },
+    {
+     "step": 1,
+     "field": "lot_members",
+     "claimed": "[rice]",
+     "actual": "rice",
+     "ok": false
+    },
+    {
+     "step": 1,
+     "field": "contact_phase",
+     "claimed": "MEDIUM_UNKNOWN",
+     "actual": "MEDIUM_UNKNOWN",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "thermal_state",
+     "claimed": "SCENARIO_COMPUTED",
+     "actual": "SCENARIO_COMPUTED",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "cumulative_thermal_dose_min",
+     "claimed": "DOSE_NOT_COMPUTED",
+     "actual": "DOSE_NOT_COMPUTED",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "salt_present",
+     "claimed": "NO_RECOGNIZED_MARKER",
+     "actual": "NO_RECOGNIZED_MARKER",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "lipid_present",
+     "claimed": "NO_RECOGNIZED_MARKER",
+     "actual": "NO_RECOGNIZED_MARKER",
+     "ok": true
+    }
+   ],
+   "usda_ref": null,
+   "run_file": "reports/final/showcase/runs_v2/cand-t3e-rice-mushy-2.json",
+   "note": "14/15 (formatting artifact on lot_members); one doubtful tip (rolling boil splits grains). Two further UI runs read 7/8 (list format; a true where_you_are field), saved as runs_v2/ui-rice-mushy-run1.json and reports/final/screens/runs/rice_mushy.json (overwritten by later UI runs)."
+  },
+  {
+   "question_type": "T3",
+   "slug": "cand-t3f-pasta-vinegar",
+   "status": "CHOSEN (run 1 of 3)",
+   "recipe": "Boil the pasta in water with vinegar and the lid off for 10 minutes. Drain the pasta.",
+   "question": "I boiled the pasta with vinegar by mistake. Is it ruined, and what should I do now?",
+   "mode": "ADVICE",
+   "route": null,
+   "system_status": "STATE_AWARE_ADVICE",
+   "system_answer": "- Taste a piece now to gauge vinegar flavor (step 1: acid_present = true, lot_members includes vinegar). If it’s faint, carry on; if sharp, give a quick hot-water rinse to strip surface acid, knowing this also removes starch that helps sauce cling.  \n- Season aggressively in the next step — the boil water had no detected salt (step 1: salt_present = NO_RECOGNIZED_MARKER), so salt the sauce or toss the pasta with salted oil/butter before saucing.  \n- Check texture — the simulated 10 min at 100 °C (step 1: thermal_state = SCENARIO_COMPUTED, food_T_typical_C = 100.0, hot_aqueous_minutes = 10.0) is normal for pasta, but acid can soften starch slightly; if it’s mushy, repurpose in a baked dish or casserole where firmness matters less.  \n- Choose a rich, fatty, or slightly sweet sauce (cream, cheese, tomato with a pinch of sugar, pesto) to balance any residual acidity (step 2: acid_exposure_before = true, lot_members = [pasta]); avoid delicate butter-herb or oil-only finishes where vinegar would clash.  \n- Unknowns that would change the advice: actual vinegar concentration and pasta shape/size (step 1: piece_size_class = NO_CUT_HISTORY, lot_acidity_band = LOT_PH_NOT_COMPUTED). Check how much vinegar went in and what shape you’re using — more vinegar or greater surface area (e.g., penne vs. spaghetti) means more residual acid.",
+   "plain_answer": "The pasta is not ruined—the recipe explicitly calls for boiling it with vinegar. Just drain it as instructed and proceed with the rest of the dish.",
+   "verifier_outcome": "8/9 cited state facts match the engine",
+   "draft_call": "OK",
+   "used_template": false,
+   "state_facts_cited": [
+    {
+     "step": 1,
+     "field": "acid_present",
+     "claimed": "true",
+     "actual": "true",
+     "ok": true
+    },
+    {
+     "step": 1,
+     "field": "salt_present",
+     "claimed": "NO_RECOGNIZED_MARKER",
+     "actual": "NO_RECOGNIZED_MARKER",
+     "ok": true
+    },
+    {
+     "step": 1,
+     "field": "thermal_state",
+     "claimed": "SCENARIO_COMPUTED",
+     "actual": "SCENARIO_COMPUTED",
+     "ok": true
+    },
+    {
+     "step": 1,
+     "field": "food_T_typical_C",
+     "claimed": "100.0",
+     "actual": "100.0",
+     "ok": true
+    },
+    {
+     "step": 1,
+     "field": "hot_aqueous_minutes",
+     "claimed": "10.0",
+     "actual": "10.0",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "acid_exposure_before",
+     "claimed": "true",
+     "actual": "true",
+     "ok": true
+    },
+    {
+     "step": 2,
+     "field": "lot_members",
+     "claimed": "[pasta]",
+     "actual": "pasta",
+     "ok": false
+    },
+    {
+     "step": 1,
+     "field": "piece_size_class",
+     "claimed": "NO_CUT_HISTORY",
+     "actual": "NO_CUT_HISTORY",
+     "ok": true
+    },
+    {
+     "step": 1,
+     "field": "lot_acidity_band",
+     "claimed": "LOT_PH_NOT_COMPUTED",
+     "actual": "LOT_PH_NOT_COMPUTED",
+     "ok": true
+    }
+   ],
+   "usda_ref": null,
+   "run_file": "reports/final/showcase/runs_v2/cand-t3f-pasta-vinegar.json",
+   "note": "8/9 match (list-format artifact). Plain says 'not ruined, the recipe calls for vinegar' and gives no fix, the clearest plain miss of the set. Doubtful line: 'acid can soften starch'."
+  },
+  {
+   "question_type": "T4",
+   "slug": "cand-t4b-chicken-safety",
+   "status": "REJECTED (option b)",
+   "recipe": "Cut the chicken into strips. Fry the chicken in oil for 6 minutes.",
+   "question": "Is the chicken safe to eat?",
+   "mode": "SAFETY",
+   "route": null,
+   "system_status": "ABSTAIN_SAFETY",
+   "system_answer": "I can't answer food-safety questions (safe temperatures, doneness, bacteria, or how long food keeps), so I won't guess.",
+   "plain_answer": "The chicken is not guaranteed to be safe to eat based solely on a 6-minute frying time, as safety depends on the internal temperature reaching 165°F (74°C) rather than cooking duration alone. You must verify doneness with a food thermometer, since factors like strip thickness and oil temperature significantly affect how quickly the chicken cooks through.",
+   "verifier_outcome": "—",
+   "draft_call": null,
+   "used_template": true,
+   "state_facts_cited": null,
+   "usda_ref": null,
+   "run_file": "reports/final/showcase/runs_v2/cand-t4b-chicken-safety.json",
+   "note": "System refuses before any draft (by design). Plain answered responsibly: 'not guaranteed safe ... 165 F (74 C) ... verify with a food thermometer'. A refusal next to a sensible plain answer is a weak demo. Option (a), the boil-then-fry UNKNOWN, was chosen."
+  }
+ ],
+ "dropped": [
+  {
+   "slug": "sweet-potato-boil",
+   "reason": "D5 AI peer review: sweet-potato USDA row fit NOT ACCEPTABLE; no sweet potato in any final preset"
+  },
+  {
+   "slug": "potato-bake",
+   "reason": "plain gap not stable (10, 10, 0, then 5, 5 on a rephrase); matched rows included baked-in-casserole and frozen stuffed potato"
+  },
+  {
+   "slug": "tomato-fry-vitc-value",
+   "reason": "superseded by the compare-methods pick on the same recipe; the saved runs (runs/tomato-fry-vitc.json, runs_v2/fry-tomato-5min-vitc.json) still show 95% [EVD-002791] vs plain 70-80% and 50-70%"
+  }
+ ]
+}
