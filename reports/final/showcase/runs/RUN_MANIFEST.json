@@ -1,0 +1,92 @@
+{
+ "tomato-boil-vitc.json": {
+  "sha256": "5e28bddd3a4653bb9817ec05dc33c221cc88679e74da0af7fcc1eb2752774e2a",
+  "requested_at_utc": "2026-11-22T10:07:12+00:00",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "repo_commit": "473a3a7"
+ },
+ "tomato-boil-vitc-repeat.json": {
+  "sha256": "3e7f390d7dd684edbac3ad101caae5041ddf94e9c55372f9078ab4340561c6f3",
+  "requested_at_utc": "2026-11-22T10:11:18+00:00",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "repo_commit": "473a3a7"
+ },
+ "sweetpotato-boil-vitc-2.json": {
+  "sha256": "97bf32d48dcd83f243f4dfc2887082b0ba73f45d73e9502b1d1d4a11c48b33dc",
+  "requested_at_utc": "2026-11-22T10:10:11+00:00",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "repo_commit": "473a3a7"
+ },
+ "tomato-fry-vitc.json": {
+  "sha256": "ca52cc4d889524c3034ef1ff53e027e8566c5137a8e1c021a0a6edaf274badd9",
+  "requested_at_utc": "2026-11-22T10:07:23+00:00",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "repo_commit": "473a3a7"
+ },
+ "potato-bake-vitc-2.json": {
+  "sha256": "04d29ca4e4151630b31ac17226771a9aefc073c653b19bc4fe257f1620f4af98",
+  "requested_at_utc": "2026-11-22T10:09:29+00:00",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "repo_commit": "473a3a7"
+ },
+ "sweetpotato-bake-vitc-2.json": {
+  "sha256": "ff118e9179e09cddde735c4c4dabd1a79748680debbd7a126fa1147aa6d899dd",
+  "requested_at_utc": "2026-11-22T10:10:40+00:00",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "repo_commit": "473a3a7"
+ },
+ "tomato-boil-lycopene.json": {
+  "sha256": "f14042b96671f38db42656ac60e80c9fe7f41f005908355744c51a739150096e",
+  "requested_at_utc": "2026-11-22T10:08:35+00:00",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "repo_commit": "473a3a7"
+ },
+ "tomato-grill-vitc.json": {
+  "sha256": "69c0c511339f53fb6684653f97c4624571352727a566f8e7a69cd204297348df",
+  "requested_at_utc": "2026-11-22T10:07:38+00:00",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "repo_commit": "473a3a7"
+ },
+ "tomato-broil-vitc.json": {
+  "sha256": "c60dbb4d73ac7745223a933efa86ba8142881ee15c01887c33277dbfad30b786",
+  "requested_at_utc": "2026-11-22T10:10:59+00:00",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "repo_commit": "473a3a7"
+ },
+ "tomato-stew-vitc.json": {
+  "sha256": "f5f29668902152f84e6b4628984eb6b8b2e40098f35a78d1cf5a51fbd821bfa0",
+  "requested_at_utc": "2026-11-22T10:11:08+00:00",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "repo_commit": "473a3a7"
+ },
+ "sweetpotato-boil-vitc.json": {
+  "sha256": "946760b5c790bc7bc455eba36b58c614a219137ed8e5bc16fffd647c4f48876a",
+  "requested_at_utc": "2026-11-22T10:08:21+00:00",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "repo_commit": "473a3a7"
+ },
+ "sweetpotato-bake-vitc.json": {
+  "sha256": "6c6d76faae2aed5e5a3ec57aec50596ba42e2d13fc38c7a60ae44a0ae17346f4",
+  "requested_at_utc": "2026-11-22T10:08:09+00:00",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "repo_commit": "473a3a7"
+ },
+ "potato-bake-vitc.json": {
+  "sha256": "cf83ecc71e68ea6bd796a451a60aa3c0850e193da640bb9bd3103b229c47de48",
+  "requested_at_utc": "2026-11-22T10:07:50+00:00",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "repo_commit": "473a3a7"
+ },
+ "potato-boilskin-vitc.json": {
+  "sha256": "194094fc30c46fa496ee857557f49566b0d0452d1a339cf2e6f67c663fe19b17",
+  "requested_at_utc": "2026-11-22T10:07:58+00:00",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "repo_commit": "473a3a7"
+ },
+ "sweetpotato-bake-lycopene.json": {
+  "sha256": "599a26143da077d0c073c0ec1eb518f20a25a0505fa3a34c6823ab451d32f86d",
+  "requested_at_utc": "2026-11-22T10:08:52+00:00",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "repo_commit": "473a3a7"
+ }
+}
