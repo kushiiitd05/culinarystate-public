@@ -1,0 +1,1133 @@
+{
+  "totals": {
+    "DIRECT": 30,
+    "NO_ROW": 8,
+    "REJECTED": 2
+  },
+  "cases": [
+    {
+      "id": "vitc-01",
+      "food": "broccoli",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-016809"
+      ],
+      "near": [],
+      "values": [
+        "EVD-016809=85.0%"
+      ],
+      "reasons": {
+        "ax07_ph": "NO_PH_BAND_FOR_THIS_INGREDIENT",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: pH, measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM",
+        "This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for broccoli specifically.",
+        "The reference includes the cooking liquid and does not quantify retention in the solid food alone.",
+        "Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis."
+      ],
+      "scope": "GROUP",
+      "group_label": "stem, flower, fruit, corn and seed vegetables",
+      "answer": "The Bognár group reference for vitamin C retention is 85.0% [EVD-016809]. This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for broccoli specifically. The reference includes the cooking liquid and does not quantify retention in the solid food alone. Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis.",
+      "response_sha256_excluding_timing": "cc1664c1303f3ea325385e4d14090d5740038936ad0d6da7076560e26e4b843c"
+    },
+    {
+      "id": "vitc-02",
+      "food": "broccoli",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-016811"
+      ],
+      "near": [],
+      "values": [
+        "EVD-016811=85.0%"
+      ],
+      "reasons": {
+        "ax07_ph": "NO_PH_BAND_FOR_THIS_INGREDIENT",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: pH, measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM",
+        "This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for broccoli specifically.",
+        "The reference includes the cooking liquid and does not quantify retention in the solid food alone.",
+        "Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis."
+      ],
+      "scope": "GROUP",
+      "group_label": "stem, flower, fruit, corn and seed vegetables",
+      "answer": "The Bognár group reference for vitamin C retention is 85.0% [EVD-016811]. This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for broccoli specifically. The reference includes the cooking liquid and does not quantify retention in the solid food alone. Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis.",
+      "response_sha256_excluding_timing": "2fff6297892074bf9df8bf3c4bd73ee9e4bb69c79f32623a9b6d64cbc55a2fe9"
+    },
+    {
+      "id": "vitc-03",
+      "food": "spinach",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For spinach at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "cebfbaeb0ab9d5f6f24b535454d9a3503787f63bd426b97dd42ecfb3113a9a0f"
+    },
+    {
+      "id": "vitc-04",
+      "food": "cabbage",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-017046"
+      ],
+      "near": [],
+      "values": [
+        "EVD-017046=55.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM",
+        "This value was reported for a group of vegetables (\"leafy vegetables\"), not for cabbage specifically.",
+        "The reference includes the cooking liquid and does not quantify retention in the solid food alone.",
+        "Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis."
+      ],
+      "scope": "GROUP",
+      "group_label": "leafy vegetables",
+      "answer": "The Bognár group reference for vitamin C retention is 55.0% [EVD-017046]. This value was reported for a group of vegetables (\"leafy vegetables\"), not for cabbage specifically. The reference includes the cooking liquid and does not quantify retention in the solid food alone. Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis.",
+      "response_sha256_excluding_timing": "abd56195b9c8541b4d594409caeb3a1a0c5fa04e1536167747c3b4c0b1b3d916"
+    },
+    {
+      "id": "vitc-05",
+      "food": "cauliflower",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-016809"
+      ],
+      "near": [],
+      "values": [
+        "EVD-016809=85.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM",
+        "This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for cauliflower specifically.",
+        "The reference includes the cooking liquid and does not quantify retention in the solid food alone.",
+        "Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis."
+      ],
+      "scope": "GROUP",
+      "group_label": "stem, flower, fruit, corn and seed vegetables",
+      "answer": "The Bognár group reference for vitamin C retention is 85.0% [EVD-016809]. This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for cauliflower specifically. The reference includes the cooking liquid and does not quantify retention in the solid food alone. Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis.",
+      "response_sha256_excluding_timing": "92362ebca75c9313a0937b9c9ea561fb33599c522f6516ab9783bf044be74409"
+    },
+    {
+      "id": "vitc-06",
+      "food": "peas",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 1,
+      "cited": [
+        "EVD-016809"
+      ],
+      "near": [],
+      "values": [
+        "EVD-016809=85.0%"
+      ],
+      "reasons": {
+        "ax07_ph": "NO_PH_BAND_FOR_THIS_INGREDIENT",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: pH, measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM",
+        "This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for peas specifically.",
+        "The reference includes the cooking liquid and does not quantify retention in the solid food alone.",
+        "Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis."
+      ],
+      "scope": "GROUP",
+      "group_label": "stem, flower, fruit, corn and seed vegetables",
+      "answer": "The Bognár group reference for vitamin C retention is 85.0% [EVD-016809]. This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for peas specifically. The reference includes the cooking liquid and does not quantify retention in the solid food alone. Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis.",
+      "response_sha256_excluding_timing": "3b114c1a0656c2de10f45110cfd2cb7802808c6c25c69d690f19b3935fe72ef9"
+    },
+    {
+      "id": "vitc-07",
+      "food": "green beans",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-016809"
+      ],
+      "near": [],
+      "values": [
+        "EVD-016809=85.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM",
+        "This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for green beans specifically.",
+        "The reference includes the cooking liquid and does not quantify retention in the solid food alone.",
+        "Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis."
+      ],
+      "scope": "GROUP",
+      "group_label": "stem, flower, fruit, corn and seed vegetables",
+      "answer": "The Bognár group reference for vitamin C retention is 85.0% [EVD-016809]. This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for green beans specifically. The reference includes the cooking liquid and does not quantify retention in the solid food alone. Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis.",
+      "response_sha256_excluding_timing": "741b14d4e35d406c5301dc663ee42b069e85df717e3939346dd833d07d3a1ba8"
+    },
+    {
+      "id": "vitc-08",
+      "food": "carrot",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-016433"
+      ],
+      "near": [],
+      "values": [
+        "EVD-016433=85.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM",
+        "This value was reported for a group of vegetables (\"root, tuber and bulb vegetables\"), not for carrot specifically.",
+        "The reference includes the cooking liquid and does not quantify retention in the solid food alone.",
+        "Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis."
+      ],
+      "scope": "GROUP",
+      "group_label": "root, tuber and bulb vegetables",
+      "answer": "The Bognár group reference for vitamin C retention is 85.0% [EVD-016433]. This value was reported for a group of vegetables (\"root, tuber and bulb vegetables\"), not for carrot specifically. The reference includes the cooking liquid and does not quantify retention in the solid food alone. Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis.",
+      "response_sha256_excluding_timing": "ffc80fef31b54a267daabbaf2bca8cc34cf62f6956829562728977253fdac1b6"
+    },
+    {
+      "id": "vitc-09",
+      "food": "kale",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax07_ph": "NO_PH_BAND_FOR_THIS_INGREDIENT",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, pH, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For kale at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; ph: NO_PH_BAND_FOR_THIS_INGREDIENT; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "ed6bb362045d46e48756d9162a069e36c8633a20fa7af074170973cfcb26b84f"
+    },
+    {
+      "id": "vitc-10",
+      "food": "pepper",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-016815"
+      ],
+      "near": [],
+      "values": [
+        "EVD-016815=80.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: TARGET_PRESENCE_UNKNOWN, DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM",
+        "This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for pepper specifically.",
+        "The reference includes the cooking liquid and does not quantify retention in the solid food alone.",
+        "Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis."
+      ],
+      "scope": "GROUP",
+      "group_label": "stem, flower, fruit, corn and seed vegetables",
+      "answer": "The Bognár group reference for vitamin C retention is 80.0% [EVD-016815]. This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for pepper specifically. The reference includes the cooking liquid and does not quantify retention in the solid food alone. Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis.",
+      "response_sha256_excluding_timing": "39169160239e4cfb08cb7130d3ade31652b89b501d5f78a2a517f74924624ceb"
+    },
+    {
+      "id": "vitc-11",
+      "food": "pepper",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-016813"
+      ],
+      "near": [],
+      "values": [
+        "EVD-016813=80.0%"
+      ],
+      "reasons": {
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: temperature, measurement method / platform",
+        "FROZEN_ROUTER_REASONS: TARGET_PRESENCE_UNKNOWN, DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM",
+        "This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for pepper specifically.",
+        "The reference covers the edible portion.",
+        "Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis."
+      ],
+      "scope": "GROUP",
+      "group_label": "stem, flower, fruit, corn and seed vegetables",
+      "answer": "The Bognár group reference for vitamin C retention is 80.0% [EVD-016813]. This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for pepper specifically. The reference covers the edible portion. Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis.",
+      "response_sha256_excluding_timing": "a10a0252592003f8604b27d75777b5a4cdd8ac612f22daa70162464fd6f1d9a1"
+    },
+    {
+      "id": "vitc-12",
+      "food": "potato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-002167",
+        "EVD-002193",
+        "EVD-002219",
+        "EVD-002245",
+        "EVD-002271",
+        "EVD-002297"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002167=75.0%",
+        "EVD-002193=80.0%",
+        "EVD-002219=75.0%",
+        "EVD-002245=60.0%",
+        "EVD-002271=25.0%",
+        "EVD-002297=85.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For potato at step 2, the measured vitc value is EVD-002167=75.0%; EVD-002193=80.0%; EVD-002219=75.0%; EVD-002245=60.0%; EVD-002271=25.0%; EVD-002297=85.0% [EVD-002167, EVD-002193, EVD-002219, EVD-002245, EVD-002271, EVD-002297]. This is taken from the cited evidence and nothing is inferred beyond it.",
+      "response_sha256_excluding_timing": "5219f0959998bb6c5f4b99f68a0ab96f171f61cca12e33e064328d62ff20c979"
+    },
+    {
+      "id": "vitc-13",
+      "food": "potato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 1,
+      "cited": [
+        "EVD-002167",
+        "EVD-002193",
+        "EVD-002219",
+        "EVD-002245",
+        "EVD-002271",
+        "EVD-002297"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002167=75.0%",
+        "EVD-002193=80.0%",
+        "EVD-002219=75.0%",
+        "EVD-002245=60.0%",
+        "EVD-002271=25.0%",
+        "EVD-002297=85.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For potato at step 1, the measured vitc value is EVD-002167=75.0%; EVD-002193=80.0%; EVD-002219=75.0%; EVD-002245=60.0%; EVD-002271=25.0%; EVD-002297=85.0% [EVD-002167, EVD-002193, EVD-002219, EVD-002245, EVD-002271, EVD-002297]. This is taken from the cited evidence and nothing is inferred beyond it.",
+      "response_sha256_excluding_timing": "d06784f359259b427c61957e48c911b8bfd6c9f1a0f8942c85e763b47bb96743"
+    },
+    {
+      "id": "vitc-14",
+      "food": "potato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 1,
+      "cited": [
+        "EVD-002115",
+        "EVD-002141",
+        "EVD-002375"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002115=80.0%",
+        "EVD-002141=80.0%",
+        "EVD-002375=80.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For potato at step 1, the measured vitc value is EVD-002115=80.0%; EVD-002141=80.0%; EVD-002375=80.0% [EVD-002115, EVD-002141, EVD-002375]. This is taken from the cited evidence and nothing is inferred beyond it.",
+      "response_sha256_excluding_timing": "1ab3eb5aa7cdb2aaa5846d9b50aedd41bcd1036b46cbb34d6f86ac1cca3005b4"
+    },
+    {
+      "id": "vitc-15",
+      "food": "potato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 1,
+      "cited": [
+        "EVD-002141"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002141=80.0%"
+      ],
+      "reasons": {
+        "ax05_time": "NO_DURATION_STATED",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: time, measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM",
+        "The cited row describes the stated drainage or skin-on preparation at the last heating step."
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For potato at step 1, the measured vitc value is EVD-002141=80.0% [EVD-002141]. This is taken from the cited evidence and nothing is inferred beyond it. The cited row describes the stated drainage or skin-on preparation at the last heating step.",
+      "response_sha256_excluding_timing": "c3cbd4e76fef5ec747dc7d9b5aac860e0df92d1fc8f32e13bc2725dfe0b73f31"
+    },
+    {
+      "id": "vitc-16",
+      "food": "potato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 1,
+      "cited": [
+        "EVD-002349",
+        "EVD-002453"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002349=85.0%",
+        "EVD-002453=80.0%"
+      ],
+      "reasons": {
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: temperature, measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For potato at step 1, the measured vitc value is EVD-002349=85.0%; EVD-002453=80.0% [EVD-002349, EVD-002453]. This is taken from the cited evidence and nothing is inferred beyond it.",
+      "response_sha256_excluding_timing": "412e50814af42829b38a515c689b5198c2e3d3b7a1c7f972ae3d603330e97b4c"
+    },
+    {
+      "id": "vitc-17",
+      "food": "potato",
+      "route": "UNKNOWN",
+      "outcome": "REJECTED",
+      "step": 3,
+      "cited": [],
+      "near": [
+        "EVD-002349",
+        "EVD-002453"
+      ],
+      "values": [],
+      "reasons": {
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: temperature, measurement method / platform",
+        "NEAR_EVIDENCE_MAY_BE_NAMED_BUT_ITS_NUMBER_CANNOT_BE_TRANSFERRED",
+        "FROZEN_ROUTER_REASONS: PRIOR_PROCESS_CONTEXT, DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For potato at step 3, vitc is not known from the evidence available for this context. Reasons: temperature: NO_TEMPERATURE_STATED; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL. A nearby row exists (EVD-002349, EVD-002453) but its number cannot be transferred to this context.",
+      "response_sha256_excluding_timing": "e3f077906f13a2aa75b23f38d470a7fd52702c44bb77ae434386ecd5436114ba"
+    },
+    {
+      "id": "vitc-18",
+      "food": "sweet potato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-002583",
+        "EVD-002609",
+        "EVD-002635",
+        "EVD-002687"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002583=80.0%",
+        "EVD-002609=75.0%",
+        "EVD-002635=75.0%",
+        "EVD-002687=75.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For sweet potato at step 2, the measured vitc value is EVD-002583=80.0%; EVD-002609=75.0%; EVD-002635=75.0%; EVD-002687=75.0% [EVD-002583, EVD-002609, EVD-002635, EVD-002687]. This is taken from the cited evidence and nothing is inferred beyond it.",
+      "response_sha256_excluding_timing": "f147db9c56b583068c9f2b37e1941fb69010b90db2d5bfc4da45ffb6e84bcc56"
+    },
+    {
+      "id": "vitc-19",
+      "food": "sweet potato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-002609"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002609=75.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM",
+        "The cited row describes the stated drainage or skin-on preparation at the last heating step."
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For sweet potato at step 2, the measured vitc value is EVD-002609=75.0% [EVD-002609]. This is taken from the cited evidence and nothing is inferred beyond it. The cited row describes the stated drainage or skin-on preparation at the last heating step.",
+      "response_sha256_excluding_timing": "348cb528941301a2c2f6132abb736a92e842aaadff1b7caa8a37df46875e5156"
+    },
+    {
+      "id": "vitc-20",
+      "food": "sweet potato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 1,
+      "cited": [
+        "EVD-002531",
+        "EVD-002557",
+        "EVD-002661"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002531=80.0%",
+        "EVD-002557=80.0%",
+        "EVD-002661=80.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For sweet potato at step 1, the measured vitc value is EVD-002531=80.0%; EVD-002557=80.0%; EVD-002661=80.0% [EVD-002531, EVD-002557, EVD-002661]. This is taken from the cited evidence and nothing is inferred beyond it.",
+      "response_sha256_excluding_timing": "01d76042c64adb65df68046dc2835b5ec366dd842c1637237f4c182f741110c6"
+    },
+    {
+      "id": "vitc-21",
+      "food": "tomato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-002765"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002765=95.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For tomato at step 2, the measured vitc value is EVD-002765=95.0% [EVD-002765]. This is taken from the cited evidence and nothing is inferred beyond it.",
+      "response_sha256_excluding_timing": "a87a6587e4f536fdbc76496e1275b5ce5115a0f98b683e440941a95575762395"
+    },
+    {
+      "id": "vitc-22",
+      "food": "tomato",
+      "route": "UNKNOWN",
+      "outcome": "REJECTED",
+      "step": 2,
+      "cited": [],
+      "near": [
+        "EVD-002765"
+      ],
+      "values": [],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "NEAR_EVIDENCE_MAY_BE_NAMED_BUT_ITS_NUMBER_CANNOT_BE_TRANSFERRED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For tomato at step 2, vitc is not known from the evidence available for this context. Reasons: measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL. A nearby row exists (EVD-002765) but its number cannot be transferred to this context.",
+      "response_sha256_excluding_timing": "d6bfc7e9af732688a6107bbd200570f2237245fc8b9e61963c0985174e12bc93"
+    },
+    {
+      "id": "vitc-23",
+      "food": "tomato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-002765"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002765=95.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For tomato at step 2, the measured vitc value is EVD-002765=95.0% [EVD-002765]. This is taken from the cited evidence and nothing is inferred beyond it.",
+      "response_sha256_excluding_timing": "15bbad6a76c48009f7c1bbce1e6b986773f6796d1da26d89021a4cd60e7b0863"
+    },
+    {
+      "id": "vitc-24",
+      "food": "tomato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-002791"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002791=95.0%"
+      ],
+      "reasons": {
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: temperature, measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For tomato at step 2, the measured vitc value is EVD-002791=95.0% [EVD-002791]. This is taken from the cited evidence and nothing is inferred beyond it.",
+      "response_sha256_excluding_timing": "1476deedfbad58fac5ecef37bde29206f751c6de8cf6194d9a7fd33c94f6ed88"
+    },
+    {
+      "id": "vitc-25",
+      "food": "tomato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-002791"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002791=95.0%"
+      ],
+      "reasons": {
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: temperature, measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM",
+        "This uses the USDA broiled reference as a proxy for grilling."
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For tomato at step 2, the measured vitc value is EVD-002791=95.0% [EVD-002791]. This is taken from the cited evidence and nothing is inferred beyond it. This uses the USDA broiled reference as a proxy for grilling.",
+      "response_sha256_excluding_timing": "e8f52ae7df56ad68d5299b3bd5d6bb55016805f7671b0b84302a6be873eb2fdc"
+    },
+    {
+      "id": "vitc-26",
+      "food": "tomato",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-002765"
+      ],
+      "near": [],
+      "values": [
+        "EVD-002765=95.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For tomato at step 2, the measured vitc value is EVD-002765=95.0% [EVD-002765]. This is taken from the cited evidence and nothing is inferred beyond it.",
+      "response_sha256_excluding_timing": "6a17edc914928636fac040e658e2906e4339e2c3c468e3013659573ae050c87f"
+    },
+    {
+      "id": "vitc-27",
+      "food": "tomato",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, temperature, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For tomato at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; temperature: NO_TEMPERATURE_STATED; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "f93b67a06f6a7b30d9c7dca7f310171f14f3c2d4ed14f4f6c0834e18676100cb"
+    },
+    {
+      "id": "vitc-28",
+      "food": "tomato",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, temperature, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For tomato at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; temperature: NO_TEMPERATURE_STATED; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "4ad5938634a0aeb0409c663246e102ce3f4e3dd396b68e8c4fd1ec95efe93014"
+    },
+    {
+      "id": "vitc-29",
+      "food": "onion",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-016437"
+      ],
+      "near": [],
+      "values": [
+        "EVD-016437=85.0%"
+      ],
+      "reasons": {
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: temperature, measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM",
+        "This value was reported for a group of vegetables (\"root, tuber and bulb vegetables\"), not for onion specifically.",
+        "The reference covers the edible portion.",
+        "Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis."
+      ],
+      "scope": "GROUP",
+      "group_label": "root, tuber and bulb vegetables",
+      "answer": "The Bognár group reference for vitamin C retention is 85.0% [EVD-016437]. This value was reported for a group of vegetables (\"root, tuber and bulb vegetables\"), not for onion specifically. The reference covers the edible portion. Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis.",
+      "response_sha256_excluding_timing": "06ce569d56b0a6d8ab0dd2361a00e29f47cfc8bf51470db71ad9409926986e0f"
+    },
+    {
+      "id": "vitc-30",
+      "food": "courgette",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-016813"
+      ],
+      "near": [],
+      "values": [
+        "EVD-016813=80.0%"
+      ],
+      "reasons": {
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax07_ph": "NO_PH_BAND_FOR_THIS_INGREDIENT",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: temperature, pH, measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM",
+        "This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for courgette specifically.",
+        "The reference covers the edible portion.",
+        "Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis."
+      ],
+      "scope": "GROUP",
+      "group_label": "stem, flower, fruit, corn and seed vegetables",
+      "answer": "The Bognár group reference for vitamin C retention is 80.0% [EVD-016813]. This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for courgette specifically. The reference covers the edible portion. Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis.",
+      "response_sha256_excluding_timing": "4ef47dee47c1b80ee7d451d3246af3f786f48aec99e2fcf6d00e11f5b9a21cb1"
+    },
+    {
+      "id": "vitc-31",
+      "food": "mushroom",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, temperature, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For mushroom at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; temperature: NO_TEMPERATURE_STATED; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "fa179da013b24d1853852650f87cb385a7f352957055590b32f91ee30a95422a"
+    },
+    {
+      "id": "vitc-32",
+      "food": "asparagus",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-016809"
+      ],
+      "near": [],
+      "values": [
+        "EVD-016809=85.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM",
+        "This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for asparagus specifically.",
+        "The reference includes the cooking liquid and does not quantify retention in the solid food alone.",
+        "Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis."
+      ],
+      "scope": "GROUP",
+      "group_label": "stem, flower, fruit, corn and seed vegetables",
+      "answer": "The Bognár group reference for vitamin C retention is 85.0% [EVD-016809]. This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for asparagus specifically. The reference includes the cooking liquid and does not quantify retention in the solid food alone. Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis.",
+      "response_sha256_excluding_timing": "00908f28b64c78b6f5a0e949e0d81e58017cd1c79df875bfd2ae544fad89ba06"
+    },
+    {
+      "id": "vitc-33",
+      "food": "brussels sprouts",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-016815"
+      ],
+      "near": [],
+      "values": [
+        "EVD-016815=80.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM",
+        "This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for brussels sprouts specifically.",
+        "The reference includes the cooking liquid and does not quantify retention in the solid food alone.",
+        "Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis."
+      ],
+      "scope": "GROUP",
+      "group_label": "stem, flower, fruit, corn and seed vegetables",
+      "answer": "The Bognár group reference for vitamin C retention is 80.0% [EVD-016815]. This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for brussels sprouts specifically. The reference includes the cooking liquid and does not quantify retention in the solid food alone. Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis.",
+      "response_sha256_excluding_timing": "e77066d98fe29b7e75ff130e5191abc83c9a1e4795420f4b8fc5adaab848338e"
+    },
+    {
+      "id": "vitc-34",
+      "food": "corn",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 1,
+      "cited": [
+        "EVD-016809"
+      ],
+      "near": [],
+      "values": [
+        "EVD-016809=85.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM",
+        "This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for corn specifically.",
+        "The reference includes the cooking liquid and does not quantify retention in the solid food alone.",
+        "Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis."
+      ],
+      "scope": "GROUP",
+      "group_label": "stem, flower, fruit, corn and seed vegetables",
+      "answer": "The Bognár group reference for vitamin C retention is 85.0% [EVD-016809]. This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for corn specifically. The reference includes the cooking liquid and does not quantify retention in the solid food alone. Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis.",
+      "response_sha256_excluding_timing": "36ba322c370c3982ee7a7404c8456756216f1348a011bcaa4fd4aa640d045290"
+    },
+    {
+      "id": "vitc-35",
+      "food": "okra",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax07_ph": "NO_PH_BAND_FOR_THIS_INGREDIENT",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, pH, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For okra at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; ph: NO_PH_BAND_FOR_THIS_INGREDIENT; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "b1199343241fdba1aeb7b990a8473bcdcd6ff6591efd19ee6d9a8041ec9a72db"
+    },
+    {
+      "id": "vitc-36",
+      "food": "turnip",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-016433"
+      ],
+      "near": [],
+      "values": [
+        "EVD-016433=85.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM",
+        "This value was reported for a group of vegetables (\"root, tuber and bulb vegetables\"), not for turnip specifically.",
+        "The reference includes the cooking liquid and does not quantify retention in the solid food alone.",
+        "Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis."
+      ],
+      "scope": "GROUP",
+      "group_label": "root, tuber and bulb vegetables",
+      "answer": "The Bognár group reference for vitamin C retention is 85.0% [EVD-016433]. This value was reported for a group of vegetables (\"root, tuber and bulb vegetables\"), not for turnip specifically. The reference includes the cooking liquid and does not quantify retention in the solid food alone. Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis.",
+      "response_sha256_excluding_timing": "e25ba086a93855e6625761fcab76066fed0b686c29a86b5de3faec5a60850ac5"
+    },
+    {
+      "id": "vitc-37",
+      "food": "beet",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 1,
+      "cited": [
+        "EVD-016433"
+      ],
+      "near": [],
+      "values": [
+        "EVD-016433=85.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM",
+        "This value was reported for a group of vegetables (\"root, tuber and bulb vegetables\"), not for beet specifically.",
+        "The reference includes the cooking liquid and does not quantify retention in the solid food alone.",
+        "Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis."
+      ],
+      "scope": "GROUP",
+      "group_label": "root, tuber and bulb vegetables",
+      "answer": "The Bognár group reference for vitamin C retention is 85.0% [EVD-016433]. This value was reported for a group of vegetables (\"root, tuber and bulb vegetables\"), not for beet specifically. The reference includes the cooking liquid and does not quantify retention in the solid food alone. Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis.",
+      "response_sha256_excluding_timing": "074652c89bb49357b8243e5a7f360a11609069381bdb6c3e6c80a55575551e11"
+    },
+    {
+      "id": "vitc-38",
+      "food": "aubergine",
+      "route": "DIRECT",
+      "outcome": "DIRECT",
+      "step": 2,
+      "cited": [
+        "EVD-016815"
+      ],
+      "near": [],
+      "values": [
+        "EVD-016815=80.0%"
+      ],
+      "reasons": {
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM",
+        "This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for aubergine specifically.",
+        "The reference includes the cooking liquid and does not quantify retention in the solid food alone.",
+        "Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis."
+      ],
+      "scope": "GROUP",
+      "group_label": "stem, flower, fruit, corn and seed vegetables",
+      "answer": "The Bognár group reference for vitamin C retention is 80.0% [EVD-016815]. This value was reported for a group of vegetables (\"stem, flower, fruit, corn and seed vegetables\"), not for aubergine specifically. The reference includes the cooking liquid and does not quantify retention in the solid food alone. Bognár reports true retention. USDA TR/AR factors share the percent scale but can use a different basis.",
+      "response_sha256_excluding_timing": "7c3afac9418b6a09ede80bc90a943837002d4723ec0025bfc49c5da038d295f9"
+    },
+    {
+      "id": "vitc-39",
+      "food": "spinach",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, temperature, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For spinach at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; temperature: NO_TEMPERATURE_STATED; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "6f720c54401a270640695cf0061bbbce9b660e7132470b69b37b6802e5e2ab2e"
+    },
+    {
+      "id": "vitc-40",
+      "food": "cabbage",
+      "route": "UNKNOWN",
+      "outcome": "NO_ROW",
+      "step": 2,
+      "cited": [],
+      "near": [],
+      "values": [],
+      "reasons": {
+        "ax01_matrix": "NO_EVIDENCE_ROW",
+        "ax03_process": "NO_EVIDENCE_ROW",
+        "ax04_temperature": "NO_TEMPERATURE_STATED",
+        "ax10_target": "NO_EVIDENCE_ROW",
+        "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+        "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+        "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+      },
+      "caveats": [
+        "STATE_UNKNOWN_ON_AXES: matrix, process, temperature, target, measurement basis, measurement method / platform, source / tier / verification",
+        "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+        "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+      ],
+      "scope": null,
+      "group_label": null,
+      "answer": "For cabbage at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; temperature: NO_TEMPERATURE_STATED; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+      "response_sha256_excluding_timing": "614b76c0d03f87161379d8aca3ddb67cb00ad5eac0d9e0327a46f87e6f3b39c4"
+    }
+  ]
+}
