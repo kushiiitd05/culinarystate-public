@@ -1,0 +1,1010 @@
+{
+ "labels": [
+  "DIAGNOSTIC_ONLY",
+  "NO_GOLD",
+  "LIVE_LLM_OUTPUT_UNVERIFIED_EXCEPT_BY_CLAIM_VERIFIER"
+ ],
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "question": "How much vitamin C remains in the root veg after this recipe?",
+ "mode": "NUTRIENT",
+ "parsed": {
+  "target": "vitc",
+  "question_kind": "RETENTION_NUMERIC",
+  "food": "root veg",
+  "foods": [
+   "root veg"
+  ]
+ },
+ "states": [
+  {
+   "index": 0,
+   "food": "root veg",
+   "step": 2,
+   "action": "slice"
+  },
+  {
+   "index": 1,
+   "food": "root veg",
+   "step": 3,
+   "action": "Boil"
+  }
+ ],
+ "trace": [
+  {
+   "step": 2,
+   "action": "slice",
+   "food": "root veg",
+   "known": {
+    "process": "PROC-000044 slice",
+    "family": "MECHANICAL_CUT",
+    "lot_members": [
+     "root veg"
+    ],
+    "cell_integrity": "CUT",
+    "is_heat_step": false,
+    "heat_steps_so_far": 0,
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "hot_aqueous_minutes": 0.0,
+    "hot_fat_minutes": 0.0
+   },
+   "unknown": {
+    "salt_present": "NO_RECOGNIZED_MARKER",
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lipid_present": "NO_RECOGNIZED_MARKER",
+    "aqueous_present": "NO_RECOGNIZED_MARKER",
+    "contact_phase": "MEDIUM_UNKNOWN",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "medium": "UNKNOWN",
+    "temperature_C": "UNKNOWN",
+    "duration_min": "UNKNOWN",
+    "lid_state": "UNKNOWN",
+    "piece_size_class": "UNKNOWN",
+    "matrix_class": "UNKNOWN",
+    "start_mode": "UNKNOWN",
+    "thermal_state": "NOT_A_HEAT_EVENT",
+    "food_T_typical_C": "NOT_A_HEAT_EVENT",
+    "moisture_cap_C": "NOT_A_HEAT_EVENT",
+    "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+    "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  },
+  {
+   "step": 3,
+   "action": "Boil",
+   "food": "root veg",
+   "known": {
+    "process": "PROC-000019 boil",
+    "family": "WET_HEAT",
+    "lot_members": [
+     "root veg",
+     "water"
+    ],
+    "cell_integrity": "CUT",
+    "is_heat_step": true,
+    "heat_steps_so_far": 1,
+    "aqueous_present": true,
+    "contact_phase": "AQUEOUS",
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "medium": "WATER",
+    "temperature_C": "100",
+    "duration_min": "12",
+    "lid_state": "COVERED",
+    "piece_size_class": "SLICED",
+    "hot_aqueous_minutes": 12.0,
+    "hot_fat_minutes": 0.0,
+    "thermal_state": "SCENARIO_COMPUTED",
+    "food_T_typical_C": 100.0,
+    "moisture_cap_C": 100.0,
+    "thermal_dose_typical_min": 10.807,
+    "cumulative_thermal_dose_min": 10.807,
+    "oxygen_exposure_proxy": "LIMITED_LID"
+   },
+   "unknown": {
+    "salt_present": "NO_RECOGNIZED_MARKER",
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lipid_present": "NO_RECOGNIZED_MARKER",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "matrix_class": "NO_FOOD_GROUP",
+    "start_mode": "NO_START_CUE"
+   }
+  }
+ ],
+ "coverage": [
+  {
+   "step": 2,
+   "action": "slice",
+   "food": "root veg",
+   "counts": {
+    "FILLED": 10,
+    "NOT_APPLICABLE": 5,
+    "UNKNOWN": 14
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000044 slice",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "MECHANICAL_CUT",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "root veg"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "CUT",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": false,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 0,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "MEDIUM_UNKNOWN"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_HEATED_YET"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  },
+  {
+   "step": 3,
+   "action": "Boil",
+   "food": "root veg",
+   "counts": {
+    "FILLED": 23,
+    "NOT_APPLICABLE": 0,
+    "UNKNOWN": 6
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000019 boil",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "WET_HEAT",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "root veg",
+      "water"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "CUT",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": true,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 1,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "MARKER_TABLE_V2:ING-000109; USDA_SR_LEGACY_2018_04:fdc:173647:water_g_per_100g=99.9; PHYSICS_V06_L1:WATER"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "FILLED",
+     "value": "AQUEOUS",
+     "source": "CONTEXT_AXES_V12"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "WATER",
+     "source": "PROCESS_DEFINITION"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "100",
+     "source": "PHYSICAL_DEFINITION"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "12",
+     "source": "TEXT_STATED"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "COVERED",
+     "source": "CUE"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "SLICED",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_FOOD_GROUP"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_START_CUE"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 12.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": "SCENARIO_COMPUTED",
+     "source": "PHYSICS_V06_L2"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 100.0,
+     "source": "SCENARIO_DEFAULT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 100.0,
+     "source": "SCENARIO_DEFAULT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 10.807,
+     "source": "SCENARIO_DEFAULT"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 10.807,
+     "source": "SUM_SCENARIO"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": "LIMITED_LID",
+     "source": "LID_STATE_PROXY"
+    }
+   ]
+  }
+ ],
+ "context": null,
+ "evidence": [
+  {
+   "id": "EVD-003285",
+   "role": "applied",
+   "source_family_id": "USDA-RETN-R6",
+   "source_id": "SRC-000001",
+   "matrix": {
+    "food_group": "Vegetables and Vegetable Products",
+    "form": null,
+    "ingredient_id": "ING-001416",
+    "initial_state": null,
+    "raw_name": "VEG,ROOTS"
+   },
+   "process": {
+    "condition_id": "COND-000127",
+    "medium": "water",
+    "modifiers": {
+     "cooking_water": "LITTLE_DRAINED"
+    },
+    "process_id": "PROC-000019",
+    "raw_name": "VEG,ROOTS,ETC,BLD,DRAIND,LITTLE WTR",
+    "step_process_ids": [
+     "PROC-000019",
+     "PROC-000078"
+    ],
+    "steps": [
+     "boil",
+     "drain"
+    ]
+   },
+   "target": {
+    "basis": "RETENTION_TR_OR_AR",
+    "raw_name": "Vitamin C, total ascorbic acid",
+    "state_variable_id": "SVAR-000009"
+   },
+   "tier": "E3",
+   "design": "DATABASE_AGGREGATE"
+  },
+  {
+   "id": "EVD-003311",
+   "role": "applied",
+   "source_family_id": "USDA-RETN-R6",
+   "source_id": "SRC-000001",
+   "matrix": {
+    "food_group": "Vegetables and Vegetable Products",
+    "form": null,
+    "ingredient_id": "ING-001416",
+    "initial_state": null,
+    "raw_name": "VEG,ROOTS"
+   },
+   "process": {
+    "condition_id": "COND-000128",
+    "medium": "water",
+    "modifiers": {
+     "cooking_water": "COVER_DRAINED"
+    },
+    "process_id": "PROC-000019",
+    "raw_name": "VEG,ROOTS,ETC,BLD,DRAIND,WTR COVER",
+    "step_process_ids": [
+     "PROC-000019",
+     "PROC-000078"
+    ],
+    "steps": [
+     "boil",
+     "drain"
+    ]
+   },
+   "target": {
+    "basis": "RETENTION_TR_OR_AR",
+    "raw_name": "Vitamin C, total ascorbic acid",
+    "state_variable_id": "SVAR-000009"
+   },
+   "tier": "E3",
+   "design": "DATABASE_AGGREGATE"
+  },
+  {
+   "id": "EVD-003337",
+   "role": "applied",
+   "source_family_id": "USDA-RETN-R6",
+   "source_id": "SRC-000001",
+   "matrix": {
+    "food_group": "Vegetables and Vegetable Products",
+    "form": null,
+    "ingredient_id": "ING-001416",
+    "initial_state": null,
+    "raw_name": "VEG,ROOTS"
+   },
+   "process": {
+    "condition_id": "COND-000129",
+    "medium": "water",
+    "modifiers": {
+     "cooking_water": "CONSUMED"
+    },
+    "process_id": "PROC-000019",
+    "raw_name": "VEG,ROOTS,ETC,BOILED,WATER USED",
+    "step_process_ids": [
+     "PROC-000019"
+    ],
+    "steps": [
+     "boil"
+    ]
+   },
+   "target": {
+    "basis": "RETENTION_TR_OR_AR",
+    "raw_name": "Vitamin C, total ascorbic acid",
+    "state_variable_id": "SVAR-000009"
+   },
+   "tier": "E3",
+   "design": "DATABASE_AGGREGATE"
+  }
+ ],
+ "similar": {
+  "search": {
+   "query_foods": [
+    "root veg"
+   ],
+   "query_processes": [
+    "boil"
+   ],
+   "counts": {
+    "A1_BBC_GOOD_FOOD": 109,
+    "FOODCOM": 550,
+    "GUTENBERG_SEGMENT": 63,
+    "WIKIBOOKS": 1
+   },
+   "shown": [
+    {
+     "id": "WIKIBOOKS:136669",
+     "family": "WIKIBOOKS",
+     "title": "Tekka (Japanese Root Vegetables in Miso)",
+     "score": 0.27,
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Tekka_(Japanese_Root_Vegetables_in_Miso)",
+     "licence": "CC BY-SA (Wikibooks Cookbook)",
+     "steps_available": true
+    },
+    {
+     "id": "WIKIBOOKS:446431",
+     "family": "WIKIBOOKS",
+     "title": "Boiled Cocoyam",
+     "score": 0.183,
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Boiled_Cocoyam",
+     "licence": "CC BY-SA (Wikibooks Cookbook)",
+     "steps_available": true
+    },
+    {
+     "id": "REC-088178",
+     "family": "GUTENBERG_SEGMENT",
+     "title": "To Root Oleanders",
+     "score": 0.627,
+     "url": null,
+     "licence": "Public domain (Project Gutenberg)",
+     "steps_available": false
+    },
+    {
+     "id": "REC-082215",
+     "family": "GUTENBERG_SEGMENT",
+     "title": "To Boil Beet Root",
+     "score": 0.558,
+     "url": null,
+     "licence": "Public domain (Project Gutenberg)",
+     "steps_available": false
+    }
+   ],
+   "searched": 612903,
+   "min_score": 0.25,
+   "reference_id": "WIKIBOOKS:136669",
+   "reference_candidates": [
+    "WIKIBOOKS:136669",
+    "WIKIBOOKS:446431",
+    "WIKIBOOKS:448456",
+    "WIKIBOOKS:457332",
+    "WIKIBOOKS:123460"
+   ]
+  },
+  "reference": {
+   "id": "WIKIBOOKS:446431",
+   "title": "Boiled Cocoyam",
+   "url": "https://en.wikibooks.org/wiki/Cookbook:Boiled_Cocoyam",
+   "licence": "CC BY-SA (Wikibooks Cookbook)",
+   "heat_steps": [
+    {
+     "step": 12,
+     "action": "stew",
+     "food": "egg",
+     "process": "PROC-000025 stew",
+     "family": "WET_HEAT",
+     "medium": "LIQUID",
+     "duration_min": null,
+     "temperature_C": null,
+     "lid_state": null,
+     "food_T_typical_C": 90.0,
+     "thermal_dose_typical_min": null
+    },
+    {
+     "step": 13,
+     "action": "fried",
+     "food": "pepper",
+     "process": "PROC-000009 fry",
+     "family": "FAT_HEAT",
+     "medium": "PAN_CONTACT_OIL",
+     "duration_min": null,
+     "temperature_C": null,
+     "lid_state": null,
+     "food_T_typical_C": 100.0,
+     "thermal_dose_typical_min": null
+    }
+   ],
+   "same_process": true
+  }
+ },
+ "pipeline": [
+  {
+   "id": "parse",
+   "label": "Read recipe",
+   "status": "done",
+   "detail": "2 steps recognised",
+   "ms": 29
+  },
+  {
+   "id": "state",
+   "label": "Build state",
+   "status": "done",
+   "detail": "2 food states · foods: root veg",
+   "ms": null
+  },
+  {
+   "id": "simulate",
+   "label": "Physics simulation",
+   "status": "done",
+   "detail": "Boil (step 3, root veg): food 100 °C simulated, thermal dose 10.807 min simulated, 12 min stated, lid COVERED",
+   "ms": null
+  },
+  {
+   "id": "evidence",
+   "label": "Evidence lookup",
+   "status": "done",
+   "detail": "route DIRECT · 3 applied, 0 near · claim packet built",
+   "ms": null
+  },
+  {
+   "id": "similar",
+   "label": "Similar recipes",
+   "status": "done",
+   "detail": "723 similar of 612,903 recipes · reference: “Boiled Cocoyam” (Wikibooks, same process)",
+   "ms": 561
+  },
+  {
+   "id": "model",
+   "label": "Ask model",
+   "status": "error",
+   "detail": "RuntimeError: EMPTY_CONTENT (model returned reasoning only)",
+   "ms": 21264
+  },
+  {
+   "id": "verify",
+   "label": "Verify",
+   "status": "pending",
+   "detail": "waiting",
+   "ms": null
+  }
+ ],
+ "system": {
+  "status": "PACKET",
+  "route": "DIRECT",
+  "packet": {
+   "food": "root veg",
+   "step": 3,
+   "action": "Boil",
+   "target": "vitc",
+   "question_kind": "RETENTION_NUMERIC",
+   "route": "DIRECT",
+   "allowed_claims": [
+    "NUMERIC_FROM_CITED_EVIDENCE",
+    "QUALITATIVE_DIRECTION",
+    "ABSTAIN"
+   ],
+   "required_caveats": [
+    "STATE_UNKNOWN_ON_AXES: pH, measurement method / platform",
+    "FROZEN_ROUTER_REASONS: TARGET_PRESENCE_UNKNOWN, DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED"
+   ],
+   "forbidden_claims": [
+    "NUMERIC_TRANSFER_FROM_NEAR_EVIDENCE",
+    "TREAT_UNKNOWN_AS_ZERO",
+    "UPGRADE_ROUTE_OR_COMPATIBILITY",
+    "ANY_NUMBER_WITHOUT_AN_EVIDENCE_ID"
+   ],
+   "evidence_ids": [
+    "EVD-003285",
+    "EVD-003311",
+    "EVD-003337"
+   ],
+   "evidence_values": [
+    "EVD-003285=70.0%",
+    "EVD-003311=65.0%",
+    "EVD-003337=75.0%"
+   ],
+   "near_evidence_ids": [],
+   "compatibility": {
+    "ax01_matrix": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "matrix (food id / species / food group / part / cultivar)",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax02_state_form_cut": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "state / form / cut (prior state; raw vs processed)",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax03_process": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "process",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax04_temperature": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "temperature (value + location: setpoint/medium/surface/core)",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax05_time": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "time",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax06_medium_heat-transfer_mode": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "medium / heat-transfer mode",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax07_ph": {
+     "axis": "pH",
+     "owner_step": "36A.3 (FDA/CFSAN 2003 via EXACT crosswalk; human verification still owed)",
+     "hard_exclusion": false,
+     "status": "UNKNOWN",
+     "reason": "NO_PH_BAND_FOR_THIS_INGREDIENT"
+    },
+    "ax10_target": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "target (SVAR canonical; equivalence status)",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax11_measurement_basis": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "measurement basis (fresh/dry weight; per raw/per cooked; %TR vs %AR; yield-corrected apparent retention)",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax12_measurement_method_platform": {
+     "status": "UNKNOWN",
+     "reason": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+     "axis": "measurement method / platform",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax13_source_tier_verification": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "source / tier / verification (reported for D1, not a match)",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    }
+   },
+   "selected_axes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12,
+    13
+   ],
+   "max_allowed_precision": 1,
+   "unknown_reasons": {
+    "ax07_ph": "NO_PH_BAND_FOR_THIS_INGREDIENT",
+    "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+   }
+  },
+  "state_index": 1,
+  "draft": null,
+  "draft_check": null,
+  "final": "For root veg at step 3, the measured vitc value is EVD-003285=70.0%; EVD-003311=65.0%; EVD-003337=75.0% [EVD-003285, EVD-003311, EVD-003337]. This is taken from the cited evidence and nothing is inferred beyond it.",
+  "used_template": true,
+  "draft_call": {
+   "status": "LLM_ERROR",
+   "reason": "RuntimeError: EMPTY_CONTENT (model returned reasoning only)",
+   "ms": 21264
+  }
+ },
+ "plain": {
+  "status": "OK",
+  "text": "Boiling root vegetables for 12 minutes typically destroys **50–70% of their vitamin C** through heat degradation and leaching into the cooking water. Using a lid and minimal water reduces losses somewhat, but unless you consume the cooking liquid, most of the vitamin C is lost.",
+  "ms": 13020,
+  "check": {
+   "ok": false,
+   "codes": [
+    "NUMBER_NOT_IN_EVIDENCE",
+    "NUMBER_WITHOUT_EVIDENCE_ID"
+   ],
+   "violations": [
+    {
+     "code": "NUMBER_NOT_IN_EVIDENCE",
+     "detail": "50 is not a value in ['65.0', '70.0', '75.0']"
+    },
+    {
+     "code": "NUMBER_WITHOUT_EVIDENCE_ID",
+     "detail": "50 is stated without an evidence id"
+    },
+    {
+     "code": "NUMBER_WITHOUT_EVIDENCE_ID",
+     "detail": "70 is stated without an evidence id"
+    }
+   ]
+  },
+  "claimed_numbers": [
+   {
+    "number": "50",
+    "matches_packet_evidence_value": false
+   },
+   {
+    "number": "70",
+    "matches_packet_evidence_value": true
+   }
+  ]
+ },
+ "licence_hits": [],
+ "timing_ms": {
+  "pipeline": 29,
+  "similar": 561,
+  "total": 21858
+ },
+ "_run": {
+  "slug": "rootveg-boil-lid-vitc",
+  "recipe_text": "Peel and slice the root veg. Boil the root veg in a little water with the lid on for 12 minutes.",
+  "question": "How much vitamin C remains in the root veg after this recipe?",
+  "requested_at_utc": "2026-11-23T04:50:29+00:00",
+  "repo_commit": "9b06202",
+  "endpoint": "POST 127.0.0.1:8770/api/live",
+  "self_written": true
+ }
+}
