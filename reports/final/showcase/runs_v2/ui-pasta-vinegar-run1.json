@@ -1,0 +1,1077 @@
+{
+ "labels": [
+  "DIAGNOSTIC_ONLY",
+  "NO_GOLD",
+  "LIVE_LLM_OUTPUT_UNVERIFIED_EXCEPT_BY_CLAIM_VERIFIER"
+ ],
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "question": "I boiled the pasta with vinegar by mistake. Is it ruined, and what should I do now?",
+ "mode": "ADVICE",
+ "parsed": {
+  "target": null,
+  "question_kind": "RETENTION_NUMERIC",
+  "food": "pasta",
+  "foods": [
+   "pasta"
+  ]
+ },
+ "states": [
+  {
+   "index": 0,
+   "food": "pasta",
+   "step": 1,
+   "action": "Boil"
+  },
+  {
+   "index": 1,
+   "food": "pasta",
+   "step": 2,
+   "action": "Drain"
+  }
+ ],
+ "trace": [
+  {
+   "step": 1,
+   "action": "Boil",
+   "food": "pasta",
+   "known": {
+    "process": "PROC-000019 boil",
+    "family": "WET_HEAT",
+    "lot_members": [
+     "pasta",
+     "vinegar",
+     "water"
+    ],
+    "cell_integrity": "NO_CUT_RECORDED",
+    "is_heat_step": true,
+    "heat_steps_so_far": 1,
+    "acid_present": true,
+    "aqueous_present": true,
+    "contact_phase": "AQUEOUS",
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "medium": "WATER",
+    "temperature_C": "100",
+    "duration_min": "10",
+    "lid_state": "UNCOVERED",
+    "hot_aqueous_minutes": 10,
+    "hot_fat_minutes": 0,
+    "thermal_state": "SCENARIO_COMPUTED",
+    "food_T_typical_C": 100,
+    "moisture_cap_C": 100,
+    "oxygen_exposure_proxy": "OPEN"
+   },
+   "unknown": {
+    "salt_present": "NO_RECOGNIZED_MARKER",
+    "lipid_present": "NO_RECOGNIZED_MARKER",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "piece_size_class": "NO_CUT_HISTORY",
+    "matrix_class": "MULTIPLE_FOOD_GROUPS",
+    "start_mode": "NO_START_CUE",
+    "thermal_dose_typical_min": "DOSE_NOT_COMPUTED",
+    "cumulative_thermal_dose_min": "DOSE_NOT_COMPUTED"
+   }
+  },
+  {
+   "step": 2,
+   "action": "Drain",
+   "food": "pasta",
+   "known": {
+    "process": "PROC-000078 drain",
+    "family": "SEPARATION",
+    "lot_members": [
+     "pasta"
+    ],
+    "cell_integrity": "NO_CUT_RECORDED",
+    "is_heat_step": false,
+    "heat_steps_so_far": 1,
+    "salt_exposure_before": false,
+    "acid_exposure_before": true,
+    "hot_aqueous_minutes": 10,
+    "hot_fat_minutes": 0
+   },
+   "unknown": {
+    "salt_present": "NO_RECOGNIZED_MARKER",
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lipid_present": "NO_RECOGNIZED_MARKER",
+    "aqueous_present": "NO_RECOGNIZED_MARKER",
+    "contact_phase": "MEDIUM_UNKNOWN",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "medium": "UNKNOWN",
+    "temperature_C": "UNKNOWN",
+    "duration_min": "UNKNOWN",
+    "lid_state": "UNKNOWN",
+    "piece_size_class": "UNKNOWN",
+    "matrix_class": "UNKNOWN",
+    "start_mode": "UNKNOWN",
+    "thermal_state": "NOT_A_HEAT_EVENT",
+    "food_T_typical_C": "NOT_A_HEAT_EVENT",
+    "moisture_cap_C": "NOT_A_HEAT_EVENT",
+    "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+    "cumulative_thermal_dose_min": "DOSE_NOT_COMPUTED",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  }
+ ],
+ "coverage": [
+  {
+   "step": 1,
+   "action": "Boil",
+   "food": "pasta",
+   "counts": {
+    "FILLED": 21,
+    "NOT_APPLICABLE": 0,
+    "UNKNOWN": 8
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000019 boil",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "WET_HEAT",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "pasta",
+      "vinegar",
+      "water"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "NO_CUT_RECORDED",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": true,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 1,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "MARKER_TABLE_V2:ING-000556"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "MARKER_TABLE_V2:ING-000109; USDA_SR_LEGACY_2018_04:fdc:172237:water_g_per_100g=94.78; USDA_SR_LEGACY_2018_04:fdc:173647:water_g_per_100g=99.9; PHYSICS_V06_L1:WATER"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "FILLED",
+     "value": "AQUEOUS",
+     "source": "CONTEXT_AXES_V12"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "WATER",
+     "source": "PROCESS_DEFINITION"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "100",
+     "source": "PHYSICAL_DEFINITION"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "10",
+     "source": "TEXT_STATED"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "UNCOVERED",
+     "source": "CUE"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_CUT_HISTORY"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "MULTIPLE_FOOD_GROUPS"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_START_CUE"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 10,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": "SCENARIO_COMPUTED",
+     "source": "PHYSICS_V06_L2"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 100,
+     "source": "SCENARIO_DEFAULT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 100,
+     "source": "SCENARIO_DEFAULT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "DOSE_NOT_COMPUTED"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "DOSE_NOT_COMPUTED"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": "OPEN",
+     "source": "LID_STATE_PROXY"
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "action": "Drain",
+   "food": "pasta",
+   "counts": {
+    "FILLED": 10,
+    "NOT_APPLICABLE": 4,
+    "UNKNOWN": 15
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000078 drain",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "SEPARATION",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "pasta"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "NO_CUT_RECORDED",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": false,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 1,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "MEDIUM_UNKNOWN"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 10,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "DOSE_NOT_COMPUTED"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  }
+ ],
+ "context": {
+  "where_you_are": {
+   "food": "pasta",
+   "current_step": 2,
+   "action": "Drain",
+   "total_steps": 2,
+   "hot_aqueous_minutes_so_far": 10,
+   "hot_fat_minutes_so_far": 0
+  },
+  "state_trace": [
+   {
+    "step": 1,
+    "action": "Boil",
+    "food": "pasta",
+    "known": {
+     "process": "PROC-000019 boil",
+     "family": "WET_HEAT",
+     "lot_members": [
+      "pasta",
+      "vinegar",
+      "water"
+     ],
+     "cell_integrity": "NO_CUT_RECORDED",
+     "is_heat_step": true,
+     "heat_steps_so_far": 1,
+     "acid_present": true,
+     "aqueous_present": true,
+     "contact_phase": "AQUEOUS",
+     "salt_exposure_before": false,
+     "acid_exposure_before": false,
+     "medium": "WATER",
+     "temperature_C": "100",
+     "duration_min": "10",
+     "lid_state": "UNCOVERED",
+     "hot_aqueous_minutes": 10,
+     "hot_fat_minutes": 0,
+     "thermal_state": "SCENARIO_COMPUTED",
+     "food_T_typical_C": 100,
+     "moisture_cap_C": 100,
+     "oxygen_exposure_proxy": "OPEN"
+    },
+    "unknown": {
+     "salt_present": "NO_RECOGNIZED_MARKER",
+     "lipid_present": "NO_RECOGNIZED_MARKER",
+     "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+     "piece_size_class": "NO_CUT_HISTORY",
+     "matrix_class": "MULTIPLE_FOOD_GROUPS",
+     "start_mode": "NO_START_CUE",
+     "thermal_dose_typical_min": "DOSE_NOT_COMPUTED",
+     "cumulative_thermal_dose_min": "DOSE_NOT_COMPUTED"
+    }
+   },
+   {
+    "step": 2,
+    "action": "Drain",
+    "food": "pasta",
+    "known": {
+     "process": "PROC-000078 drain",
+     "family": "SEPARATION",
+     "lot_members": [
+      "pasta"
+     ],
+     "cell_integrity": "NO_CUT_RECORDED",
+     "is_heat_step": false,
+     "heat_steps_so_far": 1,
+     "salt_exposure_before": false,
+     "acid_exposure_before": true,
+     "hot_aqueous_minutes": 10,
+     "hot_fat_minutes": 0
+    },
+    "unknown": {
+     "salt_present": "NO_RECOGNIZED_MARKER",
+     "acid_present": "NO_RECOGNIZED_MARKER",
+     "lipid_present": "NO_RECOGNIZED_MARKER",
+     "aqueous_present": "NO_RECOGNIZED_MARKER",
+     "contact_phase": "MEDIUM_UNKNOWN",
+     "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+     "medium": "UNKNOWN",
+     "temperature_C": "UNKNOWN",
+     "duration_min": "UNKNOWN",
+     "lid_state": "UNKNOWN",
+     "piece_size_class": "UNKNOWN",
+     "matrix_class": "UNKNOWN",
+     "start_mode": "UNKNOWN",
+     "thermal_state": "NOT_A_HEAT_EVENT",
+     "food_T_typical_C": "NOT_A_HEAT_EVENT",
+     "moisture_cap_C": "NOT_A_HEAT_EVENT",
+     "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+     "cumulative_thermal_dose_min": "DOSE_NOT_COMPUTED",
+     "oxygen_exposure_proxy": "NO_LID_CUE"
+    }
+   }
+  ],
+  "changes": [
+   {
+    "from_step": 1,
+    "to_step": 2,
+    "changes": [
+     {
+      "field": "family",
+      "kind": "CHANGED",
+      "before": "WET_HEAT",
+      "after": "SEPARATION"
+     },
+     {
+      "field": "is_heat_step",
+      "kind": "CHANGED",
+      "before": true,
+      "after": false
+     },
+     {
+      "field": "lot_members",
+      "kind": "CHANGED",
+      "before": [
+       "pasta",
+       "vinegar",
+       "water"
+      ],
+      "after": [
+       "pasta"
+      ]
+     },
+     {
+      "field": "process",
+      "kind": "CHANGED",
+      "before": "PROC-000019 boil",
+      "after": "PROC-000078 drain"
+     },
+     {
+      "field": "acid_exposure_before",
+      "kind": "CHANGED",
+      "before": false,
+      "after": true
+     },
+     {
+      "field": "acid_present",
+      "kind": "CHANGED",
+      "before": true,
+      "after": "NO_RECOGNIZED_MARKER"
+     },
+     {
+      "field": "aqueous_present",
+      "kind": "CHANGED",
+      "before": true,
+      "after": "NO_RECOGNIZED_MARKER"
+     },
+     {
+      "field": "contact_phase",
+      "kind": "BECAME_UNKNOWN",
+      "before": "AQUEOUS",
+      "after": null
+     },
+     {
+      "field": "duration_min",
+      "kind": "BECAME_UNKNOWN",
+      "before": "10",
+      "after": null
+     },
+     {
+      "field": "food_T_typical_C",
+      "kind": "BECAME_UNKNOWN",
+      "before": 100,
+      "after": null
+     },
+     {
+      "field": "lid_state",
+      "kind": "BECAME_UNKNOWN",
+      "before": "UNCOVERED",
+      "after": null
+     },
+     {
+      "field": "matrix_class",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "medium",
+      "kind": "BECAME_UNKNOWN",
+      "before": "WATER",
+      "after": null
+     },
+     {
+      "field": "moisture_cap_C",
+      "kind": "BECAME_UNKNOWN",
+      "before": 100,
+      "after": null
+     },
+     {
+      "field": "oxygen_exposure_proxy",
+      "kind": "BECAME_UNKNOWN",
+      "before": "OPEN",
+      "after": null
+     },
+     {
+      "field": "piece_size_class",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "start_mode",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "temperature_C",
+      "kind": "BECAME_UNKNOWN",
+      "before": "100",
+      "after": null
+     },
+     {
+      "field": "thermal_dose_typical_min",
+      "kind": "CHANGED",
+      "before": null,
+      "after": null
+     },
+     {
+      "field": "thermal_state",
+      "kind": "BECAME_UNKNOWN",
+      "before": "SCENARIO_COMPUTED",
+      "after": null
+     }
+    ]
+   }
+  ],
+  "evidence_match_current_step": {
+   "vitc": {
+    "route": "UNKNOWN",
+    "route_basis": "COMPOSITION_NO_STATED_DIFFERENCE",
+    "axis_match": {
+     "salt": "NO_STATED_DIFFERENCE",
+     "acid": "NO_STATED_DIFFERENCE",
+     "lipid": "NO_STATED_DIFFERENCE"
+    },
+    "evidence_found": []
+   },
+   "lycopene": {
+    "route": "UNKNOWN",
+    "route_basis": "COMPOSITION_NO_STATED_DIFFERENCE",
+    "axis_match": {
+     "salt": "NO_STATED_DIFFERENCE",
+     "acid": "NO_STATED_DIFFERENCE",
+     "lipid": "NO_STATED_DIFFERENCE"
+    },
+    "evidence_found": []
+   }
+  },
+  "similar_public_recipe_reference": {
+   "note": "A DIFFERENT recipe (public, Wikibooks) found by similarity search; its conditions are typical values for comparison, not facts about this kitchen.",
+   "title": "Fried Pasta",
+   "licence": "CC BY-SA (Wikibooks Cookbook)",
+   "heat_steps": [
+    {
+     "step": 1,
+     "action": "Boil",
+     "food": "pasta",
+     "process": "PROC-000019 boil",
+     "family": "WET_HEAT",
+     "medium": "WATER",
+     "duration_min": null,
+     "temperature_C": "100",
+     "lid_state": null,
+     "food_T_typical_C": 100,
+     "thermal_dose_typical_min": null
+    },
+    {
+     "step": 4,
+     "action": "Cook",
+     "food": "garlic",
+     "process": "PROC-000031 cook",
+     "family": "HEAT_GENERAL",
+     "medium": null,
+     "duration_min": null,
+     "temperature_C": null,
+     "lid_state": null,
+     "food_T_typical_C": null,
+     "thermal_dose_typical_min": null
+    },
+    {
+     "step": 6,
+     "action": "Cook",
+     "food": "garlic",
+     "process": "PROC-000031 cook",
+     "family": "HEAT_GENERAL",
+     "medium": null,
+     "duration_min": null,
+     "temperature_C": null,
+     "lid_state": null,
+     "food_T_typical_C": null,
+     "thermal_dose_typical_min": null
+    }
+   ]
+  },
+  "similar_recipes_found_in_corpus": 8275
+ },
+ "evidence": [],
+ "similar": {
+  "search": {
+   "query_foods": [
+    "pasta"
+   ],
+   "query_processes": [
+    "boil"
+   ],
+   "counts": {
+    "A1_BBC_GOOD_FOOD": 224,
+    "FOODCOM": 8022,
+    "GUTENBERG_SEGMENT": 6,
+    "WIKIBOOKS": 23
+   },
+   "shown": [
+    {
+     "id": "WIKIBOOKS:376722",
+     "family": "WIKIBOOKS",
+     "title": "Fried Pasta",
+     "score": 0.393,
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Fried_Pasta",
+     "licence": "CC BY-SA (Wikibooks Cookbook)",
+     "steps_available": true
+    },
+    {
+     "id": "WIKIBOOKS:443382",
+     "family": "WIKIBOOKS",
+     "title": "Pasta with Vegetables",
+     "score": 0.327,
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Pasta_with_Vegetables",
+     "licence": "CC BY-SA (Wikibooks Cookbook)",
+     "steps_available": true
+    }
+   ],
+   "searched": 612903,
+   "min_score": 0.25,
+   "reference_id": "WIKIBOOKS:376722",
+   "reference_candidates": [
+    "WIKIBOOKS:376722",
+    "WIKIBOOKS:443382",
+    "WIKIBOOKS:127011",
+    "WIKIBOOKS:123728",
+    "WIKIBOOKS:33066"
+   ]
+  },
+  "reference": {
+   "id": "WIKIBOOKS:376722",
+   "title": "Fried Pasta",
+   "url": "https://en.wikibooks.org/wiki/Cookbook:Fried_Pasta",
+   "licence": "CC BY-SA (Wikibooks Cookbook)",
+   "heat_steps": [
+    {
+     "step": 1,
+     "action": "Boil",
+     "food": "pasta",
+     "process": "PROC-000019 boil",
+     "family": "WET_HEAT",
+     "medium": "WATER",
+     "duration_min": null,
+     "temperature_C": "100",
+     "lid_state": null,
+     "food_T_typical_C": 100,
+     "thermal_dose_typical_min": null
+    },
+    {
+     "step": 4,
+     "action": "Cook",
+     "food": "garlic",
+     "process": "PROC-000031 cook",
+     "family": "HEAT_GENERAL",
+     "medium": null,
+     "duration_min": null,
+     "temperature_C": null,
+     "lid_state": null,
+     "food_T_typical_C": null,
+     "thermal_dose_typical_min": null
+    },
+    {
+     "step": 6,
+     "action": "Cook",
+     "food": "garlic",
+     "process": "PROC-000031 cook",
+     "family": "HEAT_GENERAL",
+     "medium": null,
+     "duration_min": null,
+     "temperature_C": null,
+     "lid_state": null,
+     "food_T_typical_C": null,
+     "thermal_dose_typical_min": null
+    }
+   ],
+   "same_process": true
+  }
+ },
+ "pipeline": [
+  {
+   "id": "parse",
+   "label": "Read recipe",
+   "status": "done",
+   "detail": "2 steps recognised",
+   "ms": 7
+  },
+  {
+   "id": "state",
+   "label": "Build state",
+   "status": "done",
+   "detail": "2 food states · foods: pasta",
+   "ms": null
+  },
+  {
+   "id": "simulate",
+   "label": "Physics simulation",
+   "status": "done",
+   "detail": "Boil (step 1, pasta): food 100 °C simulated, 10 min stated, lid UNCOVERED",
+   "ms": null
+  },
+  {
+   "id": "evidence",
+   "label": "Evidence lookup",
+   "status": "done",
+   "detail": "0 evidence rows found for the current step (axis match checked)",
+   "ms": null
+  },
+  {
+   "id": "similar",
+   "label": "Similar recipes",
+   "status": "done",
+   "detail": "8275 similar of 612,903 recipes · reference: “Fried Pasta” (Wikibooks, same process)",
+   "ms": 134
+  },
+  {
+   "id": "model",
+   "label": "Ask model",
+   "status": "done",
+   "detail": "answered",
+   "ms": 11501
+  },
+  {
+   "id": "verify",
+   "label": "Verify",
+   "status": "done",
+   "detail": "6/6 cited state facts match the engine",
+   "ms": null
+  }
+ ],
+ "system": {
+  "status": "STATE_AWARE_ADVICE",
+  "route": null,
+  "packet": null,
+  "draft": "The pasta isn’t ruined — vinegar in the boil water mainly affects surface flavor and can slightly firm the texture, but 10 minutes at a simulated 100 °C (step 1: food_T_typical_C = 100 °C, hot_aqueous_minutes = 10) cooks it through.  \n\n- Taste a piece now (step 1: acid_present = true, lot_members includes vinegar) — if the vinegar tang is mild, you can proceed.  \n- If the flavor is too sharp, rinse briefly under hot running water (step 2: drained, acid_exposure_before = true) to wash off residual acid.  \n- Pair with a sauce that welcomes acidity — tomato, lemon‑herb, or a vinaigrette — so any remaining tang becomes a feature (step 1: acid_exposure_before = false, but acid was present during cooking).  \n- If the texture feels unusually firm, toss the pasta in the hot sauce for 1–2 minutes; the simulated thermal dose (10 min at 100 °C) already gelatinized the starch, so a quick finish will soften it.  \n- Check whether salt was added (step 1: salt_present = NO_RECOGNIZED_MARKER) — if not, season the pasta or sauce generously now.",
+  "draft_check": null,
+  "final": "The pasta isn’t ruined — vinegar in the boil water mainly affects surface flavor and can slightly firm the texture, but 10 minutes at a simulated 100 °C (step 1: food_T_typical_C = 100 °C, hot_aqueous_minutes = 10) cooks it through.  \n\n- Taste a piece now (step 1: acid_present = true, lot_members includes vinegar) — if the vinegar tang is mild, you can proceed.  \n- If the flavor is too sharp, rinse briefly under hot running water (step 2: drained, acid_exposure_before = true) to wash off residual acid.  \n- Pair with a sauce that welcomes acidity — tomato, lemon‑herb, or a vinaigrette — so any remaining tang becomes a feature (step 1: acid_exposure_before = false, but acid was present during cooking).  \n- If the texture feels unusually firm, toss the pasta in the hot sauce for 1–2 minutes; the simulated thermal dose (10 min at 100 °C) already gelatinized the starch, so a quick finish will soften it.  \n- Check whether salt was added (step 1: salt_present = NO_RECOGNIZED_MARKER) — if not, season the pasta or sauce generously now.",
+  "used_template": false,
+  "draft_call": {
+   "status": "OK",
+   "ms": 11501
+  },
+  "label": "AI_SUGGESTED_STATE_GROUNDED",
+  "warnings": [],
+  "citations": [
+   {
+    "step": 1,
+    "field": "food_T_typical_C",
+    "claimed": "100 °C",
+    "actual": "100.0",
+    "ok": true
+   },
+   {
+    "step": 1,
+    "field": "hot_aqueous_minutes",
+    "claimed": "10",
+    "actual": "10.0",
+    "ok": true
+   },
+   {
+    "step": 1,
+    "field": "acid_present",
+    "claimed": "true",
+    "actual": "true",
+    "ok": true
+   },
+   {
+    "step": 2,
+    "field": "acid_exposure_before",
+    "claimed": "true",
+    "actual": "true",
+    "ok": true
+   },
+   {
+    "step": 1,
+    "field": "acid_exposure_before",
+    "claimed": "false",
+    "actual": "false",
+    "ok": true
+   },
+   {
+    "step": 1,
+    "field": "salt_present",
+    "claimed": "NO_RECOGNIZED_MARKER",
+    "actual": "NO_RECOGNIZED_MARKER",
+    "ok": true
+   }
+  ]
+ },
+ "plain": {
+  "status": "OK",
+  "text": "No, the pasta isn't ruined—the recipe intentionally includes vinegar in the boiling water. Simply continue with the instructions and drain the pasta after the 10 minutes.",
+  "ms": 2456,
+  "warnings": []
+ },
+ "licence_hits": [],
+ "timing_ms": {
+  "pipeline": 7,
+  "similar": 134,
+  "total": 11648
+ },
+ "_run": {
+  "slug": "ui-pasta-vinegar-run1",
+  "requested_at_utc": "2026-11-23",
+  "note": "saved from /live UI via tools/live_demo.sh and capture.mjs live (run 1 inside the full 4-preset sequence, run 2 alone)",
+  "recipe_text": "Boil the pasta in water with vinegar and the lid off for 10 minutes. Drain the pasta.",
+  "question": "I boiled the pasta with vinegar by mistake. Is it ruined, and what should I do now?",
+  "repo_commit": "9b06202",
+  "self_written": true
+ }
+}
