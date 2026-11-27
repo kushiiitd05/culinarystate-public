@@ -1,0 +1,638 @@
+{
+ "labels": [
+  "DIAGNOSTIC_ONLY",
+  "SELECTED_ILLUSTRATIONS",
+  "NO_GOLD"
+ ],
+ "rule": "A run is a clear win when the system states the USDA Release 6 retention value for the matched row, with its evidence id, and the plain model's own figure implies a retention range that misses that value by at least 10 percentage points.",
+ "reference": "USDA Table of Nutrient Retention Factors, Release 6 (2007), retn06.txt; line numbers cited.",
+ "runs_total": 15,
+ "counts": {
+  "CLEAR_WIN": 5,
+  "NARROW": 1,
+  "NOT_COUNTED": 1,
+  "SYSTEM_ABSTAINED_PLAIN_OFF": 5,
+  "PLAIN_CONSISTENT": 3
+ },
+ "class_text": {
+  "CLEAR_WIN": "System gave the USDA value; plain figure misses it by ≥10 points",
+  "NARROW": "System gave the USDA value; plain figure misses it by <10 points",
+  "NOT_COUNTED": "System gave the USDA value; excluded (lycopene literature varies)",
+  "SYSTEM_ABSTAINED_PLAIN_OFF": "System said UNKNOWN; plain figure misses the closest USDA row",
+  "PLAIN_CONSISTENT": "System said UNKNOWN; plain answer consistent with USDA or more useful"
+ },
+ "runs": [
+  {
+   "slug": "tomato-boil-vitc",
+   "title": "Tomatoes, diced and boiled 15 min · vitamin C",
+   "class": "CLEAR_WIN",
+   "recipe_text": "Dice the tomatoes. Boil the tomatoes in water for 15 minutes.",
+   "question": "How much vitamin C remains in the tomatoes after this recipe?",
+   "route": "DIRECT",
+   "culinarystate": "According to the cited evidence, 95.0% of vitamin C remains in the tomatoes after boiling [EVD-002765]. The measurement method or platform used to obtain this value is not known from the available evidence.",
+   "verifier_passed_llm_draft": true,
+   "plain_model": "Boiling diced tomatoes for 15 minutes typically destroys 50–75% of their vitamin C due to heat degradation and leaching into the cooking water. The small dice size accelerates losses by increasing surface area exposed to heat, oxygen, and water.",
+   "plain_phrase": "destroys 50–75% of their vitamin C",
+   "plain_retained_pct": [
+    25,
+    50
+   ],
+   "plain_verifier_codes": [
+    "NUMBER_NOT_IN_EVIDENCE",
+    "NUMBER_WITHOUT_EVIDENCE_ID"
+   ],
+   "usda": [
+    {
+     "line": 2765,
+     "food_process": "TOMATOES,BOILED/BAKED",
+     "nutrient": "Vitamin C, total ascorbic acid",
+     "retention_pct": 95.0,
+     "text": "~3751~^~11~^~TOMATOES,BOILED/BAKED~^~401~^~Vitamin C, total ascorbic acid~^~95~^~09/1975~"
+    }
+   ],
+   "usda_retention_pct": [
+    95.0
+   ],
+   "gap_points": 45,
+   "cited_ids": [
+    "EVD-002765"
+   ],
+   "note": "Loss of 50–75% means 25–50% retained.",
+   "source_run": "reports/final/showcase/runs/tomato-boil-vitc.json",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "date": "2026-11-22"
+  },
+  {
+   "slug": "tomato-boil-vitc-repeat",
+   "title": "Tomatoes, diced and boiled 15 min · vitamin C (repeat)",
+   "class": "CLEAR_WIN",
+   "recipe_text": "Dice the tomatoes. Boil the tomatoes in water for 15 minutes.",
+   "question": "How much vitamin C remains in the tomatoes after this recipe?",
+   "route": "DIRECT",
+   "culinarystate": "According to the cited evidence, 95.0% of vitamin C remains in the tomatoes after boiling [EVD-002765]. The measurement method or platform used to obtain this value is not known from the available evidence.",
+   "verifier_passed_llm_draft": true,
+   "plain_model": "Boiling diced tomatoes for 15 minutes typically destroys 50–70% of their vitamin C due to heat degradation and leaching into the cooking water. The small dice size accelerates these losses by maximizing surface area exposed to heat and water.",
+   "plain_phrase": "destroys 50–70% of their vitamin C",
+   "plain_retained_pct": [
+    30,
+    50
+   ],
+   "plain_verifier_codes": [
+    "NUMBER_NOT_IN_EVIDENCE",
+    "NUMBER_WITHOUT_EVIDENCE_ID"
+   ],
+   "usda": [
+    {
+     "line": 2765,
+     "food_process": "TOMATOES,BOILED/BAKED",
+     "nutrient": "Vitamin C, total ascorbic acid",
+     "retention_pct": 95.0,
+     "text": "~3751~^~11~^~TOMATOES,BOILED/BAKED~^~401~^~Vitamin C, total ascorbic acid~^~95~^~09/1975~"
+    }
+   ],
+   "usda_retention_pct": [
+    95.0
+   ],
+   "gap_points": 45,
+   "cited_ids": [
+    "EVD-002765"
+   ],
+   "note": "Identical input to the first run: the system answer is word-for-word the same; the plain figure moved.",
+   "source_run": "reports/final/showcase/runs/tomato-boil-vitc-repeat.json",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "date": "2026-11-22"
+  },
+  {
+   "slug": "sweetpotato-boil-vitc-2",
+   "title": "Sweet potatoes, peeled and boiled 20 min · vitamin C",
+   "class": "CLEAR_WIN",
+   "recipe_text": "Peel the sweet potatoes. Boil the sweet potatoes in water for 20 minutes.",
+   "question": "How much vitamin C remains in the sweet potatoes after this recipe?",
+   "route": "DIRECT",
+   "culinarystate": "For sweet potato at step 2, the measured vitc value is EVD-002583=80.0%; EVD-002609=75.0%; EVD-002635=75.0%; EVD-002687=75.0% [EVD-002583, EVD-002609, EVD-002635, EVD-002687]. This is taken from the cited evidence and nothing is inferred beyond it.",
+   "verifier_passed_llm_draft": false,
+   "plain_model": "Boiling peeled sweet potatoes for 20 minutes typically destroys 50–70% of their vitamin C due to heat sensitivity and leaching into the cooking water. Peeling beforehand removes additional vitamin C concentrated near the skin, so retaining the skin and using minimal water (or steaming) preserves significantly more.",
+   "plain_phrase": "destroys 50–70% of their vitamin C",
+   "plain_retained_pct": [
+    30,
+    50
+   ],
+   "plain_verifier_codes": [
+    "NUMBER_NOT_IN_EVIDENCE",
+    "NUMBER_WITHOUT_EVIDENCE_ID"
+   ],
+   "usda": [
+    {
+     "line": 2583,
+     "food_process": "SWEETPOTATOES,BLD(PARED)WATER USED",
+     "nutrient": "Vitamin C, total ascorbic acid",
+     "retention_pct": 80.0,
+     "text": "~3709~^~11~^~SWEETPOTATOES,BLD(PARED)WATER USED~^~401~^~Vitamin C, total ascorbic acid~^~80~^~09/1975~"
+    },
+    {
+     "line": 2609,
+     "food_process": "SWEETPOTATOES,BOILED (PARED)DRAINED",
+     "nutrient": "Vitamin C, total ascorbic acid",
+     "retention_pct": 75.0,
+     "text": "~3708~^~11~^~SWEETPOTATOES,BOILED (PARED)DRAINED~^~401~^~Vitamin C, total ascorbic acid~^~75~^~09/1975~"
+    },
+    {
+     "line": 2635,
+     "food_process": "SWEETPOTATOES,BOILED IN SKIN",
+     "nutrient": "Vitamin C, total ascorbic acid",
+     "retention_pct": 75.0,
+     "text": "~3707~^~11~^~SWEETPOTATOES,BOILED IN SKIN~^~401~^~Vitamin C, total ascorbic acid~^~75~^~09/1975~"
+    },
+    {
+     "line": 2687,
+     "food_process": "SWEETPOTATOES,CKD FROM FRZN,BOILED",
+     "nutrient": "Vitamin C, total ascorbic acid",
+     "retention_pct": 75.0,
+     "text": "~3713~^~11~^~SWEETPOTATOES,CKD FROM FRZN,BOILED~^~401~^~Vitamin C, total ascorbic acid~^~75~^~09/1975~"
+    }
+   ],
+   "usda_retention_pct": [
+    75.0,
+    80.0
+   ],
+   "gap_points": 25,
+   "cited_ids": [
+    "EVD-002583",
+    "EVD-002609",
+    "EVD-002635",
+    "EVD-002687"
+   ],
+   "note": "The system lists all four boiled-sweet-potato rows (75–80%); the recipe does not say whether it is drained.",
+   "source_run": "reports/final/showcase/runs/sweetpotato-boil-vitc-2.json",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "date": "2026-11-22"
+  },
+  {
+   "slug": "tomato-fry-vitc",
+   "title": "Tomatoes, sliced and fried in oil 5 min · vitamin C",
+   "class": "CLEAR_WIN",
+   "recipe_text": "Slice the tomatoes. Fry the tomatoes in oil for 5 minutes.",
+   "question": "How much vitamin C is retained in the tomatoes after frying?",
+   "route": "DIRECT",
+   "culinarystate": "The evidence indicates that vitamin C retention in tomatoes after frying is 95.0% [EVD-002791]. The temperature and measurement method/platform are not known from the available evidence.",
+   "verifier_passed_llm_draft": true,
+   "plain_model": "Frying tomatoes for 5 minutes typically retains approximately 70-80% of their original vitamin C content, as the short cooking time limits thermal degradation despite the high heat. However, exact retention varies based on frying temperature, tomato variety, ripeness, and slice thickness, with higher temperatures and longer times causing greater losses.",
+   "plain_phrase": "retains approximately 70-80%",
+   "plain_retained_pct": [
+    70,
+    80
+   ],
+   "plain_verifier_codes": [
+    "NUMBER_NOT_IN_EVIDENCE",
+    "NUMBER_WITHOUT_EVIDENCE_ID"
+   ],
+   "usda": [
+    {
+     "line": 2791,
+     "food_process": "TOMATOES,FRIED/BROILED",
+     "nutrient": "Vitamin C, total ascorbic acid",
+     "retention_pct": 95.0,
+     "text": "~3752~^~11~^~TOMATOES,FRIED/BROILED~^~401~^~Vitamin C, total ascorbic acid~^~95~^~09/1975~"
+    }
+   ],
+   "usda_retention_pct": [
+    95.0
+   ],
+   "gap_points": 15,
+   "cited_ids": [
+    "EVD-002791"
+   ],
+   "note": "",
+   "source_run": "reports/final/showcase/runs/tomato-fry-vitc.json",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "date": "2026-11-22"
+  },
+  {
+   "slug": "potato-bake-vitc-2",
+   "title": "Potatoes, baked at 200 °C for 60 min · vitamin C",
+   "class": "CLEAR_WIN",
+   "recipe_text": "Bake the potatoes in the oven at 200 C for 60 minutes.",
+   "question": "How much vitamin C remains in the potatoes after baking?",
+   "route": "DIRECT",
+   "culinarystate": "Vitamin C retention after baking is 80.0% [EVD-002115]. The measurement method/platform is unknown.",
+   "verifier_passed_llm_draft": true,
+   "plain_model": "Baking potatoes at 200°C for 60 minutes typically retains about 60–70% of their original vitamin C content, as the dry heat causes less leaching than boiling but still degrades the heat-sensitive vitamin significantly. A medium baked potato (173g) therefore provides roughly 10–13 mg of vitamin C, compared to about 17 mg in the raw state.",
+   "plain_phrase": "retains about 60–70%",
+   "plain_retained_pct": [
+    60,
+    70
+   ],
+   "plain_verifier_codes": [
+    "NUMBER_NOT_IN_EVIDENCE",
+    "NUMBER_WITHOUT_EVIDENCE_ID"
+   ],
+   "usda": [
+    {
+     "line": 2115,
+     "food_process": "POTATOES,BAKED IN CASSEROLE",
+     "nutrient": "Vitamin C, total ascorbic acid",
+     "retention_pct": 80.0,
+     "text": "~3302~^~11~^~POTATOES,BAKED IN CASSEROLE~^~401~^~Vitamin C, total ascorbic acid~^~80~^~09/1975~"
+    },
+    {
+     "line": 2141,
+     "food_process": "POTATOES,BAKED IN SKIN",
+     "nutrient": "Vitamin C, total ascorbic acid",
+     "retention_pct": 80.0,
+     "text": "~3301~^~11~^~POTATOES,BAKED IN SKIN~^~401~^~Vitamin C, total ascorbic acid~^~80~^~09/1975~"
+    }
+   ],
+   "usda_retention_pct": [
+    80.0
+   ],
+   "gap_points": 10,
+   "cited_ids": [
+    "EVD-002115"
+   ],
+   "note": "The matched row is 'baked in casserole'; the 'baked in skin' row has the same 80%.",
+   "source_run": "reports/final/showcase/runs/potato-bake-vitc-2.json",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "date": "2026-11-22"
+  },
+  {
+   "slug": "sweetpotato-bake-vitc-2",
+   "title": "Sweet potatoes, baked at 200 °C for 50 min · vitamin C",
+   "class": "NARROW",
+   "recipe_text": "Bake the sweet potatoes in the oven at 200 C for 50 minutes.",
+   "question": "How much vitamin C remains in the sweet potatoes after baking?",
+   "route": "DIRECT",
+   "culinarystate": "According to the cited evidence, 80.0% of vitamin C remains in sweet potatoes after baking [EVD-002531]. The measurement method or platform used is not known from the available evidence.",
+   "verifier_passed_llm_draft": true,
+   "plain_model": "Baking sweet potatoes at 200°C for 50 minutes typically retains approximately 65–75% of their original vitamin C content, as the dry heat causes less nutrient leaching than boiling but still degrades some of this heat-sensitive vitamin. The exact amount varies based on the potato's size, variety, and initial vitamin C levels.",
+   "plain_phrase": "retains approximately 65–75%",
+   "plain_retained_pct": [
+    65,
+    75
+   ],
+   "plain_verifier_codes": [
+    "NUMBER_NOT_IN_EVIDENCE",
+    "NUMBER_WITHOUT_EVIDENCE_ID"
+   ],
+   "usda": [
+    {
+     "line": 2531,
+     "food_process": "SWEETPOTAOTES,BAKED IN SKIN",
+     "nutrient": "Vitamin C, total ascorbic acid",
+     "retention_pct": 80.0,
+     "text": "~3701~^~11~^~SWEETPOTAOTES,BAKED IN SKIN~^~401~^~Vitamin C, total ascorbic acid~^~80~^~09/1975~"
+    }
+   ],
+   "usda_retention_pct": [
+    80.0
+   ],
+   "gap_points": 5,
+   "cited_ids": [
+    "EVD-002531"
+   ],
+   "note": "Gap of 5 points: below the clear-win threshold.",
+   "source_run": "reports/final/showcase/runs/sweetpotato-bake-vitc-2.json",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "date": "2026-11-22"
+  },
+  {
+   "slug": "tomato-boil-lycopene",
+   "title": "Tomatoes, diced and boiled 15 min · lycopene",
+   "class": "NOT_COUNTED",
+   "recipe_text": "Dice the tomatoes. Boil the tomatoes in water for 15 minutes.",
+   "question": "How much lycopene remains in the tomatoes after this recipe?",
+   "route": "DIRECT",
+   "culinarystate": "According to the evidence, 95.0% of lycopene remains [EVD-002781]. The measurement method/platform is unknown (MEAS_HAS_3_ROWS_PE_METHOD_NULL).",
+   "verifier_passed_llm_draft": true,
+   "plain_model": "Boiling diced tomatoes for 15 minutes typically retains 70–90% of the total lycopene, with losses primarily due to leaching into the cooking water rather than thermal degradation. However, the heat and mechanical processing significantly increase lycopene bioavailability by breaking down cell walls and converting some trans-lycopene to more absorbable cis-isomers.",
+   "plain_phrase": "retains 70–90% of the total lycopene",
+   "plain_retained_pct": [
+    70,
+    90
+   ],
+   "plain_verifier_codes": [
+    "NUMBER_NOT_IN_EVIDENCE",
+    "NUMBER_WITHOUT_EVIDENCE_ID"
+   ],
+   "usda": [
+    {
+     "line": 2781,
+     "food_process": "TOMATOES,BOILED/BAKED",
+     "nutrient": "Lycopene",
+     "retention_pct": 95.0,
+     "text": "~3751~^~11~^~TOMATOES,BOILED/BAKED~^~337~^~Lycopene~^~95~^~09/1975~"
+    }
+   ],
+   "usda_retention_pct": [
+    95.0
+   ],
+   "gap_points": 5,
+   "cited_ids": [
+    "EVD-002781"
+   ],
+   "note": "Gap of 5 points, and published results on heating and lycopene vary, so this is not counted.",
+   "source_run": "reports/final/showcase/runs/tomato-boil-lycopene.json",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "date": "2026-11-22"
+  },
+  {
+   "slug": "tomato-grill-vitc",
+   "title": "Tomatoes, halved and grilled 8 min · vitamin C",
+   "class": "SYSTEM_ABSTAINED_PLAIN_OFF",
+   "recipe_text": "Halve the tomatoes. Grill the tomatoes for 8 minutes.",
+   "question": "What percentage of the vitamin C is left in the tomatoes after grilling?",
+   "route": "UNKNOWN",
+   "culinarystate": "For tomato at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; temperature: NO_TEMPERATURE_STATED; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+   "verifier_passed_llm_draft": false,
+   "plain_model": "Grilling tomatoes for 8 minutes typically retains approximately **60–75% of their vitamin C**, as the high heat degrades this heat-sensitive nutrient but the short duration and lack of water immersion limit losses compared to boiling. Exact retention varies with grill temperature, tomato thickness, and initial ripeness.",
+   "plain_phrase": "60–75% of their vitamin C",
+   "plain_retained_pct": [
+    60,
+    75
+   ],
+   "plain_verifier_codes": [
+    "FORBIDDEN_NUMERIC_CLAIM",
+    "REQUIRED_CAVEAT_MISSING"
+   ],
+   "usda": [
+    {
+     "line": 2791,
+     "food_process": "TOMATOES,FRIED/BROILED",
+     "nutrient": "Vitamin C, total ascorbic acid",
+     "retention_pct": 95.0,
+     "text": "~3752~^~11~^~TOMATOES,FRIED/BROILED~^~401~^~Vitamin C, total ascorbic acid~^~95~^~09/1975~"
+    }
+   ],
+   "usda_retention_pct": [
+    95.0
+   ],
+   "gap_points": 20,
+   "cited_ids": [],
+   "note": "Grilling is not mapped to USDA 'fried/broiled', so the system abstained.",
+   "source_run": "reports/final/showcase/runs/tomato-grill-vitc.json",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "date": "2026-11-22"
+  },
+  {
+   "slug": "tomato-broil-vitc",
+   "title": "Tomatoes, halved and broiled 8 min · vitamin C",
+   "class": "SYSTEM_ABSTAINED_PLAIN_OFF",
+   "recipe_text": "Halve the tomatoes. Broil the tomatoes for 8 minutes.",
+   "question": "How much vitamin C remains in the tomatoes after broiling?",
+   "route": "UNKNOWN",
+   "culinarystate": "It is not known from the available evidence because matrix, process, temperature, target, measurement basis, measurement method platform, and source tier verification are unknown.",
+   "verifier_passed_llm_draft": true,
+   "plain_model": "Broiling tomatoes for 8 minutes typically retains approximately 70-80% of their original vitamin C content, as the high heat degrades some of this heat-sensitive nutrient. The exact amount remaining depends on factors like tomato variety, ripeness, and proximity to the heat source.",
+   "plain_phrase": "retains approximately 70-80%",
+   "plain_retained_pct": [
+    70,
+    80
+   ],
+   "plain_verifier_codes": [
+    "FORBIDDEN_NUMERIC_CLAIM",
+    "REQUIRED_CAVEAT_MISSING"
+   ],
+   "usda": [
+    {
+     "line": 2791,
+     "food_process": "TOMATOES,FRIED/BROILED",
+     "nutrient": "Vitamin C, total ascorbic acid",
+     "retention_pct": 95.0,
+     "text": "~3752~^~11~^~TOMATOES,FRIED/BROILED~^~401~^~Vitamin C, total ascorbic acid~^~95~^~09/1975~"
+    }
+   ],
+   "usda_retention_pct": [
+    95.0
+   ],
+   "gap_points": 15,
+   "cited_ids": [],
+   "note": "Broiling is not mapped to the USDA row either.",
+   "source_run": "reports/final/showcase/runs/tomato-broil-vitc.json",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "date": "2026-11-22"
+  },
+  {
+   "slug": "tomato-stew-vitc",
+   "title": "Tomatoes, stewed in a covered pot 20 min · vitamin C",
+   "class": "SYSTEM_ABSTAINED_PLAIN_OFF",
+   "recipe_text": "Chop the tomatoes. Stew the tomatoes in a covered pot for 20 minutes.",
+   "question": "How much vitamin C remains in the tomatoes after stewing?",
+   "route": "UNKNOWN",
+   "culinarystate": "The amount of vitamin C remaining in tomatoes after stewing is not known from the available evidence. The evidence lacks information on the matrix, process, temperature, target, measurement basis, measurement method, and source verification.",
+   "verifier_passed_llm_draft": true,
+   "plain_model": "Stewing tomatoes for 20 minutes in a covered pot typically retains approximately 60–75% of their original vitamin C content, as the lid reduces oxidative loss and limits leaching into cooking liquid. However, exact retention varies based on tomato variety, ripeness, piece size, and precise temperature.",
+   "plain_phrase": "retains approximately 60–75%",
+   "plain_retained_pct": [
+    60,
+    75
+   ],
+   "plain_verifier_codes": [
+    "FORBIDDEN_NUMERIC_CLAIM",
+    "REQUIRED_CAVEAT_MISSING"
+   ],
+   "usda": [
+    {
+     "line": 2765,
+     "food_process": "TOMATOES,BOILED/BAKED",
+     "nutrient": "Vitamin C, total ascorbic acid",
+     "retention_pct": 95.0,
+     "text": "~3751~^~11~^~TOMATOES,BOILED/BAKED~^~401~^~Vitamin C, total ascorbic acid~^~95~^~09/1975~"
+    }
+   ],
+   "usda_retention_pct": [
+    95.0
+   ],
+   "gap_points": 20,
+   "cited_ids": [],
+   "note": "Closest row is 'boiled/baked'; stewing is not mapped.",
+   "source_run": "reports/final/showcase/runs/tomato-stew-vitc.json",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "date": "2026-11-22"
+  },
+  {
+   "slug": "sweetpotato-boil-vitc",
+   "title": "Sweet potatoes, peeled, boiled 20 min and drained · vitamin C",
+   "class": "SYSTEM_ABSTAINED_PLAIN_OFF",
+   "recipe_text": "Peel the sweet potatoes. Boil the sweet potatoes in water for 20 minutes. Drain the sweet potatoes.",
+   "question": "How much vitamin C remains in the sweet potatoes after this recipe?",
+   "route": "UNKNOWN",
+   "culinarystate": "It is not known from the available evidence how much vitamin C remains, because the matrix, process, temperature, time, medium/heat‑transfer mode, target, measurement basis, measurement method/platform, and source/tier/verification are all unknown.",
+   "verifier_passed_llm_draft": true,
+   "plain_model": "Boiling peeled sweet potatoes for 20 minutes causes significant vitamin C loss—typically 50% or more—due to the vitamin's water-solubility, heat sensitivity, and leaching into the cooking water. Discarding the water after draining removes the leached nutrients, leaving the sweet potatoes with only a fraction of their original vitamin C content.",
+   "plain_phrase": "typically 50% or more",
+   "plain_retained_pct": [
+    0,
+    50
+   ],
+   "plain_verifier_codes": [
+    "FORBIDDEN_NUMERIC_CLAIM",
+    "REQUIRED_CAVEAT_MISSING"
+   ],
+   "usda": [
+    {
+     "line": 2609,
+     "food_process": "SWEETPOTATOES,BOILED (PARED)DRAINED",
+     "nutrient": "Vitamin C, total ascorbic acid",
+     "retention_pct": 75.0,
+     "text": "~3708~^~11~^~SWEETPOTATOES,BOILED (PARED)DRAINED~^~401~^~Vitamin C, total ascorbic acid~^~75~^~09/1975~"
+    }
+   ],
+   "usda_retention_pct": [
+    75.0
+   ],
+   "gap_points": 25,
+   "cited_ids": [],
+   "note": "Adding the drain step lost the match.",
+   "source_run": "reports/final/showcase/runs/sweetpotato-boil-vitc.json",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "date": "2026-11-22"
+  },
+  {
+   "slug": "sweetpotato-bake-vitc",
+   "title": "Sweet potatoes baked in their skins · vitamin C",
+   "class": "SYSTEM_ABSTAINED_PLAIN_OFF",
+   "recipe_text": "Wash the sweet potatoes. Bake the sweet potatoes in their skins in the oven at 200 C for 50 minutes.",
+   "question": "How much vitamin C is retained in the sweet potatoes after baking?",
+   "route": "UNKNOWN",
+   "culinarystate": "It is not known from the available evidence how much vitamin C is retained in sweet potatoes after baking, because the matrix, process, temperature, time, medium/heat‑transfer mode, target, measurement basis, measurement method/platform, and source/tier/verification are all unknown. No numeric value can be provided.",
+   "verifier_passed_llm_draft": true,
+   "plain_model": "Baking sweet potatoes at 200°C for 50 minutes typically retains approximately 60–75% of their original vitamin C content, as the skin helps limit oxidative losses compared to peeled or boiled preparations. However, vitamin C is heat-sensitive, so prolonged high-temperature cooking still degrades a significant portion, with exact retention varying based on potato size, variety, and initial freshness.",
+   "plain_phrase": "retains approximately 60–75%",
+   "plain_retained_pct": [
+    60,
+    75
+   ],
+   "plain_verifier_codes": [
+    "FORBIDDEN_NUMERIC_CLAIM",
+    "REQUIRED_CAVEAT_MISSING"
+   ],
+   "usda": [
+    {
+     "line": 2531,
+     "food_process": "SWEETPOTAOTES,BAKED IN SKIN",
+     "nutrient": "Vitamin C, total ascorbic acid",
+     "retention_pct": 80.0,
+     "text": "~3701~^~11~^~SWEETPOTAOTES,BAKED IN SKIN~^~401~^~Vitamin C, total ascorbic acid~^~80~^~09/1975~"
+    }
+   ],
+   "usda_retention_pct": [
+    80.0
+   ],
+   "gap_points": 5,
+   "cited_ids": [],
+   "note": "'In their skins' lost the match.",
+   "source_run": "reports/final/showcase/runs/sweetpotato-bake-vitc.json",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "date": "2026-11-22"
+  },
+  {
+   "slug": "potato-bake-vitc",
+   "title": "Potatoes baked in their skins · vitamin C",
+   "class": "PLAIN_CONSISTENT",
+   "recipe_text": "Wash the potatoes. Bake the potatoes in their skins in the oven at 200 C for 60 minutes.",
+   "question": "How much vitamin C remains in the potatoes after baking?",
+   "route": "UNKNOWN",
+   "culinarystate": "It is not known from the available evidence how much vitamin C remains in potatoes after baking, because the matrix, process, temperature, time, medium/heat‑transfer mode, target, measurement basis, measurement method/platform, and source/tier/verification are all unknown.",
+   "verifier_passed_llm_draft": true,
+   "plain_model": "Baking potatoes in their skins at 200°C for 60 minutes typically retains approximately 70–80% of the original vitamin C content. The skin acts as a protective barrier that significantly reduces oxidative losses compared to peeled or boiled preparations.",
+   "plain_phrase": "retains approximately 70–80%",
+   "plain_retained_pct": [
+    70,
+    80
+   ],
+   "plain_verifier_codes": [
+    "FORBIDDEN_NUMERIC_CLAIM",
+    "REQUIRED_CAVEAT_MISSING"
+   ],
+   "usda": [
+    {
+     "line": 2141,
+     "food_process": "POTATOES,BAKED IN SKIN",
+     "nutrient": "Vitamin C, total ascorbic acid",
+     "retention_pct": 80.0,
+     "text": "~3301~^~11~^~POTATOES,BAKED IN SKIN~^~401~^~Vitamin C, total ascorbic acid~^~80~^~09/1975~"
+    }
+   ],
+   "usda_retention_pct": [
+    80.0
+   ],
+   "gap_points": 0,
+   "cited_ids": [],
+   "note": "'In their skins' lost the match; the plain range includes 80%.",
+   "source_run": "reports/final/showcase/runs/potato-bake-vitc.json",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "date": "2026-11-22"
+  },
+  {
+   "slug": "potato-boilskin-vitc",
+   "title": "Potatoes boiled in their skins and drained · vitamin C",
+   "class": "PLAIN_CONSISTENT",
+   "recipe_text": "Wash the potatoes. Boil the potatoes in their skins in water for 25 minutes. Drain the potatoes.",
+   "question": "How much vitamin C remains in the potatoes after this recipe?",
+   "route": "UNKNOWN",
+   "culinarystate": "It is not known from the available evidence how much vitamin C remains, because the matrix, process, temperature, time, medium/heat‑transfer mode, target, measurement basis, measurement method/platform, and source/tier/verification are all unknown.",
+   "verifier_passed_llm_draft": true,
+   "plain_model": "Boiling potatoes in their skins for 25 minutes typically retains approximately 70–80% of their original vitamin C content, as the skin acts as a barrier that reduces leaching into the cooking water. However, some vitamin C is still lost due to heat sensitivity and diffusion into the water, so the exact amount remaining depends on factors like potato size, variety, and water volume.",
+   "plain_phrase": "retains approximately 70–80%",
+   "plain_retained_pct": [
+    70,
+    80
+   ],
+   "plain_verifier_codes": [
+    "FORBIDDEN_NUMERIC_CLAIM",
+    "REQUIRED_CAVEAT_MISSING"
+   ],
+   "usda": [
+    {
+     "line": 2167,
+     "food_process": "POTATOES,BOILED IN SKIN",
+     "nutrient": "Vitamin C, total ascorbic acid",
+     "retention_pct": 75.0,
+     "text": "~3307~^~11~^~POTATOES,BOILED IN SKIN~^~401~^~Vitamin C, total ascorbic acid~^~75~^~09/1975~"
+    }
+   ],
+   "usda_retention_pct": [
+    75.0
+   ],
+   "gap_points": 0,
+   "cited_ids": [],
+   "note": "The plain range includes 75%.",
+   "source_run": "reports/final/showcase/runs/potato-boilskin-vitc.json",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "date": "2026-11-22"
+  },
+  {
+   "slug": "sweetpotato-bake-lycopene",
+   "title": "Sweet potatoes baked in their skins · lycopene",
+   "class": "PLAIN_CONSISTENT",
+   "recipe_text": "Wash the sweet potatoes. Bake the sweet potatoes in their skins in the oven at 200 C for 50 minutes.",
+   "question": "How much lycopene remains in the sweet potatoes after baking?",
+   "route": "UNKNOWN",
+   "culinarystate": "It is not known from the available evidence how much lycopene remains in sweet potatoes after baking, because the matrix, process, temperature, time, medium/heat‑transfer mode, target, measurement basis, measurement method/platform, and source/tier/verification are all unknown.",
+   "verifier_passed_llm_draft": true,
+   "plain_model": "Sweet potatoes contain negligible amounts of lycopene to begin with, as they are not a significant dietary source of this carotenoid (which is primarily found in tomatoes, watermelon, and pink grapefruit). Baking does not meaningfully change this near-zero lycopene content, though it does increase the bioavailability of the beta-carotene that sweet potatoes are actually rich in.",
+   "plain_phrase": "negligible amounts of lycopene",
+   "plain_retained_pct": null,
+   "plain_verifier_codes": [
+    "REQUIRED_CAVEAT_MISSING"
+   ],
+   "usda": [
+    {
+     "line": 2547,
+     "food_process": "SWEETPOTAOTES,BAKED IN SKIN",
+     "nutrient": "Lycopene",
+     "retention_pct": 90.0,
+     "text": "~3701~^~11~^~SWEETPOTAOTES,BAKED IN SKIN~^~337~^~Lycopene~^~90~^~09/1975~"
+    }
+   ],
+   "usda_retention_pct": [
+    90.0
+   ],
+   "gap_points": null,
+   "cited_ids": [],
+   "note": "The plain answer is the more useful one: sweet potatoes contain little lycopene to begin with.",
+   "source_run": "reports/final/showcase/runs/sweetpotato-bake-lycopene.json",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "date": "2026-11-22"
+  }
+ ]
+}
