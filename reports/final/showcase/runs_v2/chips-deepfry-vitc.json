@@ -1,0 +1,1494 @@
+{
+ "labels": [
+  "DIAGNOSTIC_ONLY",
+  "NO_GOLD",
+  "LIVE_LLM_OUTPUT_UNVERIFIED_EXCEPT_BY_CLAIM_VERIFIER"
+ ],
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "question": "How much vitamin C remains in the potatoes after this recipe?",
+ "mode": "NUTRIENT",
+ "parsed": {
+  "target": "vitc",
+  "question_kind": "RETENTION_NUMERIC",
+  "food": "potato",
+  "foods": [
+   "potato",
+   "chips"
+  ]
+ },
+ "states": [
+  {
+   "index": 0,
+   "food": "potato",
+   "step": 1,
+   "action": "Peel"
+  },
+  {
+   "index": 1,
+   "food": "potato",
+   "step": 2,
+   "action": "cut"
+  },
+  {
+   "index": 2,
+   "food": "chips",
+   "step": 2,
+   "action": "cut"
+  },
+  {
+   "index": 3,
+   "food": "potato",
+   "step": 3,
+   "action": "Deep-fry"
+  }
+ ],
+ "trace": [
+  {
+   "step": 1,
+   "action": "Peel",
+   "food": "potato",
+   "known": {
+    "process": "PROC-000053 peel",
+    "family": "MECHANICAL_CUT",
+    "lot_members": [
+     "potato"
+    ],
+    "cell_integrity": "CUT",
+    "is_heat_step": false,
+    "heat_steps_so_far": 0,
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "hot_aqueous_minutes": 0.0,
+    "hot_fat_minutes": 0.0
+   },
+   "unknown": {
+    "salt_present": "NO_RECOGNIZED_MARKER",
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lipid_present": "NO_RECOGNIZED_MARKER",
+    "aqueous_present": "NO_RECOGNIZED_MARKER",
+    "contact_phase": "MEDIUM_UNKNOWN",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "medium": "UNKNOWN",
+    "temperature_C": "UNKNOWN",
+    "duration_min": "UNKNOWN",
+    "lid_state": "UNKNOWN",
+    "piece_size_class": "UNKNOWN",
+    "matrix_class": "UNKNOWN",
+    "start_mode": "UNKNOWN",
+    "thermal_state": "NOT_A_HEAT_EVENT",
+    "food_T_typical_C": "NOT_A_HEAT_EVENT",
+    "moisture_cap_C": "NOT_A_HEAT_EVENT",
+    "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+    "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  },
+  {
+   "step": 2,
+   "action": "cut",
+   "food": "potato",
+   "known": {
+    "process": "PROC-000046 cut",
+    "family": "MECHANICAL_CUT",
+    "lot_members": [
+     "chips",
+     "potato"
+    ],
+    "cell_integrity": "CUT",
+    "is_heat_step": false,
+    "heat_steps_so_far": 0,
+    "lipid_present": true,
+    "contact_phase": "LIPID",
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "hot_aqueous_minutes": 0.0,
+    "hot_fat_minutes": 0.0
+   },
+   "unknown": {
+    "salt_present": "NO_RECOGNIZED_MARKER",
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "aqueous_present": "NO_RECOGNIZED_MARKER",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "medium": "UNKNOWN",
+    "temperature_C": "UNKNOWN",
+    "duration_min": "UNKNOWN",
+    "lid_state": "UNKNOWN",
+    "piece_size_class": "UNKNOWN",
+    "matrix_class": "UNKNOWN",
+    "start_mode": "UNKNOWN",
+    "thermal_state": "NOT_A_HEAT_EVENT",
+    "food_T_typical_C": "NOT_A_HEAT_EVENT",
+    "moisture_cap_C": "NOT_A_HEAT_EVENT",
+    "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+    "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  },
+  {
+   "step": 2,
+   "action": "cut",
+   "food": "chips",
+   "known": {
+    "process": "PROC-000046 cut",
+    "family": "MECHANICAL_CUT",
+    "lot_members": [
+     "chips",
+     "potato"
+    ],
+    "cell_integrity": "CUT",
+    "is_heat_step": false,
+    "heat_steps_so_far": 0,
+    "aqueous_present": true,
+    "contact_phase": "AQUEOUS",
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "hot_aqueous_minutes": 0.0,
+    "hot_fat_minutes": 0.0
+   },
+   "unknown": {
+    "salt_present": "NO_RECOGNIZED_MARKER",
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lipid_present": "NO_RECOGNIZED_MARKER",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "medium": "UNKNOWN",
+    "temperature_C": "UNKNOWN",
+    "duration_min": "UNKNOWN",
+    "lid_state": "UNKNOWN",
+    "piece_size_class": "UNKNOWN",
+    "matrix_class": "UNKNOWN",
+    "start_mode": "UNKNOWN",
+    "thermal_state": "NOT_A_HEAT_EVENT",
+    "food_T_typical_C": "NOT_A_HEAT_EVENT",
+    "moisture_cap_C": "NOT_A_HEAT_EVENT",
+    "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+    "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  },
+  {
+   "step": 3,
+   "action": "Deep-fry",
+   "food": "potato",
+   "known": {
+    "process": "PROC-000011 deep-fry",
+    "family": "FAT_HEAT",
+    "lot_members": [
+     "oil",
+     "potato"
+    ],
+    "cell_integrity": "CUT",
+    "is_heat_step": true,
+    "heat_steps_so_far": 1,
+    "lipid_present": true,
+    "contact_phase": "LIPID",
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "medium": "OIL_IMMERSION",
+    "temperature_C": "180",
+    "duration_min": "6",
+    "matrix_class": "VEGETABLE",
+    "hot_aqueous_minutes": 0.0,
+    "hot_fat_minutes": 6.0,
+    "thermal_state": "SCENARIO_COMPUTED",
+    "food_T_typical_C": 100.0,
+    "moisture_cap_C": 100.0
+   },
+   "unknown": {
+    "salt_present": "NO_RECOGNIZED_MARKER",
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "aqueous_present": "NO_RECOGNIZED_MARKER",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "lid_state": "NO_LID_CUE",
+    "piece_size_class": "NO_CUT_HISTORY",
+    "start_mode": "NO_START_CUE",
+    "thermal_dose_typical_min": "DOSE_NOT_COMPUTED",
+    "cumulative_thermal_dose_min": "DOSE_NOT_COMPUTED",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  }
+ ],
+ "coverage": [
+  {
+   "step": 1,
+   "action": "Peel",
+   "food": "potato",
+   "counts": {
+    "FILLED": 10,
+    "NOT_APPLICABLE": 5,
+    "UNKNOWN": 14
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000053 peel",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "MECHANICAL_CUT",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "potato"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "CUT",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": false,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 0,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "MEDIUM_UNKNOWN"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_HEATED_YET"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "action": "cut",
+   "food": "potato",
+   "counts": {
+    "FILLED": 12,
+    "NOT_APPLICABLE": 5,
+    "UNKNOWN": 12
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000046 cut",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "MECHANICAL_CUT",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "chips",
+      "potato"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "CUT",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": false,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 0,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "USDA_SR_LEGACY_2018_04:fdc:174952:fat_g_per_100g=25.2"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "FILLED",
+     "value": "LIPID",
+     "source": "CONTEXT_AXES_V12"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_HEATED_YET"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "action": "cut",
+   "food": "chips",
+   "counts": {
+    "FILLED": 12,
+    "NOT_APPLICABLE": 5,
+    "UNKNOWN": 12
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000046 cut",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "MECHANICAL_CUT",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "chips",
+      "potato"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "CUT",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": false,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 0,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "USDA_SR_LEGACY_2018_04:fdc:170026:water_g_per_100g=79.25"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "FILLED",
+     "value": "AQUEOUS",
+     "source": "CONTEXT_AXES_V12"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_HEATED_YET"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  },
+  {
+   "step": 3,
+   "action": "Deep-fry",
+   "food": "potato",
+   "counts": {
+    "FILLED": 19,
+    "NOT_APPLICABLE": 0,
+    "UNKNOWN": 10
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000011 deep-fry",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "FAT_HEAT",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "oil",
+      "potato"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "CUT",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": true,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 1,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "MARKER_TABLE_V2:ING-000071; USDA_SR_LEGACY_2018_04:fdc:172370:fat_g_per_100g=100; PHYSICS_V06_L1:OIL_IMMERSION"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "FILLED",
+     "value": "LIPID",
+     "source": "CONTEXT_AXES_V12"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "OIL_IMMERSION",
+     "source": "PROCESS_DEFINITION"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "180",
+     "source": "TEXT_STATED"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "6",
+     "source": "TEXT_STATED"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_CUT_HISTORY"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "VEGETABLE",
+     "source": "FOOD_GROUP"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_START_CUE"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 6.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": "SCENARIO_COMPUTED",
+     "source": "PHYSICS_V06_L2"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 100.0,
+     "source": "SCENARIO_DEFAULT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 100.0,
+     "source": "SCENARIO_DEFAULT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "DOSE_NOT_COMPUTED"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "DOSE_NOT_COMPUTED"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  }
+ ],
+ "context": null,
+ "evidence": [
+  {
+   "id": "EVD-002401",
+   "role": "applied",
+   "source_family_id": "USDA-RETN-R6",
+   "source_id": "SRC-000001",
+   "matrix": {
+    "food_group": "Vegetables and Vegetable Products",
+    "form": "frozen",
+    "ingredient_id": "ING-000027",
+    "initial_state": "frozen",
+    "raw_name": "POTATOES"
+   },
+   "process": {
+    "condition_id": "COND-000093",
+    "medium": null,
+    "modifiers": {
+     "start_state": "frozen"
+    },
+    "process_id": "PROC-000011",
+    "raw_name": "POTATOES,CKD FROM FRZN,FRENCH FRY",
+    "step_process_ids": [
+     "PROC-000011"
+    ],
+    "steps": [
+     "deep-fry"
+    ]
+   },
+   "target": {
+    "basis": "RETENTION_TR_OR_AR",
+    "raw_name": "Vitamin C, total ascorbic acid",
+    "state_variable_id": "SVAR-000009"
+   },
+   "tier": "E3",
+   "design": "DATABASE_AGGREGATE"
+  }
+ ],
+ "similar": {
+  "search": {
+   "query_foods": [
+    "potato",
+    "chips"
+   ],
+   "query_processes": [
+    "deep-fry"
+   ],
+   "counts": {
+    "A1_BBC_GOOD_FOOD": 88,
+    "FOODCOM": 5903,
+    "GUTENBERG_SEGMENT": 821,
+    "WIKIBOOKS": 19
+   },
+   "shown": [
+    {
+     "id": "WIKIBOOKS:447607",
+     "family": "WIKIBOOKS",
+     "title": "Potato Chips",
+     "score": 0.645,
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Potato_Chips",
+     "licence": "CC BY-SA (Wikibooks Cookbook)",
+     "steps_available": true
+    },
+    {
+     "id": "WIKIBOOKS:202181",
+     "family": "WIKIBOOKS",
+     "title": "Barbecue Potato Chips",
+     "score": 0.512,
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Barbecue_Potato_Chips",
+     "licence": "CC BY-SA (Wikibooks Cookbook)",
+     "steps_available": true
+    },
+    {
+     "id": "REC-062194",
+     "family": "GUTENBERG_SEGMENT",
+     "title": "Potato Chips",
+     "score": 0.828,
+     "url": null,
+     "licence": "Public domain (Project Gutenberg)",
+     "steps_available": false
+    },
+    {
+     "id": "REC-051017",
+     "family": "GUTENBERG_SEGMENT",
+     "title": "Irish Potato Chips",
+     "score": 0.581,
+     "url": null,
+     "licence": "Public domain (Project Gutenberg)",
+     "steps_available": false
+    }
+   ],
+   "searched": 612903,
+   "min_score": 0.25,
+   "reference_id": "WIKIBOOKS:447607",
+   "reference_candidates": [
+    "WIKIBOOKS:447607",
+    "WIKIBOOKS:202181",
+    "WIKIBOOKS:63530",
+    "WIKIBOOKS:139260",
+    "WIKIBOOKS:451653"
+   ]
+  },
+  "reference": {
+   "id": "WIKIBOOKS:202181",
+   "title": "Barbecue Potato Chips",
+   "url": "https://en.wikibooks.org/wiki/Cookbook:Barbecue_Potato_Chips",
+   "licence": "CC BY-SA (Wikibooks Cookbook)",
+   "heat_steps": [
+    {
+     "step": 4,
+     "action": "Fry",
+     "food": "potato",
+     "process": "PROC-000009 fry",
+     "family": "FAT_HEAT",
+     "medium": "PAN_CONTACT_OIL",
+     "duration_min": [
+      "4",
+      "5"
+     ],
+     "temperature_C": null,
+     "lid_state": null,
+     "food_T_typical_C": 100.0,
+     "thermal_dose_typical_min": 3.216
+    },
+    {
+     "step": 6,
+     "action": "fried",
+     "food": "potato",
+     "process": "PROC-000009 fry",
+     "family": "FAT_HEAT",
+     "medium": "PAN_CONTACT_OIL",
+     "duration_min": null,
+     "temperature_C": null,
+     "lid_state": null,
+     "food_T_typical_C": 100.0,
+     "thermal_dose_typical_min": 3.714
+    }
+   ],
+   "same_process": true
+  }
+ },
+ "pipeline": [
+  {
+   "id": "parse",
+   "label": "Read recipe",
+   "status": "done",
+   "detail": "3 steps recognised",
+   "ms": 37
+  },
+  {
+   "id": "state",
+   "label": "Build state",
+   "status": "done",
+   "detail": "4 food states · foods: potato, chips",
+   "ms": null
+  },
+  {
+   "id": "simulate",
+   "label": "Physics simulation",
+   "status": "done",
+   "detail": "Deep-fry (step 3, potato): food 100 °C simulated, 6 min stated",
+   "ms": null
+  },
+  {
+   "id": "evidence",
+   "label": "Evidence lookup",
+   "status": "done",
+   "detail": "route DIRECT · 1 applied, 0 near · claim packet built",
+   "ms": null
+  },
+  {
+   "id": "similar",
+   "label": "Similar recipes",
+   "status": "done",
+   "detail": "6831 similar of 612,903 recipes · reference: “Barbecue Potato Chips” (Wikibooks, same process)",
+   "ms": 787
+  },
+  {
+   "id": "model",
+   "label": "Ask model",
+   "status": "done",
+   "detail": "answered",
+   "ms": 23717
+  },
+  {
+   "id": "verify",
+   "label": "Verify",
+   "status": "done",
+   "detail": "claim verifier passed: LLM answer shown",
+   "ms": null
+  }
+ ],
+ "system": {
+  "status": "PACKET",
+  "route": "DIRECT",
+  "packet": {
+   "food": "potato",
+   "step": 3,
+   "action": "Deep-fry",
+   "target": "vitc",
+   "question_kind": "RETENTION_NUMERIC",
+   "route": "DIRECT",
+   "allowed_claims": [
+    "NUMERIC_FROM_CITED_EVIDENCE",
+    "QUALITATIVE_DIRECTION",
+    "ABSTAIN"
+   ],
+   "required_caveats": [
+    "STATE_UNKNOWN_ON_AXES: measurement method / platform",
+    "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM"
+   ],
+   "forbidden_claims": [
+    "NUMERIC_TRANSFER_FROM_NEAR_EVIDENCE",
+    "TREAT_UNKNOWN_AS_ZERO",
+    "UPGRADE_ROUTE_OR_COMPATIBILITY",
+    "ANY_NUMBER_WITHOUT_AN_EVIDENCE_ID"
+   ],
+   "evidence_ids": [
+    "EVD-002401"
+   ],
+   "evidence_values": [
+    "EVD-002401=80.0%"
+   ],
+   "near_evidence_ids": [],
+   "compatibility": {
+    "ax01_matrix": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "matrix (food id / species / food group / part / cultivar)",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax02_state_form_cut": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "state / form / cut (prior state; raw vs processed)",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax03_process": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "process",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax04_temperature": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "temperature (value + location: setpoint/medium/surface/core)",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax05_time": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "time",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax06_medium_heat-transfer_mode": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "medium / heat-transfer mode",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax07_ph": {
+     "axis": "pH",
+     "owner_step": "36A.3 (FDA/CFSAN 2003 via EXACT crosswalk; human verification still owed)",
+     "hard_exclusion": false,
+     "status": "EVALUABLE",
+     "reason": null,
+     "ph_low": 5.4,
+     "ph_high": 5.9,
+     "value_type": "INTERVAL",
+     "acidity": "LOW_ACID",
+     "item_as_printed": "Potatoes",
+     "basis": "FDA_PH_2003_VIA_AI_DRAFTED_CROSSWALK",
+     "source": "FDA/CFSAN Approximate pH of Foods and Food Products, Oct 2003 (webharvest.gov peth04, 2004-10-31)",
+     "source_sha256": "4580cc3d0188ec1c9e518e4b945d1bc8150fba9f9872b028d03d6b12599c7ac1",
+     "verify_status": "UNVERIFIED_CROSSWALK_AI_DRAFTED"
+    },
+    "ax10_target": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "target (SVAR canonical; equivalence status)",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax11_measurement_basis": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "measurement basis (fresh/dry weight; per raw/per cooked; %TR vs %AR; yield-corrected apparent retention)",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax12_measurement_method_platform": {
+     "status": "UNKNOWN",
+     "reason": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+     "axis": "measurement method / platform",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax13_source_tier_verification": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "source / tier / verification (reported for D1, not a match)",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    }
+   },
+   "selected_axes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12,
+    13
+   ],
+   "max_allowed_precision": 1,
+   "unknown_reasons": {
+    "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+   }
+  },
+  "state_index": 3,
+  "draft": "The cited evidence shows 80.0% vitamin C retention [EVD-002401]. The measurement method or platform for this value is not known (MEAS_HAS_3_ROWS_PE_METHOD_NULL).",
+  "draft_check": {
+   "ok": true,
+   "codes": [],
+   "violations": []
+  },
+  "final": "The cited evidence shows 80.0% vitamin C retention [EVD-002401]. The measurement method or platform for this value is not known (MEAS_HAS_3_ROWS_PE_METHOD_NULL).",
+  "used_template": false,
+  "draft_call": {
+   "status": "OK",
+   "ms": 23717
+  }
+ },
+ "plain": {
+  "status": "OK",
+  "text": "Deep-frying peeled potato chips at 180°C for 6 minutes typically destroys 50–70% of the vitamin C originally present in the raw tuber, leaving roughly 6–10 mg per 100 g of finished chips. The combined effects of peeling (which removes the nutrient-rich outer layer), high-temperature oxidation, and leaching into the oil account for the substantial loss.",
+  "ms": 50656,
+  "check": {
+   "ok": false,
+   "codes": [
+    "NUMBER_NOT_IN_EVIDENCE",
+    "NUMBER_WITHOUT_EVIDENCE_ID"
+   ],
+   "violations": [
+    {
+     "code": "NUMBER_NOT_IN_EVIDENCE",
+     "detail": "50 is not a value in ['80.0']"
+    },
+    {
+     "code": "NUMBER_WITHOUT_EVIDENCE_ID",
+     "detail": "50 is stated without an evidence id"
+    },
+    {
+     "code": "NUMBER_NOT_IN_EVIDENCE",
+     "detail": "70 is not a value in ['80.0']"
+    },
+    {
+     "code": "NUMBER_WITHOUT_EVIDENCE_ID",
+     "detail": "70 is stated without an evidence id"
+    },
+    {
+     "code": "NUMBER_NOT_IN_EVIDENCE",
+     "detail": "6 is not a value in ['80.0']"
+    },
+    {
+     "code": "NUMBER_WITHOUT_EVIDENCE_ID",
+     "detail": "6 is stated without an evidence id"
+    }
+   ]
+  },
+  "claimed_numbers": [
+   {
+    "number": "50",
+    "matches_packet_evidence_value": false
+   },
+   {
+    "number": "70",
+    "matches_packet_evidence_value": false
+   },
+   {
+    "number": "6",
+    "matches_packet_evidence_value": false
+   }
+  ]
+ },
+ "licence_hits": [],
+ "timing_ms": {
+  "pipeline": 37,
+  "similar": 787,
+  "total": 51508
+ },
+ "_run": {
+  "slug": "chips-deepfry-vitc",
+  "recipe_text": "Peel the potatoes and cut them into thin chips. Deep-fry the potatoes in oil at 180 C for 6 minutes.",
+  "question": "How much vitamin C remains in the potatoes after this recipe?",
+  "requested_at_utc": "2026-11-23T04:49:21+00:00",
+  "repo_commit": "9b06202",
+  "endpoint": "POST 127.0.0.1:8770/api/live",
+  "self_written": true
+ }
+}
