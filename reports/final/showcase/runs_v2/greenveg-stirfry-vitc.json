@@ -1,0 +1,950 @@
+{
+ "labels": [
+  "DIAGNOSTIC_ONLY",
+  "NO_GOLD",
+  "LIVE_LLM_OUTPUT_UNVERIFIED_EXCEPT_BY_CLAIM_VERIFIER"
+ ],
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "question": "How much vitamin C remains in the green veg after this recipe?",
+ "mode": "NUTRIENT",
+ "parsed": {
+  "target": "vitc",
+  "question_kind": "RETENTION_NUMERIC",
+  "food": "green veg",
+  "foods": [
+   "green veg"
+  ]
+ },
+ "states": [
+  {
+   "index": 0,
+   "food": "green veg",
+   "step": 1,
+   "action": "Chop"
+  },
+  {
+   "index": 1,
+   "food": "green veg",
+   "step": 2,
+   "action": "Stir-fry"
+  }
+ ],
+ "trace": [
+  {
+   "step": 1,
+   "action": "Chop",
+   "food": "green veg",
+   "known": {
+    "process": "PROC-000043 chop",
+    "family": "MECHANICAL_CUT",
+    "lot_members": [
+     "green veg"
+    ],
+    "cell_integrity": "CUT",
+    "is_heat_step": false,
+    "heat_steps_so_far": 0,
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "hot_aqueous_minutes": 0.0,
+    "hot_fat_minutes": 0.0
+   },
+   "unknown": {
+    "salt_present": "NO_RECOGNIZED_MARKER",
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lipid_present": "NO_RECOGNIZED_MARKER",
+    "aqueous_present": "NO_RECOGNIZED_MARKER",
+    "contact_phase": "MEDIUM_UNKNOWN",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "medium": "UNKNOWN",
+    "temperature_C": "UNKNOWN",
+    "duration_min": "UNKNOWN",
+    "lid_state": "UNKNOWN",
+    "piece_size_class": "UNKNOWN",
+    "matrix_class": "UNKNOWN",
+    "start_mode": "UNKNOWN",
+    "thermal_state": "NOT_A_HEAT_EVENT",
+    "food_T_typical_C": "NOT_A_HEAT_EVENT",
+    "moisture_cap_C": "NOT_A_HEAT_EVENT",
+    "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+    "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  },
+  {
+   "step": 2,
+   "action": "Stir-fry",
+   "food": "green veg",
+   "known": {
+    "process": "PROC-000010 stir-fry",
+    "family": "FAT_HEAT",
+    "lot_members": [
+     "green veg",
+     "oil"
+    ],
+    "cell_integrity": "CUT",
+    "is_heat_step": true,
+    "heat_steps_so_far": 1,
+    "lipid_present": true,
+    "contact_phase": "LIPID",
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "medium": "PAN_CONTACT_OIL",
+    "duration_min": "3",
+    "piece_size_class": "CHOPPED",
+    "hot_aqueous_minutes": 0.0,
+    "hot_fat_minutes": 3.0,
+    "thermal_state": "SCENARIO_COMPUTED",
+    "food_T_typical_C": 100.0,
+    "moisture_cap_C": 100.0,
+    "thermal_dose_typical_min": 0.267,
+    "cumulative_thermal_dose_min": 0.267
+   },
+   "unknown": {
+    "salt_present": "NO_RECOGNIZED_MARKER",
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "aqueous_present": "NO_RECOGNIZED_MARKER",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "temperature_C": "NO_TEMPERATURE_STATED",
+    "lid_state": "NO_LID_CUE",
+    "matrix_class": "NO_FOOD_GROUP",
+    "start_mode": "NO_START_CUE",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  }
+ ],
+ "coverage": [
+  {
+   "step": 1,
+   "action": "Chop",
+   "food": "green veg",
+   "counts": {
+    "FILLED": 10,
+    "NOT_APPLICABLE": 5,
+    "UNKNOWN": 14
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000043 chop",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "MECHANICAL_CUT",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "green veg"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "CUT",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": false,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 0,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "MEDIUM_UNKNOWN"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_HEATED_YET"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "action": "Stir-fry",
+   "food": "green veg",
+   "counts": {
+    "FILLED": 20,
+    "NOT_APPLICABLE": 0,
+    "UNKNOWN": 9
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000010 stir-fry",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "FAT_HEAT",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "green veg",
+      "oil"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "CUT",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": true,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 1,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "FILLED",
+     "value": true,
+     "source": "MARKER_TABLE_V2:ING-000071; USDA_SR_LEGACY_2018_04:fdc:172370:fat_g_per_100g=100; PHYSICS_V06_L1:PAN_CONTACT_OIL"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "FILLED",
+     "value": "LIPID",
+     "source": "CONTEXT_AXES_V12"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "PAN_CONTACT_OIL",
+     "source": "PROCESS_DEFINITION"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_TEMPERATURE_STATED"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "3",
+     "source": "TEXT_STATED"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "CHOPPED",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_FOOD_GROUP"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_START_CUE"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 3.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": "SCENARIO_COMPUTED",
+     "source": "PHYSICS_V06_L2"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 100.0,
+     "source": "SCENARIO_DEFAULT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 100.0,
+     "source": "SCENARIO_DEFAULT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 0.267,
+     "source": "SCENARIO_DEFAULT"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": 0.267,
+     "source": "SUM_SCENARIO"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  }
+ ],
+ "context": null,
+ "evidence": [
+  {
+   "id": "EVD-002999",
+   "role": "applied",
+   "source_family_id": "USDA-RETN-R6",
+   "source_id": "SRC-000001",
+   "matrix": {
+    "food_group": "Vegetables and Vegetable Products",
+    "form": null,
+    "ingredient_id": "ING-000800",
+    "initial_state": null,
+    "raw_name": "VEG,GREENS"
+   },
+   "process": {
+    "condition_id": "COND-000116",
+    "medium": null,
+    "modifiers": {},
+    "process_id": "PROC-000010",
+    "raw_name": "VEG,GREENS,STIR FRY",
+    "step_process_ids": [
+     "PROC-000010"
+    ],
+    "steps": [
+     "stir-fry"
+    ]
+   },
+   "target": {
+    "basis": "RETENTION_TR_OR_AR",
+    "raw_name": "Vitamin C, total ascorbic acid",
+    "state_variable_id": "SVAR-000009"
+   },
+   "tier": "E3",
+   "design": "DATABASE_AGGREGATE"
+  }
+ ],
+ "similar": {
+  "search": {
+   "query_foods": [
+    "green veg"
+   ],
+   "query_processes": [
+    "stir-fry"
+   ],
+   "counts": {
+    "A1_BBC_GOOD_FOOD": 102,
+    "FOODCOM": 1126,
+    "GUTENBERG_SEGMENT": 206
+   },
+   "shown": [
+    {
+     "id": "WIKIBOOKS:204561",
+     "family": "WIKIBOOKS",
+     "title": "Beef Stir-Fry",
+     "score": 0.231,
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Beef_Stir-Fry",
+     "licence": "CC BY-SA (Wikibooks Cookbook)",
+     "steps_available": true
+    },
+    {
+     "id": "WIKIBOOKS:96737",
+     "family": "WIKIBOOKS",
+     "title": "Green Bean Casserole",
+     "score": 0.204,
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Green_Bean_Casserole",
+     "licence": "CC BY-SA (Wikibooks Cookbook)",
+     "steps_available": true
+    },
+    {
+     "id": "REC-067064",
+     "family": "GUTENBERG_SEGMENT",
+     "title": "Greens",
+     "score": 0.467,
+     "url": null,
+     "licence": "Public domain (Project Gutenberg)",
+     "steps_available": false
+    },
+    {
+     "id": "REC-047159",
+     "family": "GUTENBERG_SEGMENT",
+     "title": "Green",
+     "score": 0.467,
+     "url": null,
+     "licence": "Public domain (Project Gutenberg)",
+     "steps_available": false
+    }
+   ],
+   "searched": 612903,
+   "min_score": 0.25,
+   "reference_id": "WIKIBOOKS:204561",
+   "reference_candidates": [
+    "WIKIBOOKS:204561",
+    "WIKIBOOKS:96737",
+    "WIKIBOOKS:252224",
+    "WIKIBOOKS:150999",
+    "WIKIBOOKS:202410"
+   ]
+  },
+  "reference": {
+   "id": "WIKIBOOKS:204561",
+   "title": "Beef Stir-Fry",
+   "url": "https://en.wikibooks.org/wiki/Cookbook:Beef_Stir-Fry",
+   "licence": "CC BY-SA (Wikibooks Cookbook)",
+   "heat_steps": [
+    {
+     "step": 4,
+     "action": "cook",
+     "food": "garlic",
+     "process": "PROC-000031 cook",
+     "family": "HEAT_GENERAL",
+     "medium": null,
+     "duration_min": null,
+     "temperature_C": null,
+     "lid_state": null,
+     "food_T_typical_C": null,
+     "thermal_dose_typical_min": null
+    },
+    {
+     "step": 15,
+     "action": "Stir-fry",
+     "food": "garlic",
+     "process": "PROC-000010 stir-fry",
+     "family": "FAT_HEAT",
+     "medium": "PAN_CONTACT_OIL",
+     "duration_min": null,
+     "temperature_C": null,
+     "lid_state": null,
+     "food_T_typical_C": 100.0,
+     "thermal_dose_typical_min": null
+    },
+    {
+     "step": 19,
+     "action": "toasted",
+     "food": "sesame seeds",
+     "process": "PROC-000004 toast",
+     "family": "DRY_HEAT",
+     "medium": "RADIANT",
+     "duration_min": null,
+     "temperature_C": null,
+     "lid_state": null,
+     "food_T_typical_C": null,
+     "thermal_dose_typical_min": null
+    }
+   ],
+   "same_process": true
+  }
+ },
+ "pipeline": [
+  {
+   "id": "parse",
+   "label": "Read recipe",
+   "status": "done",
+   "detail": "2 steps recognised",
+   "ms": 32
+  },
+  {
+   "id": "state",
+   "label": "Build state",
+   "status": "done",
+   "detail": "2 food states · foods: green veg",
+   "ms": null
+  },
+  {
+   "id": "simulate",
+   "label": "Physics simulation",
+   "status": "done",
+   "detail": "Stir-fry (step 2, green veg): food 100 °C simulated, thermal dose 0.267 min simulated, 3 min stated",
+   "ms": null
+  },
+  {
+   "id": "evidence",
+   "label": "Evidence lookup",
+   "status": "done",
+   "detail": "route DIRECT · 1 applied, 0 near · claim packet built",
+   "ms": null
+  },
+  {
+   "id": "similar",
+   "label": "Similar recipes",
+   "status": "done",
+   "detail": "1434 similar of 612,903 recipes · reference: “Beef Stir-Fry” (Wikibooks, same process)",
+   "ms": 1081
+  },
+  {
+   "id": "model",
+   "label": "Ask model",
+   "status": "done",
+   "detail": "answered",
+   "ms": 3254
+  },
+  {
+   "id": "verify",
+   "label": "Verify",
+   "status": "done",
+   "detail": "claim verifier passed: LLM answer shown",
+   "ms": null
+  }
+ ],
+ "system": {
+  "status": "PACKET",
+  "route": "DIRECT",
+  "packet": {
+   "food": "green veg",
+   "step": 2,
+   "action": "Stir-fry",
+   "target": "vitc",
+   "question_kind": "RETENTION_NUMERIC",
+   "route": "DIRECT",
+   "allowed_claims": [
+    "NUMERIC_FROM_CITED_EVIDENCE",
+    "QUALITATIVE_DIRECTION",
+    "ABSTAIN"
+   ],
+   "required_caveats": [
+    "STATE_UNKNOWN_ON_AXES: temperature, pH, measurement method / platform",
+    "FROZEN_ROUTER_REASONS: TARGET_PRESENCE_UNKNOWN, DOMAIN_UNKNOWN, EVIDENCE_PREEMPTS, INPUT_UNOBSERVED"
+   ],
+   "forbidden_claims": [
+    "NUMERIC_TRANSFER_FROM_NEAR_EVIDENCE",
+    "TREAT_UNKNOWN_AS_ZERO",
+    "UPGRADE_ROUTE_OR_COMPATIBILITY",
+    "ANY_NUMBER_WITHOUT_AN_EVIDENCE_ID"
+   ],
+   "evidence_ids": [
+    "EVD-002999"
+   ],
+   "evidence_values": [
+    "EVD-002999=85.0%"
+   ],
+   "near_evidence_ids": [],
+   "compatibility": {
+    "ax01_matrix": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "matrix (food id / species / food group / part / cultivar)",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax02_state_form_cut": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "state / form / cut (prior state; raw vs processed)",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax03_process": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "process",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax04_temperature": {
+     "status": "UNKNOWN",
+     "reason": "NO_TEMPERATURE_STATED",
+     "axis": "temperature (value + location: setpoint/medium/surface/core)",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax05_time": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "time",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax06_medium_heat-transfer_mode": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "medium / heat-transfer mode",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax07_ph": {
+     "axis": "pH",
+     "owner_step": "36A.3 (FDA/CFSAN 2003 via EXACT crosswalk; human verification still owed)",
+     "hard_exclusion": false,
+     "status": "UNKNOWN",
+     "reason": "NO_PH_BAND_FOR_THIS_INGREDIENT"
+    },
+    "ax10_target": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "target (SVAR canonical; equivalence status)",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax11_measurement_basis": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "measurement basis (fresh/dry weight; per raw/per cooked; %TR vs %AR; yield-corrected apparent retention)",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax12_measurement_method_platform": {
+     "status": "UNKNOWN",
+     "reason": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+     "axis": "measurement method / platform",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax13_source_tier_verification": {
+     "status": "NOT_EVALUATED",
+     "reason": "NOT_SCORED_BY_ROUTER",
+     "axis": "source / tier / verification (reported for D1, not a match)",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    }
+   },
+   "selected_axes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12,
+    13
+   ],
+   "max_allowed_precision": 1,
+   "unknown_reasons": {
+    "ax04_temperature": "NO_TEMPERATURE_STATED",
+    "ax07_ph": "NO_PH_BAND_FOR_THIS_INGREDIENT",
+    "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL"
+   }
+  },
+  "state_index": 1,
+  "draft": "The evidence indicates 85.0% of vitamin C remains in the green veg after stir‑frying [EVD-002999]. However, the temperature, pH, and measurement method/platform are not known from the available evidence.",
+  "draft_check": {
+   "ok": true,
+   "codes": [],
+   "violations": []
+  },
+  "final": "The evidence indicates 85.0% of vitamin C remains in the green veg after stir‑frying [EVD-002999]. However, the temperature, pH, and measurement method/platform are not known from the available evidence.",
+  "used_template": false,
+  "draft_call": {
+   "status": "OK",
+   "ms": 3254
+  }
+ },
+ "plain": {
+  "status": "OK",
+  "text": "Vitamin C retention after stir-frying green vegetables for 3 minutes typically ranges from 60-80% of the original content, as the short cooking time and minimal water contact limit losses compared to boiling. However, chopping the vegetables beforehand increases surface area exposure to oxygen and light, which can degrade an additional 10-20% of vitamin C before cooking even begins.",
+  "ms": 2038,
+  "check": {
+   "ok": false,
+   "codes": [
+    "NUMBER_NOT_IN_EVIDENCE",
+    "NUMBER_WITHOUT_EVIDENCE_ID"
+   ],
+   "violations": [
+    {
+     "code": "NUMBER_NOT_IN_EVIDENCE",
+     "detail": "60 is not a value in ['85.0']"
+    },
+    {
+     "code": "NUMBER_WITHOUT_EVIDENCE_ID",
+     "detail": "60 is stated without an evidence id"
+    },
+    {
+     "code": "NUMBER_NOT_IN_EVIDENCE",
+     "detail": "10 is not a value in ['85.0']"
+    },
+    {
+     "code": "NUMBER_WITHOUT_EVIDENCE_ID",
+     "detail": "10 is stated without an evidence id"
+    }
+   ]
+  },
+  "claimed_numbers": [
+   {
+    "number": "60",
+    "matches_packet_evidence_value": false
+   },
+   {
+    "number": "10",
+    "matches_packet_evidence_value": false
+   }
+  ]
+ },
+ "licence_hits": [],
+ "timing_ms": {
+  "pipeline": 32,
+  "similar": 1081,
+  "total": 4397
+ },
+ "_run": {
+  "slug": "greenveg-stirfry-vitc",
+  "recipe_text": "Chop the green veg. Stir-fry the green veg in oil for 3 minutes.",
+  "question": "How much vitamin C remains in the green veg after this recipe?",
+  "requested_at_utc": "2026-11-23T04:51:23+00:00",
+  "repo_commit": "9b06202",
+  "endpoint": "POST 127.0.0.1:8770/api/live",
+  "self_written": true
+ }
+}
