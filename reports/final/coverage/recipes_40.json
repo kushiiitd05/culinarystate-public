@@ -1,0 +1,242 @@
+[
+  {
+    "id": "vitc-01",
+    "food": "broccoli",
+    "recipe": "Cut the broccoli into florets. Boil the broccoli in water for 5 minutes.",
+    "question": "How much vitamin C remains in the broccoli after this recipe?"
+  },
+  {
+    "id": "vitc-02",
+    "food": "broccoli",
+    "recipe": "Cut the broccoli into florets. Steam the broccoli for 5 minutes.",
+    "question": "How much vitamin C remains in the broccoli after this recipe?"
+  },
+  {
+    "id": "vitc-03",
+    "food": "spinach",
+    "recipe": "Wash the spinach. Boil the spinach in water for 3 minutes.",
+    "question": "How much vitamin C remains in the spinach after this recipe?"
+  },
+  {
+    "id": "vitc-04",
+    "food": "cabbage",
+    "recipe": "Shred the cabbage. Boil the cabbage in water for 10 minutes.",
+    "question": "How much vitamin C remains in the cabbage after this recipe?"
+  },
+  {
+    "id": "vitc-05",
+    "food": "cauliflower",
+    "recipe": "Cut the cauliflower into florets. Boil the cauliflower in water for 8 minutes.",
+    "question": "How much vitamin C remains in the cauliflower after this recipe?"
+  },
+  {
+    "id": "vitc-06",
+    "food": "peas",
+    "recipe": "Boil the peas in water for 4 minutes.",
+    "question": "How much vitamin C remains in the peas after this recipe?"
+  },
+  {
+    "id": "vitc-07",
+    "food": "green beans",
+    "recipe": "Trim the green beans. Boil the green beans in water for 6 minutes.",
+    "question": "How much vitamin C remains in the green beans after this recipe?"
+  },
+  {
+    "id": "vitc-08",
+    "food": "carrots",
+    "recipe": "Slice the carrots. Boil the carrots in water for 10 minutes.",
+    "question": "How much vitamin C remains in the carrots after this recipe?"
+  },
+  {
+    "id": "vitc-09",
+    "food": "kale",
+    "recipe": "Chop the kale. Boil the kale in water for 5 minutes.",
+    "question": "How much vitamin C remains in the kale after this recipe?"
+  },
+  {
+    "id": "vitc-10",
+    "food": "peppers",
+    "recipe": "Slice the peppers. Roast the peppers in the oven at 200 C for 25 minutes.",
+    "question": "How much vitamin C remains in the peppers after this recipe?"
+  },
+  {
+    "id": "vitc-11",
+    "food": "peppers",
+    "recipe": "Slice the peppers. Fry the peppers in oil for 5 minutes.",
+    "question": "How much vitamin C remains in the peppers after this recipe?"
+  },
+  {
+    "id": "vitc-12",
+    "food": "potatoes",
+    "recipe": "Peel the potatoes. Boil the potatoes in water for 20 minutes.",
+    "question": "How much vitamin C remains in the potatoes after this recipe?"
+  },
+  {
+    "id": "vitc-13",
+    "food": "potatoes",
+    "recipe": "Boil the whole potatoes in water for 25 minutes.",
+    "question": "How much vitamin C remains in the potatoes after this recipe?"
+  },
+  {
+    "id": "vitc-14",
+    "food": "potatoes",
+    "recipe": "Bake the potatoes in the oven at 200 C for 60 minutes.",
+    "question": "How much vitamin C remains in the potatoes after this recipe?"
+  },
+  {
+    "id": "vitc-15",
+    "food": "potatoes",
+    "recipe": "Bake the potatoes in their skins in the oven at 200 C for 60 minutes.",
+    "question": "How much vitamin C remains in the potatoes after this recipe?"
+  },
+  {
+    "id": "vitc-16",
+    "food": "potatoes",
+    "recipe": "Fry the potatoes in oil for 10 minutes.",
+    "question": "How much vitamin C remains in the potatoes after this recipe?"
+  },
+  {
+    "id": "vitc-17",
+    "food": "potatoes",
+    "recipe": "Peel the potatoes. Boil the potatoes in water for 10 minutes. Fry the potatoes in oil for 8 minutes.",
+    "question": "How much vitamin C remains in the potatoes after this recipe?"
+  },
+  {
+    "id": "vitc-18",
+    "food": "sweet potatoes",
+    "recipe": "Peel the sweet potatoes. Boil the sweet potatoes in water for 20 minutes.",
+    "question": "How much vitamin C remains in the sweet potatoes after this recipe?"
+  },
+  {
+    "id": "vitc-19",
+    "food": "sweet potatoes",
+    "recipe": "Peel the sweet potatoes. Boil the sweet potatoes in water for 20 minutes. Drain the sweet potatoes.",
+    "question": "How much vitamin C remains in the sweet potatoes after this recipe?"
+  },
+  {
+    "id": "vitc-20",
+    "food": "sweet potatoes",
+    "recipe": "Bake the sweet potatoes in the oven at 200 C for 50 minutes.",
+    "question": "How much vitamin C remains in the sweet potatoes after this recipe?"
+  },
+  {
+    "id": "vitc-21",
+    "food": "tomatoes",
+    "recipe": "Dice the tomatoes. Boil the tomatoes in water for 15 minutes.",
+    "question": "How much vitamin C remains in the tomatoes after this recipe?"
+  },
+  {
+    "id": "vitc-22",
+    "food": "tomatoes",
+    "recipe": "Dice the tomatoes. Boil the tomatoes in water with salt for 15 minutes.",
+    "question": "How much vitamin C remains in the tomatoes after this recipe?"
+  },
+  {
+    "id": "vitc-23",
+    "food": "tomatoes",
+    "recipe": "Dice the tomatoes. Boil the tomatoes in water with the lid on for 15 minutes.",
+    "question": "How much vitamin C remains in the tomatoes after this recipe?"
+  },
+  {
+    "id": "vitc-24",
+    "food": "tomatoes",
+    "recipe": "Slice the tomatoes. Fry the tomatoes in olive oil for 8 minutes.",
+    "question": "How much vitamin C remains in the tomatoes after this recipe?"
+  },
+  {
+    "id": "vitc-25",
+    "food": "tomatoes",
+    "recipe": "Halve the tomatoes. Grill the tomatoes for 8 minutes.",
+    "question": "How much vitamin C remains in the tomatoes after this recipe?"
+  },
+  {
+    "id": "vitc-26",
+    "food": "tomatoes",
+    "recipe": "Halve the tomatoes. Bake the tomatoes in the oven at 180 C for 30 minutes.",
+    "question": "How much vitamin C remains in the tomatoes after this recipe?"
+  },
+  {
+    "id": "vitc-27",
+    "food": "tomatoes",
+    "recipe": "Chop the tomatoes. Simmer the tomatoes for 20 minutes.",
+    "question": "How much vitamin C remains in the tomatoes after this recipe?"
+  },
+  {
+    "id": "vitc-28",
+    "food": "tomatoes",
+    "recipe": "Chop the tomatoes. Stew the tomatoes in a covered pot for 20 minutes.",
+    "question": "How much vitamin C remains in the tomatoes after this recipe?"
+  },
+  {
+    "id": "vitc-29",
+    "food": "onions",
+    "recipe": "Slice the onions. Fry the onions in oil for 10 minutes.",
+    "question": "How much vitamin C remains in the onions after this recipe?"
+  },
+  {
+    "id": "vitc-30",
+    "food": "zucchini",
+    "recipe": "Slice the zucchini. Fry the zucchini in oil for 5 minutes.",
+    "question": "How much vitamin C remains in the zucchini after this recipe?"
+  },
+  {
+    "id": "vitc-31",
+    "food": "mushrooms",
+    "recipe": "Slice the mushrooms. Fry the mushrooms in butter for 6 minutes.",
+    "question": "How much vitamin C remains in the mushrooms after this recipe?"
+  },
+  {
+    "id": "vitc-32",
+    "food": "asparagus",
+    "recipe": "Trim the asparagus. Boil the asparagus in water for 5 minutes.",
+    "question": "How much vitamin C remains in the asparagus after this recipe?"
+  },
+  {
+    "id": "vitc-33",
+    "food": "brussels sprouts",
+    "recipe": "Halve the brussels sprouts. Roast the brussels sprouts in the oven at 200 C for 25 minutes.",
+    "question": "How much vitamin C remains in the brussels sprouts after this recipe?"
+  },
+  {
+    "id": "vitc-34",
+    "food": "corn",
+    "recipe": "Boil the corn in water for 8 minutes.",
+    "question": "How much vitamin C remains in the corn after this recipe?"
+  },
+  {
+    "id": "vitc-35",
+    "food": "okra",
+    "recipe": "Slice the okra. Boil the okra in water for 8 minutes.",
+    "question": "How much vitamin C remains in the okra after this recipe?"
+  },
+  {
+    "id": "vitc-36",
+    "food": "turnips",
+    "recipe": "Dice the turnips. Boil the turnips in water for 15 minutes.",
+    "question": "How much vitamin C remains in the turnips after this recipe?"
+  },
+  {
+    "id": "vitc-37",
+    "food": "beets",
+    "recipe": "Boil the beets in water for 40 minutes.",
+    "question": "How much vitamin C remains in the beets after this recipe?"
+  },
+  {
+    "id": "vitc-38",
+    "food": "eggplant",
+    "recipe": "Slice the eggplant. Bake the eggplant in the oven at 200 C for 25 minutes.",
+    "question": "How much vitamin C remains in the eggplant after this recipe?"
+  },
+  {
+    "id": "vitc-39",
+    "food": "spinach",
+    "recipe": "Wash the spinach. Fry the spinach in oil for 2 minutes.",
+    "question": "How much vitamin C remains in the spinach after this recipe?"
+  },
+  {
+    "id": "vitc-40",
+    "food": "cabbage",
+    "recipe": "Shred the cabbage. Fry the cabbage in oil for 6 minutes.",
+    "question": "How much vitamin C remains in the cabbage after this recipe?"
+  }
+]
