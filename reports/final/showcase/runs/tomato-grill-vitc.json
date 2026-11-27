@@ -1,0 +1,924 @@
+{
+ "labels": [
+  "DIAGNOSTIC_ONLY",
+  "NO_GOLD",
+  "LIVE_LLM_OUTPUT_UNVERIFIED_EXCEPT_BY_CLAIM_VERIFIER"
+ ],
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "question": "What percentage of the vitamin C is left in the tomatoes after grilling?",
+ "mode": "NUTRIENT",
+ "parsed": {
+  "target": "vitc",
+  "question_kind": "RETENTION_NUMERIC",
+  "food": "tomato",
+  "foods": [
+   "tomato"
+  ]
+ },
+ "states": [
+  {
+   "index": 0,
+   "food": "tomato",
+   "step": 1,
+   "action": "Halve"
+  },
+  {
+   "index": 1,
+   "food": "tomato",
+   "step": 2,
+   "action": "Grill"
+  }
+ ],
+ "trace": [
+  {
+   "step": 1,
+   "action": "Halve",
+   "food": "tomato",
+   "known": {
+    "process": "PROC-000047 halve",
+    "family": "MECHANICAL_CUT",
+    "lot_members": [
+     "tomato"
+    ],
+    "cell_integrity": "CUT",
+    "is_heat_step": false,
+    "heat_steps_so_far": 0,
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "hot_aqueous_minutes": 0.0,
+    "hot_fat_minutes": 0.0
+   },
+   "unknown": {
+    "salt_present": "NO_RECOGNIZED_MARKER",
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lipid_present": "NO_RECOGNIZED_MARKER",
+    "aqueous_present": "NO_RECOGNIZED_MARKER",
+    "contact_phase": "MEDIUM_UNKNOWN",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "medium": "UNKNOWN",
+    "temperature_C": "UNKNOWN",
+    "duration_min": "UNKNOWN",
+    "lid_state": "UNKNOWN",
+    "piece_size_class": "UNKNOWN",
+    "matrix_class": "UNKNOWN",
+    "start_mode": "UNKNOWN",
+    "thermal_state": "NOT_A_HEAT_EVENT",
+    "food_T_typical_C": "NOT_A_HEAT_EVENT",
+    "moisture_cap_C": "NOT_A_HEAT_EVENT",
+    "thermal_dose_typical_min": "NOT_A_HEAT_EVENT",
+    "cumulative_thermal_dose_min": "NOT_HEATED_YET",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  },
+  {
+   "step": 2,
+   "action": "Grill",
+   "food": "tomato",
+   "known": {
+    "process": "PROC-000003 grill",
+    "family": "DRY_HEAT",
+    "lot_members": [
+     "tomato"
+    ],
+    "cell_integrity": "CUT",
+    "is_heat_step": true,
+    "heat_steps_so_far": 1,
+    "contact_phase": "AIR",
+    "salt_exposure_before": false,
+    "acid_exposure_before": false,
+    "medium": "RADIANT",
+    "duration_min": "8",
+    "piece_size_class": "HALVED",
+    "matrix_class": "VEGETABLE",
+    "hot_aqueous_minutes": 0.0,
+    "hot_fat_minutes": 0.0,
+    "thermal_state": "UNSUPPORTED_MEDIUM"
+   },
+   "unknown": {
+    "salt_present": "NO_RECOGNIZED_MARKER",
+    "acid_present": "NO_RECOGNIZED_MARKER",
+    "lipid_present": "NO_RECOGNIZED_MARKER",
+    "aqueous_present": "NO_RECOGNIZED_MARKER",
+    "lot_acidity_band": "LOT_PH_NOT_COMPUTED",
+    "temperature_C": "NO_TEMPERATURE_STATED",
+    "lid_state": "NO_LID_CUE",
+    "start_mode": "NO_START_CUE",
+    "food_T_typical_C": "UNSUPPORTED_MEDIUM",
+    "moisture_cap_C": "UNSUPPORTED_MEDIUM",
+    "thermal_dose_typical_min": "DOSE_NOT_COMPUTED",
+    "cumulative_thermal_dose_min": "DOSE_NOT_COMPUTED",
+    "oxygen_exposure_proxy": "NO_LID_CUE"
+   }
+  }
+ ],
+ "coverage": [
+  {
+   "step": 1,
+   "action": "Halve",
+   "food": "tomato",
+   "counts": {
+    "FILLED": 10,
+    "NOT_APPLICABLE": 5,
+    "UNKNOWN": 14
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000047 halve",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "MECHANICAL_CUT",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "tomato"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "CUT",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": false,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 0,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "MEDIUM_UNKNOWN"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNKNOWN"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_A_HEAT_EVENT"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "NOT_APPLICABLE",
+     "value": null,
+     "source": "NOT_HEATED_YET"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "action": "Grill",
+   "food": "tomato",
+   "counts": {
+    "FILLED": 16,
+    "NOT_APPLICABLE": 0,
+    "UNKNOWN": 13
+   },
+   "cells": [
+    {
+     "field": "process",
+     "group": "process",
+     "status": "FILLED",
+     "value": "PROC-000003 grill",
+     "source": "RUNG_A"
+    },
+    {
+     "field": "family",
+     "group": "process",
+     "status": "FILLED",
+     "value": "DRY_HEAT",
+     "source": "PROC_LEDGER"
+    },
+    {
+     "field": "lot_members",
+     "group": "process",
+     "status": "FILLED",
+     "value": [
+      "tomato"
+     ],
+     "source": "RUNG_A_LOT"
+    },
+    {
+     "field": "cell_integrity",
+     "group": "process",
+     "status": "FILLED",
+     "value": "CUT",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "is_heat_step",
+     "group": "process",
+     "status": "FILLED",
+     "value": true,
+     "source": "PHYSICS_V06_L1"
+    },
+    {
+     "field": "heat_steps_so_far",
+     "group": "process",
+     "status": "FILLED",
+     "value": 1,
+     "source": "LINEAGE+PHYSICS_V06_HEAT_FLAG"
+    },
+    {
+     "field": "salt_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "acid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "lipid_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "aqueous_present",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_RECOGNIZED_MARKER"
+    },
+    {
+     "field": "contact_phase",
+     "group": "composition",
+     "status": "FILLED",
+     "value": "AIR",
+     "source": "CONTEXT_AXES_V12"
+    },
+    {
+     "field": "salt_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "acid_exposure_before",
+     "group": "composition",
+     "status": "FILLED",
+     "value": false,
+     "source": "LINEAGE_C_T"
+    },
+    {
+     "field": "lot_acidity_band",
+     "group": "composition",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "LOT_PH_NOT_COMPUTED"
+    },
+    {
+     "field": "medium",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "RADIANT",
+     "source": "PROCESS_DEFINITION"
+    },
+    {
+     "field": "temperature_C",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_TEMPERATURE_STATED"
+    },
+    {
+     "field": "duration_min",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "8",
+     "source": "TEXT_STATED"
+    },
+    {
+     "field": "lid_state",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    },
+    {
+     "field": "piece_size_class",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "HALVED",
+     "source": "CUT_HISTORY"
+    },
+    {
+     "field": "matrix_class",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": "VEGETABLE",
+     "source": "FOOD_GROUP"
+    },
+    {
+     "field": "start_mode",
+     "group": "conditions",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_START_CUE"
+    },
+    {
+     "field": "hot_aqueous_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "hot_fat_minutes",
+     "group": "conditions",
+     "status": "FILLED",
+     "value": 0.0,
+     "source": "SUM_TEXT_STATED"
+    },
+    {
+     "field": "thermal_state",
+     "group": "simulation",
+     "status": "FILLED",
+     "value": "UNSUPPORTED_MEDIUM",
+     "source": "PHYSICS_V06_L2"
+    },
+    {
+     "field": "food_T_typical_C",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNSUPPORTED_MEDIUM"
+    },
+    {
+     "field": "moisture_cap_C",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "UNSUPPORTED_MEDIUM"
+    },
+    {
+     "field": "thermal_dose_typical_min",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "DOSE_NOT_COMPUTED"
+    },
+    {
+     "field": "cumulative_thermal_dose_min",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "DOSE_NOT_COMPUTED"
+    },
+    {
+     "field": "oxygen_exposure_proxy",
+     "group": "simulation",
+     "status": "UNKNOWN",
+     "value": null,
+     "source": "NO_LID_CUE"
+    }
+   ]
+  }
+ ],
+ "context": null,
+ "evidence": [],
+ "similar": {
+  "search": {
+   "query_foods": [
+    "tomato"
+   ],
+   "query_processes": [
+    "grill"
+   ],
+   "counts": {
+    "A1_BBC_GOOD_FOOD": 228,
+    "FOODCOM": 8898,
+    "GUTENBERG_SEGMENT": 1383,
+    "WIKIBOOKS": 26
+   },
+   "shown": [
+    {
+     "id": "WIKIBOOKS:7261",
+     "family": "WIKIBOOKS",
+     "title": "Tomato Salad",
+     "score": 0.361,
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Tomato_Salad",
+     "licence": "CC BY-SA (Wikibooks Cookbook)",
+     "steps_available": true
+    },
+    {
+     "id": "WIKIBOOKS:199080",
+     "family": "WIKIBOOKS",
+     "title": "Cucumber and Tomato Salad",
+     "score": 0.329,
+     "url": "https://en.wikibooks.org/wiki/Cookbook:Cucumber_and_Tomato_Salad",
+     "licence": "CC BY-SA (Wikibooks Cookbook)",
+     "steps_available": true
+    },
+    {
+     "id": "REC-088793",
+     "family": "GUTENBERG_SEGMENT",
+     "title": "Tomato",
+     "score": 0.778,
+     "url": null,
+     "licence": "Public domain (Project Gutenberg)",
+     "steps_available": false
+    },
+    {
+     "id": "REC-016815",
+     "family": "GUTENBERG_SEGMENT",
+     "title": "Tomatoes",
+     "score": 0.778,
+     "url": null,
+     "licence": "Public domain (Project Gutenberg)",
+     "steps_available": false
+    }
+   ],
+   "searched": 612903,
+   "min_score": 0.25,
+   "reference_id": "WIKIBOOKS:7261",
+   "reference_candidates": [
+    "WIKIBOOKS:7261",
+    "WIKIBOOKS:199080",
+    "WIKIBOOKS:82978",
+    "WIKIBOOKS:5077",
+    "WIKIBOOKS:365693"
+   ]
+  },
+  "reference": {
+   "id": "WIKIBOOKS:7261",
+   "title": "Tomato Salad",
+   "url": "https://en.wikibooks.org/wiki/Cookbook:Tomato_Salad",
+   "licence": "CC BY-SA (Wikibooks Cookbook)",
+   "heat_steps": [
+    {
+     "step": 2,
+     "action": "Boil",
+     "food": "onion",
+     "process": "PROC-000019 boil",
+     "family": "WET_HEAT",
+     "medium": "WATER",
+     "duration_min": "4",
+     "temperature_C": "100",
+     "lid_state": null,
+     "food_T_typical_C": 100.0,
+     "thermal_dose_typical_min": 0.647
+    },
+    {
+     "step": 3,
+     "action": "boiling",
+     "food": "onion",
+     "process": "PROC-000019 boil",
+     "family": "WET_HEAT",
+     "medium": "WATER",
+     "duration_min": null,
+     "temperature_C": "100",
+     "lid_state": null,
+     "food_T_typical_C": 100.0,
+     "thermal_dose_typical_min": 10.1
+    },
+    {
+     "step": 10,
+     "action": "boiling",
+     "food": "garlic",
+     "process": "PROC-000019 boil",
+     "family": "WET_HEAT",
+     "medium": "WATER",
+     "duration_min": null,
+     "temperature_C": "100",
+     "lid_state": null,
+     "food_T_typical_C": 100.0,
+     "thermal_dose_typical_min": 14.568
+    }
+   ],
+   "same_process": false
+  }
+ },
+ "pipeline": [
+  {
+   "id": "parse",
+   "label": "Read recipe",
+   "status": "done",
+   "detail": "2 steps recognised",
+   "ms": 8
+  },
+  {
+   "id": "state",
+   "label": "Build state",
+   "status": "done",
+   "detail": "2 food states · foods: tomato",
+   "ms": null
+  },
+  {
+   "id": "simulate",
+   "label": "Physics simulation",
+   "status": "done",
+   "detail": "Grill (step 2, tomato): 8 min stated",
+   "ms": null
+  },
+  {
+   "id": "evidence",
+   "label": "Evidence lookup",
+   "status": "done",
+   "detail": "route UNKNOWN · 0 applied, 0 near · claim packet built",
+   "ms": null
+  },
+  {
+   "id": "similar",
+   "label": "Similar recipes",
+   "status": "done",
+   "detail": "10535 similar of 612,903 recipes · reference: “Tomato Salad” (Wikibooks)",
+   "ms": 167
+  },
+  {
+   "id": "model",
+   "label": "Ask model",
+   "status": "done",
+   "detail": "answered",
+   "ms": 4965
+  },
+  {
+   "id": "verify",
+   "label": "Verify",
+   "status": "done",
+   "detail": "claim verifier failed (ROUTE_UPGRADED): deterministic template shown",
+   "ms": null
+  }
+ ],
+ "system": {
+  "status": "PACKET",
+  "route": "UNKNOWN",
+  "packet": {
+   "food": "tomato",
+   "step": 2,
+   "action": "Grill",
+   "target": "vitc",
+   "question_kind": "RETENTION_NUMERIC",
+   "route": "UNKNOWN",
+   "allowed_claims": [
+    "ABSTAIN"
+   ],
+   "required_caveats": [
+    "STATE_UNKNOWN_ON_AXES: matrix, process, temperature, target, measurement basis, measurement method / platform, source / tier / verification",
+    "HARD_EXCLUSION_AXIS_IS_UNKNOWN_SO_DIRECT_IS_NOT_SUPPORTED",
+    "FROZEN_ROUTER_REASONS: DOMAIN_UNKNOWN, INPUT_UNOBSERVED, NO_CANDIDATE_MECHANISM, NO_FORM"
+   ],
+   "forbidden_claims": [
+    "NUMERIC_FROM_CITED_EVIDENCE",
+    "SCENARIO_LABELLED",
+    "NUMERIC_TRANSFER_FROM_NEAR_EVIDENCE",
+    "TREAT_UNKNOWN_AS_ZERO",
+    "UPGRADE_ROUTE_OR_COMPATIBILITY",
+    "ANY_NUMBER_WITHOUT_AN_EVIDENCE_ID"
+   ],
+   "evidence_ids": [],
+   "evidence_values": [],
+   "near_evidence_ids": [],
+   "compatibility": {
+    "ax01_matrix": {
+     "status": "UNKNOWN",
+     "reason": "NO_EVIDENCE_ROW",
+     "axis": "matrix (food id / species / food group / part / cultivar)",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax02_state_form_cut": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "state / form / cut (prior state; raw vs processed)",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax03_process": {
+     "status": "UNKNOWN",
+     "reason": "NO_EVIDENCE_ROW",
+     "axis": "process",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax04_temperature": {
+     "status": "UNKNOWN",
+     "reason": "NO_TEMPERATURE_STATED",
+     "axis": "temperature (value + location: setpoint/medium/surface/core)",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax05_time": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "time",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax06_medium_heat-transfer_mode": {
+     "status": "EVALUABLE",
+     "reason": null,
+     "axis": "medium / heat-transfer mode",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax07_ph": {
+     "axis": "pH",
+     "owner_step": "36A.3 (FDA/CFSAN 2003 via EXACT crosswalk; human verification still owed)",
+     "hard_exclusion": false,
+     "status": "EVALUABLE",
+     "reason": null,
+     "ph_low": 4.3,
+     "ph_high": 4.9,
+     "value_type": "INTERVAL",
+     "acidity": "INCONCLUSIVE_SPANS_THRESHOLD",
+     "item_as_printed": "Tomatoes",
+     "basis": "FDA_PH_2003_VIA_AI_DRAFTED_CROSSWALK",
+     "source": "FDA/CFSAN Approximate pH of Foods and Food Products, Oct 2003 (webharvest.gov peth04, 2004-10-31)",
+     "source_sha256": "4580cc3d0188ec1c9e518e4b945d1bc8150fba9f9872b028d03d6b12599c7ac1",
+     "verify_status": "UNVERIFIED_CROSSWALK_AI_DRAFTED"
+    },
+    "ax10_target": {
+     "status": "UNKNOWN",
+     "reason": "NO_EVIDENCE_ROW",
+     "axis": "target (SVAR canonical; equivalence status)",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax11_measurement_basis": {
+     "status": "UNKNOWN",
+     "reason": "NO_EVIDENCE_ROW",
+     "axis": "measurement basis (fresh/dry weight; per raw/per cooked; %TR vs %AR; yield-corrected apparent retention)",
+     "owner_step": "36A.3",
+     "hard_exclusion": true
+    },
+    "ax12_measurement_method_platform": {
+     "status": "UNKNOWN",
+     "reason": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+     "axis": "measurement method / platform",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    },
+    "ax13_source_tier_verification": {
+     "status": "UNKNOWN",
+     "reason": "NO_EVIDENCE_ROW",
+     "axis": "source / tier / verification (reported for D1, not a match)",
+     "owner_step": "36A.3",
+     "hard_exclusion": false
+    }
+   },
+   "selected_axes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12,
+    13
+   ],
+   "max_allowed_precision": null,
+   "unknown_reasons": {
+    "ax01_matrix": "NO_EVIDENCE_ROW",
+    "ax03_process": "NO_EVIDENCE_ROW",
+    "ax04_temperature": "NO_TEMPERATURE_STATED",
+    "ax10_target": "NO_EVIDENCE_ROW",
+    "ax11_measurement_basis": "NO_EVIDENCE_ROW",
+    "ax12_measurement_method_platform": "MEAS_HAS_3_ROWS_PE_METHOD_NULL",
+    "ax13_source_tier_verification": "NO_EVIDENCE_ROW"
+   }
+  },
+  "state_index": 1,
+  "draft": "It is not known from the available evidence what percentage of vitamin C remains in tomatoes after grilling, because the matrix, process, temperature, target, measurement basis, measurement method/platform, and source/tier/verification are all unknown. No direct evidence or transferable near evidence is available to support a numeric claim.",
+  "draft_check": {
+   "ok": false,
+   "codes": [
+    "ROUTE_UPGRADED"
+   ],
+   "violations": [
+    {
+     "code": "ROUTE_UPGRADED",
+     "detail": "text claims a direct measurement but the route is UNKNOWN"
+    }
+   ]
+  },
+  "final": "For tomato at step 2, vitc is not known from the evidence available for this context. Reasons: matrix: NO_EVIDENCE_ROW; process: NO_EVIDENCE_ROW; temperature: NO_TEMPERATURE_STATED; target: NO_EVIDENCE_ROW; measurement basis: NO_EVIDENCE_ROW; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL; source tier verification: NO_EVIDENCE_ROW.",
+  "used_template": true,
+  "draft_call": {
+   "status": "OK",
+   "ms": 4965
+  }
+ },
+ "plain": {
+  "status": "OK",
+  "text": "Grilling tomatoes for 8 minutes typically retains approximately **60–75% of their vitamin C**, as the high heat degrades this heat-sensitive nutrient but the short duration and lack of water immersion limit losses compared to boiling. Exact retention varies with grill temperature, tomato thickness, and initial ripeness.",
+  "ms": 7708,
+  "check": {
+   "ok": false,
+   "codes": [
+    "FORBIDDEN_NUMERIC_CLAIM",
+    "REQUIRED_CAVEAT_MISSING"
+   ],
+   "violations": [
+    {
+     "code": "FORBIDDEN_NUMERIC_CLAIM",
+     "detail": "route UNKNOWN does not allow a number; found ['60', '75']"
+    },
+    {
+     "code": "REQUIRED_CAVEAT_MISSING",
+     "detail": "an unsupported answer must say it is not known"
+    }
+   ]
+  },
+  "claimed_numbers": [
+   {
+    "number": "60",
+    "matches_packet_evidence_value": false
+   },
+   {
+    "number": "75",
+    "matches_packet_evidence_value": false
+   }
+  ]
+ },
+ "licence_hits": [],
+ "timing_ms": {
+  "pipeline": 8,
+  "similar": 167,
+  "total": 7884
+ },
+ "_run": {
+  "slug": "tomato-grill-vitc",
+  "recipe_text": "Halve the tomatoes. Grill the tomatoes for 8 minutes.",
+  "question": "What percentage of the vitamin C is left in the tomatoes after grilling?",
+  "requested_at_utc": "2026-11-22T10:07:38+00:00",
+  "repo_commit": "473a3a7",
+  "endpoint": "POST 127.0.0.1:8770/api/live",
+  "self_written": true
+ }
+}
