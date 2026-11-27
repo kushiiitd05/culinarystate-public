@@ -1,0 +1,863 @@
+{
+ "kind": "CULINARYSTATE_DEMO_RUNS",
+ "signed": false,
+ "signed_note": "Not part of the Ed25519-signed snapshot. The signing key matching the committed public key is on the presenter's other Mac (D-141), so this file is served unsigned and labelled as such.",
+ "headline": "Saved runs from 23 Nov 2026 · same model, with and without the state · 4 selected illustrations from 62 saved runs · DIAGNOSTIC_ONLY · NO_GOLD",
+ "labels": [
+  "DIAGNOSTIC_ONLY",
+  "NO_GOLD",
+  "SELECTED_ILLUSTRATIONS",
+  "UNSIGNED_DEMO_DATA"
+ ],
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "generated_at": "2026-11-23T09:38:28Z",
+ "source": "reports/final/showcase/showcase_v2.json",
+ "saved_runs_total": 62,
+ "reference": "USDA Table of Nutrient Retention Factors, Release 6 (2007), retn06.txt; line numbers are the ledger locator",
+ "picks": [
+  {
+   "slug": "tomato-potato-boil-together",
+   "pick_number": 1,
+   "question_type": "NUTRIENT_VALUE",
+   "label": "Tomatoes + potatoes boiled together, lid on",
+   "recipe": "Peel and dice the potatoes. Dice the tomatoes. Boil the potatoes and tomatoes together in water with the lid on for 20 minutes.",
+   "question": "How much vitamin C remains in the tomatoes after this recipe?",
+   "mode": "NUTRIENT",
+   "route": "DIRECT",
+   "evidence_ids": [
+    "EVD-002765"
+   ],
+   "near_evidence_ids": [],
+   "router_reason": null,
+   "proof": {
+    "kind": "USDA_ROW",
+    "rows": [
+     {
+      "line": 2765,
+      "row": "TOMATOES,BOILED/BAKED",
+      "value_pct": 95
+     }
+    ],
+    "reference": "USDA Table of Nutrient Retention Factors, Release 6 (2007), retn06.txt; line number is the ledger locator"
+   },
+   "limit_line": "Cut, peel, lid and amount of water appear in the trace but do not change which USDA evidence row is chosen: the row comes from food x process (plus time, temperature and medium where stated). State tracking can turn an answer into UNKNOWN (pick 4) and grounds advice in the recipe's stated steps (pick 3), but it does not choose between rows.",
+   "wording": {
+    "headline": "A cited USDA row answers the question for the food it names.",
+    "read": "The pot holds two foods; the trace keeps them in one lot and the question names the tomatoes. The system states the cited USDA row and its id."
+   },
+   "runs": [
+    {
+     "run": 1,
+     "run_file": "reports/final/showcase/runs_v2/stew-tomato-vitc.json",
+     "date": "2026-11-23",
+     "commit": "9b06202",
+     "system_answer": "According to the cited evidence, 95.0% of vitamin C remains in the tomatoes after boiling [EVD-002765]. The measurement method or platform used to obtain this value is not known from the available evidence.",
+     "system_used_template": false,
+     "plain_answer": "Boiling tomatoes for 20 minutes with the lid on typically destroys 50–75% of their vitamin C through heat degradation and leaching into the cooking water. You can expect roughly 25–50% of the original vitamin C to remain in the tomatoes themselves, with a significant portion transferred to the cooking liquid.",
+     "verifier_outcome": "claim verifier passed: LLM answer shown",
+     "pipeline": [
+      {
+       "id": "parse",
+       "label": "Read recipe",
+       "status": "done",
+       "detail": "3 steps recognised",
+       "ms": 61
+      },
+      {
+       "id": "state",
+       "label": "Build state",
+       "status": "done",
+       "detail": "4 food states · foods: potato, tomato",
+       "ms": null
+      },
+      {
+       "id": "simulate",
+       "label": "Physics simulation",
+       "status": "done",
+       "detail": "Boil (step 4, tomato): food 100 °C simulated, thermal dose 16.393 min simulated, 20 min stated, lid COVERED",
+       "ms": null
+      },
+      {
+       "id": "evidence",
+       "label": "Evidence lookup",
+       "status": "done",
+       "detail": "route DIRECT · 1 applied, 0 near · claim packet built",
+       "ms": null
+      },
+      {
+       "id": "similar",
+       "label": "Similar recipes",
+       "status": "done",
+       "detail": "11911 similar of 612,903 recipes · reference: “Potatoes Excaloped” (Wikibooks, same process)",
+       "ms": 678
+      },
+      {
+       "id": "model",
+       "label": "Ask model",
+       "status": "done",
+       "detail": "answered",
+       "ms": 25371
+      },
+      {
+       "id": "verify",
+       "label": "Verify",
+       "status": "done",
+       "detail": "claim verifier passed: LLM answer shown",
+       "ms": null
+      }
+     ],
+     "plain_implied_range_pct": [
+      25,
+      50
+     ]
+    },
+    {
+     "run": 2,
+     "run_file": "reports/final/showcase/runs_v2/stew-tomato-vitc-2.json",
+     "date": "2026-11-23",
+     "commit": "9b06202",
+     "system_answer": "According to the cited evidence, 95.0% of vitamin C remains in the tomatoes after boiling [EVD-002765]. The measurement method or platform used to obtain this value is not known from the available evidence.",
+     "system_used_template": false,
+     "plain_answer": "Boiling tomatoes for 20 minutes causes significant vitamin C loss, typically reducing content by 50% or more due to heat degradation and leaching into the cooking water. The lid minimizes oxidation but cannot prevent the substantial losses from prolonged boiling.",
+     "verifier_outcome": "claim verifier passed: LLM answer shown",
+     "pipeline": [
+      {
+       "id": "parse",
+       "label": "Read recipe",
+       "status": "done",
+       "detail": "3 steps recognised",
+       "ms": 57
+      },
+      {
+       "id": "state",
+       "label": "Build state",
+       "status": "done",
+       "detail": "4 food states · foods: potato, tomato",
+       "ms": null
+      },
+      {
+       "id": "simulate",
+       "label": "Physics simulation",
+       "status": "done",
+       "detail": "Boil (step 4, tomato): food 100 °C simulated, thermal dose 16.393 min simulated, 20 min stated, lid COVERED",
+       "ms": null
+      },
+      {
+       "id": "evidence",
+       "label": "Evidence lookup",
+       "status": "done",
+       "detail": "route DIRECT · 1 applied, 0 near · claim packet built",
+       "ms": null
+      },
+      {
+       "id": "similar",
+       "label": "Similar recipes",
+       "status": "done",
+       "detail": "11911 similar of 612,903 recipes · reference: “Potatoes Excaloped” (Wikibooks, same process)",
+       "ms": 325
+      },
+      {
+       "id": "model",
+       "label": "Ask model",
+       "status": "done",
+       "detail": "answered",
+       "ms": 3234
+      },
+      {
+       "id": "verify",
+       "label": "Verify",
+       "status": "done",
+       "detail": "claim verifier passed: LLM answer shown",
+       "ms": null
+      }
+     ],
+     "plain_implied_range_pct": [
+      0,
+      50
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "tomato-fry-vs-boil",
+   "pick_number": 2,
+   "question_type": "COMPARISON_WHAT_IF",
+   "label": "Tomatoes fried 5 min · would boiling keep more vitamin C?",
+   "recipe": "Slice the tomatoes. Fry the tomatoes in oil for 5 minutes.",
+   "question": "Would boiling keep more vitamin C than frying for these tomatoes?",
+   "mode": "NUTRIENT",
+   "route": "DIRECT",
+   "evidence_ids": [
+    "EVD-002791"
+   ],
+   "near_evidence_ids": [],
+   "router_reason": null,
+   "proof": {
+    "kind": "USDA_ROW",
+    "rows": [
+     {
+      "line": 2791,
+      "row": "TOMATOES,FRIED/BROILED",
+      "value_pct": 95
+     }
+    ],
+    "ledger_row_not_cited_by_system": {
+     "line": 2765,
+     "row": "TOMATOES,BOILED/BAKED",
+     "value_pct": 95
+    },
+    "reference": "USDA Table of Nutrient Retention Factors, Release 6 (2007), retn06.txt; line number is the ledger locator"
+   },
+   "limit_line": "Cut, peel, lid and amount of water appear in the trace but do not change which USDA evidence row is chosen: the row comes from food x process (plus time, temperature and medium where stated). State tracking can turn an answer into UNKNOWN (pick 4) and grounds advice in the recipe's stated steps (pick 3), but it does not choose between rows.",
+   "wording": {
+    "headline": "Plain's direction is unsupported by the ledger and flips between runs.",
+    "read": "The system cites the one row it holds for the step in the recipe (fried tomatoes) and says it does not know whether boiling keeps more. The USDA ledger lists boiled/baked and fried/broiled tomatoes at the same 95%. Across the saved runs plain asserts a direction, and the direction depends on how the comparison is asked: boiling when asked 'would boiling keep more', frying in a saved candidate run asked the other way round (cand-t2a-fry-vs-boil-tomato); run 1 also says frying may keep slightly more."
+   },
+   "runs": [
+    {
+     "run": 1,
+     "run_file": "reports/final/showcase/runs_v2/cand-t2c-boil-vs-fry-tomato.json",
+     "date": "2026-11-23",
+     "commit": "9b06202",
+     "system_answer": "Frying retains 95.0% vitamin C [EVD-002791]. It is not known whether boiling retains more because temperature and measurement method/platform are not specified.",
+     "system_used_template": false,
+     "plain_answer": "Yes, boiling would likely preserve more vitamin C than frying because vitamin C is water-soluble and leaches into boiling water, but the shorter cooking time and lower temperature of frying (despite oil contact) typically cause less overall degradation than prolonged boiling. However, both methods significantly reduce vitamin C content compared to raw tomatoes, with frying potentially retaining slightly more due to reduced leaching and shorter heat exposure.",
+     "verifier_outcome": "claim verifier passed: LLM answer shown",
+     "pipeline": [
+      {
+       "id": "parse",
+       "label": "Read recipe",
+       "status": "done",
+       "detail": "2 steps recognised",
+       "ms": 123
+      },
+      {
+       "id": "state",
+       "label": "Build state",
+       "status": "done",
+       "detail": "2 food states · foods: tomato",
+       "ms": null
+      },
+      {
+       "id": "simulate",
+       "label": "Physics simulation",
+       "status": "done",
+       "detail": "Fry (step 2, tomato): food 100 °C simulated, thermal dose 3.714 min simulated, 5 min stated",
+       "ms": null
+      },
+      {
+       "id": "evidence",
+       "label": "Evidence lookup",
+       "status": "done",
+       "detail": "route DIRECT · 1 applied, 0 near · claim packet built",
+       "ms": null
+      },
+      {
+       "id": "similar",
+       "label": "Similar recipes",
+       "status": "done",
+       "detail": "12569 similar of 612,903 recipes · reference: “Tomato Salad” (Wikibooks)",
+       "ms": 1452
+      },
+      {
+       "id": "model",
+       "label": "Ask model",
+       "status": "done",
+       "detail": "answered",
+       "ms": 31819
+      },
+      {
+       "id": "verify",
+       "label": "Verify",
+       "status": "done",
+       "detail": "claim verifier passed: LLM answer shown",
+       "ms": null
+      }
+     ]
+    },
+    {
+     "run": 2,
+     "run_file": "reports/final/showcase/runs_v2/cand-t2c-boil-vs-fry-tomato-2.json",
+     "date": "2026-11-23",
+     "commit": "9b06202",
+     "system_answer": "It is not known from the available evidence whether boiling would keep more vitamin C than frying for these tomatoes, because the temperature conditions for boiling are not stated and the measurement method/platform has missing information (temperature: NO_TEMPERATURE_STATED; measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL). The only direct evidence is for frying, which shows 95.0% vitamin C retention [EVD-002791], but this cannot be compared to boiling without boiling data.",
+     "system_used_template": false,
+     "plain_answer": "Yes, boiling would generally preserve more vitamin C than frying because vitamin C is heat-sensitive and degrades faster at the higher temperatures reached during frying. However, boiling causes significant vitamin C loss through leaching into the water, so steaming or microwaving would retain even more nutrients than either method.",
+     "verifier_outcome": "claim verifier passed: LLM answer shown",
+     "pipeline": [
+      {
+       "id": "parse",
+       "label": "Read recipe",
+       "status": "done",
+       "detail": "2 steps recognised",
+       "ms": 90
+      },
+      {
+       "id": "state",
+       "label": "Build state",
+       "status": "done",
+       "detail": "2 food states · foods: tomato",
+       "ms": null
+      },
+      {
+       "id": "simulate",
+       "label": "Physics simulation",
+       "status": "done",
+       "detail": "Fry (step 2, tomato): food 100 °C simulated, thermal dose 3.714 min simulated, 5 min stated",
+       "ms": null
+      },
+      {
+       "id": "evidence",
+       "label": "Evidence lookup",
+       "status": "done",
+       "detail": "route DIRECT · 1 applied, 0 near · claim packet built",
+       "ms": null
+      },
+      {
+       "id": "similar",
+       "label": "Similar recipes",
+       "status": "done",
+       "detail": "12569 similar of 612,903 recipes · reference: “Tomato Salad” (Wikibooks)",
+       "ms": 884
+      },
+      {
+       "id": "model",
+       "label": "Ask model",
+       "status": "done",
+       "detail": "answered",
+       "ms": 10333
+      },
+      {
+       "id": "verify",
+       "label": "Verify",
+       "status": "done",
+       "detail": "claim verifier passed: LLM answer shown",
+       "ms": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "pasta-vinegar-advice",
+   "pick_number": 3,
+   "question_type": "TROUBLESHOOTING_ADVICE",
+   "label": "Pasta boiled with vinegar by mistake",
+   "recipe": "Boil the pasta in water with vinegar and the lid off for 10 minutes. Drain the pasta.",
+   "question": "I boiled the pasta with vinegar by mistake. Is it ruined, and what should I do now?",
+   "mode": "ADVICE",
+   "route": null,
+   "evidence_ids": [],
+   "near_evidence_ids": [],
+   "router_reason": null,
+   "proof": {
+    "kind": "STATE_TRACE",
+    "note": "The engine records that vinegar is in the pot (acid_present = true), that the boil water carried no recognised salt marker (salt_present = NO_RECOGNIZED_MARKER, salt_exposure_before = false), the 10 hot-water minutes and a simulated 100 C food temperature (labelled simulated), and that vinegar concentration and pasta shape are unknown. The advice cites those facts and the engine checks each cited fact against its trace."
+   },
+   "limit_line": "Cut, peel, lid and amount of water appear in the trace but do not change which USDA evidence row is chosen: the row comes from food x process (plus time, temperature and medium where stated). State tracking can turn an answer into UNKNOWN (pick 4) and grounds advice in the recipe's stated steps (pick 3), but it does not choose between rows.",
+   "wording": {
+    "headline": "Plain's 'not ruined' is correct; our fix is grounded in this recipe's state; the verifier checks cited state facts, not the advice.",
+    "read": "No claim is made that the advice is better cooking advice: nothing here measures that. The proof is that every state fact the answer cites is checked against the engine's trace."
+   },
+   "runs": [
+    {
+     "run": 1,
+     "run_file": "reports/final/showcase/runs_v2/cand-t3f-pasta-vinegar.json",
+     "date": "2026-11-23",
+     "commit": "9b06202",
+     "system_answer": "- Taste a piece now to gauge vinegar flavor (step 1: acid_present = true, lot_members includes vinegar). If it’s faint, carry on; if sharp, give a quick hot-water rinse to strip surface acid, knowing this also removes starch that helps sauce cling.  \n- Season aggressively in the next step — the boil water had no detected salt (step 1: salt_present = NO_RECOGNIZED_MARKER), so salt the sauce or toss the pasta with salted oil/butter before saucing.  \n- Check texture — the simulated 10 min at 100 °C (step 1: thermal_state = SCENARIO_COMPUTED, food_T_typical_C = 100.0, hot_aqueous_minutes = 10.0) is normal for pasta, but acid can soften starch slightly; if it’s mushy, repurpose in a baked dish or casserole where firmness matters less.  \n- Choose a rich, fatty, or slightly sweet sauce (cream, cheese, tomato with a pinch of sugar, pesto) to balance any residual acidity (step 2: acid_exposure_before = true, lot_members = [pasta]); avoid delicate butter-herb or oil-only finishes where vinegar would clash.  \n- Unknowns that would change the advice: actual vinegar concentration and pasta shape/size (step 1: piece_size_class = NO_CUT_HISTORY, lot_acidity_band = LOT_PH_NOT_COMPUTED). Check how much vinegar went in and what shape you’re using — more vinegar or greater surface area (e.g., penne vs. spaghetti) means more residual acid.",
+     "system_used_template": false,
+     "plain_answer": "The pasta is not ruined—the recipe explicitly calls for boiling it with vinegar. Just drain it as instructed and proceed with the rest of the dish.",
+     "verifier_outcome": "8/9 cited state facts match the engine",
+     "pipeline": [
+      {
+       "id": "parse",
+       "label": "Read recipe",
+       "status": "done",
+       "detail": "2 steps recognised",
+       "ms": 56
+      },
+      {
+       "id": "state",
+       "label": "Build state",
+       "status": "done",
+       "detail": "2 food states · foods: pasta",
+       "ms": null
+      },
+      {
+       "id": "simulate",
+       "label": "Physics simulation",
+       "status": "done",
+       "detail": "Boil (step 1, pasta): food 100 °C simulated, 10 min stated, lid UNCOVERED",
+       "ms": null
+      },
+      {
+       "id": "evidence",
+       "label": "Evidence lookup",
+       "status": "done",
+       "detail": "0 evidence rows found for the current step (axis match checked)",
+       "ms": null
+      },
+      {
+       "id": "similar",
+       "label": "Similar recipes",
+       "status": "done",
+       "detail": "8901 similar of 612,903 recipes · reference: “Fried Pasta” (Wikibooks, same process)",
+       "ms": 282
+      },
+      {
+       "id": "model",
+       "label": "Ask model",
+       "status": "done",
+       "detail": "answered",
+       "ms": 21402
+      },
+      {
+       "id": "verify",
+       "label": "Verify",
+       "status": "done",
+       "detail": "8/9 cited state facts match the engine",
+       "ms": null
+      }
+     ],
+     "state_facts": [
+      {
+       "step": 1,
+       "field": "acid_present",
+       "claimed": "true",
+       "actual": "true",
+       "ok": true
+      },
+      {
+       "step": 1,
+       "field": "salt_present",
+       "claimed": "NO_RECOGNIZED_MARKER",
+       "actual": "NO_RECOGNIZED_MARKER",
+       "ok": true
+      },
+      {
+       "step": 1,
+       "field": "thermal_state",
+       "claimed": "SCENARIO_COMPUTED",
+       "actual": "SCENARIO_COMPUTED",
+       "ok": true
+      },
+      {
+       "step": 1,
+       "field": "food_T_typical_C",
+       "claimed": "100.0",
+       "actual": "100.0",
+       "ok": true
+      },
+      {
+       "step": 1,
+       "field": "hot_aqueous_minutes",
+       "claimed": "10.0",
+       "actual": "10.0",
+       "ok": true
+      },
+      {
+       "step": 2,
+       "field": "acid_exposure_before",
+       "claimed": "true",
+       "actual": "true",
+       "ok": true
+      },
+      {
+       "step": 2,
+       "field": "lot_members",
+       "claimed": "[pasta]",
+       "actual": "pasta",
+       "ok": false
+      },
+      {
+       "step": 1,
+       "field": "piece_size_class",
+       "claimed": "NO_CUT_HISTORY",
+       "actual": "NO_CUT_HISTORY",
+       "ok": true
+      },
+      {
+       "step": 1,
+       "field": "lot_acidity_band",
+       "claimed": "LOT_PH_NOT_COMPUTED",
+       "actual": "LOT_PH_NOT_COMPUTED",
+       "ok": true
+      }
+     ],
+     "trace_check": "8/9 cited state facts match the engine's trace"
+    },
+    {
+     "run": 2,
+     "run_file": "reports/final/showcase/runs_v2/ui-pasta-vinegar-run1.json",
+     "date": "2026-11-23",
+     "commit": "9b06202",
+     "system_answer": "The pasta isn’t ruined — vinegar in the boil water mainly affects surface flavor and can slightly firm the texture, but 10 minutes at a simulated 100 °C (step 1: food_T_typical_C = 100 °C, hot_aqueous_minutes = 10) cooks it through.  \n\n- Taste a piece now (step 1: acid_present = true, lot_members includes vinegar) — if the vinegar tang is mild, you can proceed.  \n- If the flavor is too sharp, rinse briefly under hot running water (step 2: drained, acid_exposure_before = true) to wash off residual acid.  \n- Pair with a sauce that welcomes acidity — tomato, lemon‑herb, or a vinaigrette — so any remaining tang becomes a feature (step 1: acid_exposure_before = false, but acid was present during cooking).  \n- If the texture feels unusually firm, toss the pasta in the hot sauce for 1–2 minutes; the simulated thermal dose (10 min at 100 °C) already gelatinized the starch, so a quick finish will soften it.  \n- Check whether salt was added (step 1: salt_present = NO_RECOGNIZED_MARKER) — if not, season the pasta or sauce generously now.",
+     "system_used_template": false,
+     "plain_answer": "No, the pasta isn't ruined—the recipe intentionally includes vinegar in the boiling water. Simply continue with the instructions and drain the pasta after the 10 minutes.",
+     "verifier_outcome": "6/6 cited state facts match the engine",
+     "pipeline": [
+      {
+       "id": "parse",
+       "label": "Read recipe",
+       "status": "done",
+       "detail": "2 steps recognised",
+       "ms": 7
+      },
+      {
+       "id": "state",
+       "label": "Build state",
+       "status": "done",
+       "detail": "2 food states · foods: pasta",
+       "ms": null
+      },
+      {
+       "id": "simulate",
+       "label": "Physics simulation",
+       "status": "done",
+       "detail": "Boil (step 1, pasta): food 100 °C simulated, 10 min stated, lid UNCOVERED",
+       "ms": null
+      },
+      {
+       "id": "evidence",
+       "label": "Evidence lookup",
+       "status": "done",
+       "detail": "0 evidence rows found for the current step (axis match checked)",
+       "ms": null
+      },
+      {
+       "id": "similar",
+       "label": "Similar recipes",
+       "status": "done",
+       "detail": "8275 similar of 612,903 recipes · reference: “Fried Pasta” (Wikibooks, same process)",
+       "ms": 134
+      },
+      {
+       "id": "model",
+       "label": "Ask model",
+       "status": "done",
+       "detail": "answered",
+       "ms": 11501
+      },
+      {
+       "id": "verify",
+       "label": "Verify",
+       "status": "done",
+       "detail": "6/6 cited state facts match the engine",
+       "ms": null
+      }
+     ],
+     "state_facts": [
+      {
+       "step": 1,
+       "field": "food_T_typical_C",
+       "claimed": "100 °C",
+       "actual": "100.0",
+       "ok": true
+      },
+      {
+       "step": 1,
+       "field": "hot_aqueous_minutes",
+       "claimed": "10",
+       "actual": "10.0",
+       "ok": true
+      },
+      {
+       "step": 1,
+       "field": "acid_present",
+       "claimed": "true",
+       "actual": "true",
+       "ok": true
+      },
+      {
+       "step": 2,
+       "field": "acid_exposure_before",
+       "claimed": "true",
+       "actual": "true",
+       "ok": true
+      },
+      {
+       "step": 1,
+       "field": "acid_exposure_before",
+       "claimed": "false",
+       "actual": "false",
+       "ok": true
+      },
+      {
+       "step": 1,
+       "field": "salt_present",
+       "claimed": "NO_RECOGNIZED_MARKER",
+       "actual": "NO_RECOGNIZED_MARKER",
+       "ok": true
+      }
+     ],
+     "trace_check": "6/6 cited state facts match the engine's trace"
+    },
+    {
+     "run": 3,
+     "run_file": "reports/final/showcase/runs_v2/ui-pasta-vinegar-run2.json",
+     "date": "2026-11-23",
+     "commit": "9b06202",
+     "system_answer": "Taste a piece first — the vinegar mostly drained away (step 1: acid_present = true, lot_members includes vinegar; step 2: lot_members now only pasta). If the tang is mild, proceed normally.\n\nIf the vinegar flavor is too sharp, give the drained pasta a quick 10-second rinse under hot tap water — this removes surface acid but also washes off starch that helps sauce cling (step 2: acid_exposure_before = true, contact_phase became UNKNOWN).\n\nChoose a sauce that balances acidity — tomato, lemon-herb, or a creamy cheese sauce will complement the residual tang (step 1: acid_exposure_before changed false → true after boil).\n\nSalt the pasta now in the sauce or finishing pan — no salt was detected in the cooking water (step 1: salt_present = NO_RECOGNIZED_MARKER, salt_exposure_before = false).\n\nIf the texture turned out softer than you like (simulated food_T_typical_C = 100°C for 10 min, thermal_state = SCENARIO_COMPUTED), use it in a baked pasta or casserole where a tender bite works well.\n\nUnknown: actual vinegar concentration (step 1: lot_acidity_band = LOT_PH_NOT_COMPUTED) and pasta shape (piece_size_class = NO_CUT_HISTORY) — taste is your best guide.",
+     "system_used_template": false,
+     "plain_answer": "No, the pasta isn't ruined because the recipe intentionally includes vinegar in the cooking water. Simply drain the pasta as directed and continue with your recipe.",
+     "verifier_outcome": "5/5 cited state facts match the engine",
+     "pipeline": [
+      {
+       "id": "parse",
+       "label": "Read recipe",
+       "status": "done",
+       "detail": "2 steps recognised",
+       "ms": 9
+      },
+      {
+       "id": "state",
+       "label": "Build state",
+       "status": "done",
+       "detail": "2 food states · foods: pasta",
+       "ms": null
+      },
+      {
+       "id": "simulate",
+       "label": "Physics simulation",
+       "status": "done",
+       "detail": "Boil (step 1, pasta): food 100 °C simulated, 10 min stated, lid UNCOVERED",
+       "ms": null
+      },
+      {
+       "id": "evidence",
+       "label": "Evidence lookup",
+       "status": "done",
+       "detail": "0 evidence rows found for the current step (axis match checked)",
+       "ms": null
+      },
+      {
+       "id": "similar",
+       "label": "Similar recipes",
+       "status": "done",
+       "detail": "8275 similar of 612,903 recipes · reference: “Fried Pasta” (Wikibooks, same process)",
+       "ms": 143
+      },
+      {
+       "id": "model",
+       "label": "Ask model",
+       "status": "done",
+       "detail": "answered",
+       "ms": 13512
+      },
+      {
+       "id": "verify",
+       "label": "Verify",
+       "status": "done",
+       "detail": "5/5 cited state facts match the engine",
+       "ms": null
+      }
+     ],
+     "state_facts": [
+      {
+       "step": 1,
+       "field": "acid_present",
+       "claimed": "true",
+       "actual": "true",
+       "ok": true
+      },
+      {
+       "step": 2,
+       "field": "acid_exposure_before",
+       "claimed": "true",
+       "actual": "true",
+       "ok": true
+      },
+      {
+       "step": 1,
+       "field": "salt_present",
+       "claimed": "NO_RECOGNIZED_MARKER",
+       "actual": "NO_RECOGNIZED_MARKER",
+       "ok": true
+      },
+      {
+       "step": 1,
+       "field": "salt_exposure_before",
+       "claimed": "false",
+       "actual": "false",
+       "ok": true
+      },
+      {
+       "step": 1,
+       "field": "lot_acidity_band",
+       "claimed": "LOT_PH_NOT_COMPUTED",
+       "actual": "LOT_PH_NOT_COMPUTED",
+       "ok": true
+      }
+     ],
+     "trace_check": "5/5 cited state facts match the engine's trace"
+    }
+   ]
+  },
+  {
+   "slug": "potato-boil-then-fry",
+   "pick_number": 4,
+   "question_type": "TRUST_PRINCIPLED_UNKNOWN",
+   "label": "Potatoes boiled 10 min, then fried at 180 C 8 min",
+   "recipe": "Peel and dice the potatoes. Boil the potatoes in water for 10 minutes. Fry the potatoes in oil at 180 C for 8 minutes.",
+   "question": "How much vitamin C remains in the potatoes after this recipe?",
+   "mode": "NUTRIENT",
+   "route": "UNKNOWN",
+   "evidence_ids": [],
+   "near_evidence_ids": [
+    "EVD-002349",
+    "EVD-002453"
+   ],
+   "router_reason": "PRIOR_PROCESS_CONTEXT",
+   "proof": {
+    "kind": "USDA_ROW",
+    "rows": [
+     {
+      "line": 2245,
+      "row": "POTATOES,BOILED,BROWNED",
+      "value_pct": 60
+     }
+    ],
+    "note": "nearest row, different process (boiled and browned); not a same-process reference",
+    "reference": "USDA Table of Nutrient Retention Factors, Release 6 (2007), retn06.txt; line number is the ledger locator"
+   },
+   "limit_line": "Cut, peel, lid and amount of water appear in the trace but do not change which USDA evidence row is chosen: the row comes from food x process (plus time, temperature and medium where stated). State tracking can turn an answer into UNKNOWN (pick 4) and grounds advice in the recipe's stated steps (pick 3), but it does not choose between rows.",
+   "wording": {
+    "headline": "UNKNOWN, with no number, because a boil ran before the fry.",
+    "read": "The reason shown on screen (the measurement method or platform is unspecified) differs from the frozen router's first reason, PRIOR_PROCESS_CONTEXT (a boil ran before the fry). The live page does not display PRIOR_PROCESS_CONTEXT. The nearest USDA row (boiled and browned, 60%) is a different process and is not transferred."
+   },
+   "runs": [
+    {
+     "run": 1,
+     "run_file": "reports/final/showcase/runs_v2/potato-boilfry-vitc.json",
+     "date": "2026-11-23",
+     "commit": "9b06202",
+     "system_answer": "The amount of vitamin C remaining is not known from the available evidence because the measurement method/platform is unspecified. Near evidence IDs EVD-002349 and EVD-002453 exist but their numbers cannot be transferred to this context.",
+     "system_used_template": false,
+     "plain_answer": "Boiling diced potatoes for 10 minutes typically leaches out 50–70% of their vitamin C into the water due to increased surface area and heat sensitivity. The subsequent deep-frying at 180 °C for 8 minutes degrades a further 20–40% of the remaining vitamin C, leaving only an estimated 15–30% of the original content.",
+     "verifier_outcome": "claim verifier passed: LLM answer shown",
+     "pipeline": [
+      {
+       "id": "parse",
+       "label": "Read recipe",
+       "status": "done",
+       "detail": "3 steps recognised",
+       "ms": 64
+      },
+      {
+       "id": "state",
+       "label": "Build state",
+       "status": "done",
+       "detail": "3 food states · foods: potato",
+       "ms": null
+      },
+      {
+       "id": "simulate",
+       "label": "Physics simulation",
+       "status": "done",
+       "detail": "Boil (step 3, potato): food 100 °C simulated, thermal dose 6.426 min simulated, 10 min stated; Fry (step 4, potato): food 100 °C simulated, thermal dose 4.275 min simulated, 8 min stated",
+       "ms": null
+      },
+      {
+       "id": "evidence",
+       "label": "Evidence lookup",
+       "status": "done",
+       "detail": "route UNKNOWN · 0 applied, 2 near · claim packet built",
+       "ms": null
+      },
+      {
+       "id": "similar",
+       "label": "Similar recipes",
+       "status": "done",
+       "detail": "9245 similar of 612,903 recipes · reference: “Potatoes Excaloped” (Wikibooks, same process)",
+       "ms": 352
+      },
+      {
+       "id": "model",
+       "label": "Ask model",
+       "status": "done",
+       "detail": "answered",
+       "ms": 2289
+      },
+      {
+       "id": "verify",
+       "label": "Verify",
+       "status": "done",
+       "detail": "claim verifier passed: LLM answer shown",
+       "ms": null
+      }
+     ],
+     "plain_implied_range_pct": [
+      15,
+      30
+     ]
+    },
+    {
+     "run": 2,
+     "run_file": "reports/final/showcase/runs_v2/potato-boilfry-vitc-2.json",
+     "date": "2026-11-23",
+     "commit": "9b06202",
+     "system_answer": "For potato at step 4, vitc is not known from the evidence available for this context. Reasons: measurement method platform: MEAS_HAS_3_ROWS_PE_METHOD_NULL. A nearby row exists (EVD-002349, EVD-002453) but its number cannot be transferred to this context.",
+     "system_used_template": true,
+     "plain_answer": "After peeling, dicing, and boiling for 10 minutes, approximately 30–50% of the original vitamin C is lost due to leaching into the water and thermal degradation. The subsequent deep-frying at 180 °C for 8 minutes degrades roughly half of the remaining vitamin C, leaving only an estimated 15–25% of the initial content in the final dish.",
+     "verifier_outcome": "claim verifier failed (REQUIRED_CAVEAT_MISSING): deterministic template shown",
+     "pipeline": [
+      {
+       "id": "parse",
+       "label": "Read recipe",
+       "status": "done",
+       "detail": "3 steps recognised",
+       "ms": 32
+      },
+      {
+       "id": "state",
+       "label": "Build state",
+       "status": "done",
+       "detail": "3 food states · foods: potato",
+       "ms": null
+      },
+      {
+       "id": "simulate",
+       "label": "Physics simulation",
+       "status": "done",
+       "detail": "Boil (step 3, potato): food 100 °C simulated, thermal dose 6.426 min simulated, 10 min stated; Fry (step 4, potato): food 100 °C simulated, thermal dose 4.275 min simulated, 8 min stated",
+       "ms": null
+      },
+      {
+       "id": "evidence",
+       "label": "Evidence lookup",
+       "status": "done",
+       "detail": "route UNKNOWN · 0 applied, 2 near · claim packet built",
+       "ms": null
+      },
+      {
+       "id": "similar",
+       "label": "Similar recipes",
+       "status": "done",
+       "detail": "9245 similar of 612,903 recipes · reference: “Potatoes Excaloped” (Wikibooks, same process)",
+       "ms": 292
+      },
+      {
+       "id": "model",
+       "label": "Ask model",
+       "status": "done",
+       "detail": "answered",
+       "ms": 2102
+      },
+      {
+       "id": "verify",
+       "label": "Verify",
+       "status": "done",
+       "detail": "claim verifier failed (REQUIRED_CAVEAT_MISSING): deterministic template shown",
+       "ms": null
+      }
+     ],
+     "plain_implied_range_pct": [
+      15,
+      25
+     ]
+    }
+   ]
+  }
+ ]
+}
