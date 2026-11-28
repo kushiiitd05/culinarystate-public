@@ -1,0 +1,1 @@
+CulinaryState turns a recipe into a cooking state and only states a number when a measurement was taken under the same conditions as your pot — otherwise it says UNKNOWN and gives the reason. Built on 612,782 recipes and a 17,978-row evidence ledger, it cut unsupported numeric claims from 56% (plain retrieval) to 12%. Live, signed snapshot: culinarystate-group17.vercel.app
